@@ -6,14 +6,68 @@
 <atom:link href="https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 04:55:02 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 03:54:12 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-11-29｜12 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-29.md</link>
+<guid isPermaLink="false">https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml#2026-11-29</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">缅甸军事袭击婚礼场地和学校造成数十人死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">最近几天，缅甸军政府的空袭已导致该东南亚国家数十名平民死亡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Dozens killed in Myanmar military strikes on wedding venue and school</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">无国界医生称，以色列袭击加沙医疗诊所两名工作人员丧生</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列军方表示，这次袭击的目标是“哈马斯恐怖分子”，世界卫生组织对此表示谴责。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Two staff killed in Israeli strike on Gaza medical clinic, MSF says</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“他们只是继续杀人”：前总统谋杀案审判重新开启暴力毒品战争的记忆</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">它向罗德里戈·杜特尔特反毒运动的数千名受害者提供了自杀戮开始以来一直否认的责任。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;They just kept killing&#x27;: Ex-president&#x27;s murder trial to re-open memories of violent drug war</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">哥斯达黎加禁止联合国特别报告员入境领奖</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">弗朗西斯卡·阿尔巴内塞 (Francesca Albanese) 直言不讳地批评以色列在加沙的行为，她本应获得大学荣誉博士学位，但在机场被拦住。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Costa Rica bars UN Special Rapporteur from entering country for award</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUzQ2ZU45eXRmRlhobnlMQ014RnY5aTRTOTlJTXFubDJ4ZldRaFNqN1VfaGZXSkZQLTZxQktWQklaUEx1ejZHekJNdmhic084d3c?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhdm1pczI0RGFKUV9xbzJtZF8ycUduMUxuZDNMb2pGZ2ZtTnNBOTRuTXQxYk1mQWZvQmpDWTd4RmhWR0JYNWJmc2pEUFdNakdtNzM1dHdVcnNQejlz?oc=5" style="color:#111827;text-decoration:none">吉哈·哈姆 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">吉哈·哈姆 VOA - 美国之音中文新闻</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Jiha Ham - VOA</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XcENfXzRuTjNodUF2R0pVaXJFdzRESTI1YXplMHlOX292NXA4NERyQmpjYzgycE1xY1JReF9UR0sxQmQ3WWc3Y2wwVzg2TEtYZkc4?oc=5" style="color:#111827;text-decoration:none">- 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">VOA - 美国之音英语新闻</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - VOA</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/control-room" style="color:#111827;text-decoration:none">控制室：一个中央系统，用于跟踪和停止我们研究基础设施中的模型工作负载</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Control Room: A central system to track and stop model workloads across our research infrastructure</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80SEl5Nm1XTnFSUk1iaEtQYkNkT3F5Ump1TkR1Y1lRQ1c5TllybllYUVhzQ2hOR3cxbzBSWUgwbC1BOFE1VjZiaDc0Rjd0S21NWFR0R3Y4MGg3UW14YzhHc1JrYUhRdm9kOUhnQVNnWDE?oc=5" style="color:#111827;text-decoration:none">回到可解释性的神经元基础，第 2 部分：将神经元用于安全应用</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">回到可解释性的神经元基础，第 2 部分：使用神经元进行安全应用 人类对齐科学博客</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHgtLVdkZ2RMbU9jQTdrTS1ZeVpJaTBSTERLM2RObThRYmRtQW9kNW8ycUxLX3ozSXJDcTM5cHdsMjNYME5hWmM4anJUREVMMG9ndzQwdlVWVS1DdVhHcnZqclBQUDNoNmtmeEYwbWxqdlB0ZkpVMWVXUnpEb0oxcHJFUTd2bzcwd1phVWtPRzRiSEFmWFdNNzBsSmNYWVlX?oc=5" style="color:#111827;text-decoration:none">通过代理和形式验证寻找更快的量子算法 - Google DeepMind</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">通过代理和形式验证寻找更快的量子算法 Google DeepMind</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Finding faster quantum algorithms with agents and formal verification - Google DeepMind</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5" style="color:#111827;text-decoration:none">使用 Siren 测量和缓解代理沙箱逃逸</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">使用 Siren Anthropic 测量和缓解代理沙箱逃逸</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Measuring and mitigating agent sandbox escape with Siren</p>]]></description>
+<pubDate>Sun, 29 Nov 2026 03:54:12 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-11-28｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-28.md</link>
@@ -364,55 +418,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a198/live/5b2f71d0-e6ae-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a198/live/5b2f71d0-e6ae-11f1-a094-5fdc692f3e33.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-11-22｜10 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-22.md</link>
-<guid isPermaLink="false">https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml#2026-11-22</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">尼日利亚青年过去已经展现了他们的力量 - 为什么他们没有影响这次选举？</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abb2/live/99a82d30-e4e7-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">登记参加明年选举投票的年轻人比 2023 年要少——年轻人是否对民主失去了信心？</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Nigerian youth have shown their power in the past - why aren&#x27;t they shaping this election?</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普称俄罗斯领导人为朋友后，泽连斯基称普京是“杀手”</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad75/live/e17f2c40-e56d-11f1-b01f-57dbbf219200.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">本周早些时候，特朗普在中国会晤之前向普京致意，并表示两人有着“良好的关系”。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Zelensky says Putin is a &#x27;killer&#x27; after Trump calls Russian leader a friend</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">据报道，联邦调查局正在调查其犯罪数据库明显遭到黑客攻击</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fd7/live/9009b220-e58d-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">联邦和地方执法部门使用国家犯罪信息中心数据库来共享信息。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · FBI reportedly investigating apparent hack of its criminal database</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/europe/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-soil-rcna610542" style="color:#111827;text-decoration:none">丹麦指责俄罗斯密谋在其领土上杀害乌克兰美国说唱歌手</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261121-denmark-nd-a842f4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">丹麦哥本哈根——丹麦首相办公室表示，当局挫败了在丹麦领土上企图杀害一名乌克兰裔美国公民的事件，该阴谋据称是由俄罗斯情报部门策划的。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Denmark accuses Russia of plotting to kill Ukrainian American rapper on its soil</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">化石燃料之争使COP31气候谈判陷入僵局</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5253/live/c9ca5500-e579-11f1-a5f6-b3028adf2d6d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">来自近 200 个国家的国家在试图达成新的全球气候协议方面陷入僵局。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Fight over fossil fuels leaves COP31 climate talks in deadlock</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/control-room" style="color:#111827;text-decoration:none">控制室：一个中央系统，用于跟踪和停止我们研究基础设施中的模型工作负载</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Control Room: A central system to track and stop model workloads across our research infrastructure</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://openai.com/business/customer-stories/hebbia" style="color:#111827;text-decoration:none">Hebbia 通过 GPT-6 Astra 看到了金融研究的进步</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">Hebbia 对 GPT-6 Astra 进行了金融研究测试。其预发布评估发现来源覆盖率、引用相关性和演示质量都有所提高。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Hebbia sees improvements in financial research with GPT-6 Astra</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMDBhNnFaYU9QNDBlamg0MFItWXUtMDUtQkpGTWtnZTdpcW9UeUNqQ2J1dWZhWUNYNjlhbHZQRVFuaDRlLUozeWEyeUNJbDhHRFhWbTdHREV5YXNfaFNRMmFKdmlIaDl6?oc=5" style="color:#111827;text-decoration:none">{型号名称 + 版本} - 型号卡 - Google DeepMind</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">{型号名称 + 版本} - 型号卡 Google DeepMind</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · {Model name + Version} - Model Card - Google DeepMind</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GMVY2Z0lvNUwyOG1zV1k4czFKNTNBNGNIOVl1YlFnTm4yNVd4N0g3bmh1aEFzZnVHcXlmN0Mxd1pQRHZXOWF2NEM2X2ZSZlNyMVczenZfWmtxbmlKbkJiYQ?oc=5" style="color:#111827;text-decoration:none">Genie 4 - 模型卡 - Google DeepMind</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">Genie 4 - 模型卡 Google DeepMind</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Genie 4 - Model Card - Google DeepMind</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6WXJxdnhvVmlyaG1KLXBVU3lHWmcxMkNXSWh2dDljckRfcmFlSm4xZnhSTVl1WjRJVDBRd1hTVkE2WG9uNnFLV0h3?oc=5" style="color:#111827;text-decoration:none"></a></h4>
-<p style="line-height:1.75;margin:0 0 6px">人择</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · </p>]]></description>
-<pubDate>Sun, 22 Nov 2026 03:25:28 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abb2/live/99a82d30-e4e7-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abb2/live/99a82d30-e4e7-11f1-99a1-253766e7ad8b.jpg"/>
 </item>
 </channel>
 </rss>
