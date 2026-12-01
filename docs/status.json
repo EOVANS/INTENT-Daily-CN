@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-01T07:08:33+0000",
+  "started": "2026-12-01T07:09:18+0000",
   "feeds": {
     "https://feeds.bbci.co.uk/news/world/rss.xml": {
       "ok": true,
@@ -18,8 +18,8 @@
     },
     "https://news.google.com/rss/search?q=site:voanews.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 77700,
-      "entries": 58
+      "bytes": 77869,
+      "entries": 57
     },
     "https://feeds.nbcnews.com/nbcnews/public/world": {
       "ok": true,
@@ -32,6 +32,11 @@
       "entries": 1433
     },
     "https://deepmind.google/blog/rss.xml": {
+      "ok": true,
+      "bytes": 18188,
+      "xml_error": "not well-formed (invalid token): line 1, column 0"
+    },
+    "https://deepmind.com/blog/feed/basic": {
       "ok": true,
       "bytes": 67621,
       "entries": 100
@@ -115,5 +120,5 @@
     }
   },
   "error": null,
-  "finished": "2026-12-01T07:08:48+0000"
+  "finished": "2026-12-01T07:09:31+0000"
 }

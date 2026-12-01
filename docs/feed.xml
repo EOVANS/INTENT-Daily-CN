@@ -3,10 +3,10 @@
 <channel>
 <title>INTENT Daily CN · 每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
-<atom:link href="https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 07:08:33 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:09:18 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
@@ -17,7 +17,7 @@
 <item>
 <title>每日新闻 · 2026-12-01｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-01.md</link>
-<guid isPermaLink="false">https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml#2026-12-01</guid>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-01</guid>
 <description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
 <p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
 <h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">西班牙大选对欧洲意味着什么</a></h4>
@@ -68,7 +68,7 @@
 <h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/business/customer-stories/netomi-2026" style="color:#111827;text-decoration:none">Netomi 为企业解锁代理网络</a></h4>
 <p style="line-height:1.75;margin:0 0 6px">Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。</p>
 <p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Netomi unlocks the agentic web for the enterprise</p>]]></description>
-<pubDate>Tue, 01 Dec 2026 07:08:33 GMT</pubDate>
+<pubDate>Tue, 01 Dec 2026 07:09:18 GMT</pubDate>
 <dc:source>BBC News / VOA / NBC</dc:source>
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg" medium="image"/>

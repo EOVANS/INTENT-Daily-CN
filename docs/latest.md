@@ -1,7 +1,7 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-01（北京时间）｜**生成**：15:08｜每日 07:35 自动更新
-> **RSS 订阅**：<https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml>
+> **日期**：2026-12-01（北京时间）｜**生成**：15:09｜每日 07:35 自动更新
+> **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 

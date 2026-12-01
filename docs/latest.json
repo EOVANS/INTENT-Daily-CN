@@ -1,11 +1,11 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:08:33.525355+08:00",
-  "rss": "https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml",
-  "markdown": "https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/latest.md",
+  "generated_at": "2026-12-01T15:09:18.960662+08:00",
+  "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
+  "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
     {
-      "label": "一、国际要闻（BBC / CNN / VOA / NBC）",
+      "label": "一、国际要闻（BBC / VOA / NBC）",
       "items": [
         {
           "rank": 1,
@@ -71,7 +71,7 @@
           "url": "https://www.nbcnews.com/video/conservative-and-far-right-parties-claim-power-in-spain-274354245634",
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1796055658695_now_current_spain_sky_261130_S3_1920x1080-q0two2.jpg",
           "published": "2026-11-30T16:21:05+00:00",
-          "score": 8.1
+          "score": 8.09
         },
         {
           "rank": 7,
