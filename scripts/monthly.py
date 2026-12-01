@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """月度重大事件回顾：每月 1 号生成上个月的 10 件大事
 
-数据：四家英文媒体（BBC / CNN / VOA / NBC）+ 本月本地归档
+数据：三家英文媒体（BBC / VOA / NBC）+ 本月本地归档
 领域：国际政治 / 科学文明突破 / 航天 / 娱乐（按实际命中情况取舍，不强行凑满）
 产物：docs/monthly/YYYY-MM.md、docs/monthly/latest.md、docs/monthly/YYYY-MM.json
 """
@@ -23,9 +23,10 @@ spec.loader.exec_module(bf)
 WINDOW_DAYS = int(os.environ.get("MONTH_WINDOW_DAYS", "32"))
 TOP_N = int(os.environ.get("MONTH_TOP_N", "10"))
 CAT_CAP = int(os.environ.get("MONTH_CAT_CAP", "4"))
+NO_TRANSLATE = os.environ.get("NO_TRANSLATE", "0") == "1"
 
-DOMAINS = ["bbc.co.uk", "cnn.com", "voanews.com", "nbcnews.com"]
-DOMAIN_NAME = {"bbc.co.uk": "BBC News", "cnn.com": "CNN",
+DOMAINS = ["bbc.co.uk", "voanews.com", "nbcnews.com"]
+DOMAIN_NAME = {"bbc.co.uk": "BBC News",
                "voanews.com": "VOA", "nbcnews.com": "NBC"}
 
 CATEGORIES = {
@@ -84,7 +85,7 @@ def classify(title, summary):
 def score(item, cat, now):
     text = (item["title"] + " " + (item["summary"] or "")).lower()
     base = CATEGORIES[cat]["weight"] * 5
-    hits = sum(w for word, w in IMPACT_WORDS if word in text)
+    hits = sum(cfg_w for word, cfg_w in IMPACT_WORDS if word in text)
     if item["published"]:
         age = (now - item["published"]).days
         recency = max(0.0, 3.0 - age / 10.0)
@@ -100,7 +101,7 @@ JUNK_PATTERNS = ["bbc parliament", "questions,", "podcast", "newsletter", "live 
 
 def clean_title(title):
     """去掉 Google News 附加的来源后缀，例如 '... - BBC News'"""
-    return re.sub(r"\s*[-–|]\s*(BBC News|BBC|CNN News|CNN|NBC News|NBC|VOA News|VOA)\s*$",
+    return re.sub(r"\s*[-–|]\s*(BBC News|BBC|NBC News|NBC|VOA News|VOA)\s*$",
                   "", title.strip(), flags=re.I).strip()
 
 
@@ -114,7 +115,7 @@ def clean_summary(summary, title):
     s = (summary or "").strip()
     if s.lower().startswith(title.strip().lower()[:40]):
         s = s[len(title.strip()):].strip()
-    s = re.sub(r"\s*(BBC News|CNN|NBC News|VOA News|BBC|VOA)\s*$", "", s, flags=re.I)
+    s = re.sub(r"\s*(BBC News|NBC News|VOA News|BBC|VOA)\s*$", "", s, flags=re.I)
     return s if len(s) >= 30 else ""
 
 
@@ -148,26 +149,27 @@ def load_archives(now, days):
 
 def main():
     now = datetime.now(bf.CST)
-    target = now.replace(day=1) - timedelta(days=1)
+    target = (now.replace(day=1) - timedelta(days=1))
     month_key = target.strftime("%Y-%m")
     log("review month %s" % month_key)
 
     pool = load_archives(now, WINDOW_DAYS)
     log("archive items: %d" % len(pool))
 
-    cutoff = now - timedelta(days=WINDOW_DAYS)
     for cat, cfg in CATEGORIES.items():
         for domain in DOMAINS:
             url = GNEWS.format(domain=domain,
                                terms=urllib.parse.quote_plus(cfg["query"]),
                                days=WINDOW_DAYS)
             got = bf.parse_feed(bf.fetch(url), DOMAIN_NAME[domain])
+            cutoff = now - timedelta(days=WINDOW_DAYS)
             got = [i for i in got if i["published"] and i["published"] >= cutoff]
             log("%s / %s -> %d" % (cat, domain, len(got)))
             pool += got
 
     cands = []
     seen_titles, seen_urls = [], set()
+    cutoff = now - timedelta(days=WINDOW_DAYS)
     for item in pool:
         if not item["published"] or item["published"] < cutoff:
             continue
@@ -212,7 +214,8 @@ def main():
             fh.write(md)
     with open("docs/monthly/%s.json" % month_key, "w", encoding="utf-8") as fh:
         json.dump({"month": month_key, "generated_at": now.isoformat(), "total": len(chosen),
-                   "candidates": len(cands), "by_category": per_cat,
+                   "candidates": len(cands),
+                   "by_category": per_cat,
                    "items": [{"rank": i + 1, "category": it["category"], "source": it["source"],
                               "title_zh": it.get("title_zh"), "title_en": it["title"],
                               "summary_zh": it.get("summary_zh"), "url": it["link"],
@@ -226,13 +229,12 @@ def main():
 
 def build_md(items, now, month_key, cand_total):
     lines = ["# %s 月度重大事件回顾" % month_key, "",
-             "> 覆盖：过去约一个月（含本月本地归档）｜生成：%s｜来源：BBC News / CNN / VOA / NBC"
+             "> 覆盖：过去约一个月（含本月本地归档）｜生成：%s｜来源：BBC News / VOA / NBC"
              % now.strftime("%Y-%m-%d %H:%M"),
              "> 领域：国际政治 · 科学文明突破 · 航天 · 娱乐（按实际命中情况取舍，不强行凑满）", "",
              "## 一、概览", "", "| # | 领域 | 事件 |", "| --- | --- | --- |"]
     for i, it in enumerate(items, 1):
-        lines.append("| %d | %s | %s |" % (i, it["category"],
-                                          (it.get("title_zh") or it["title"])[:46]))
+        lines.append("| %d | %s | %s |" % (i, it["category"], (it.get("title_zh") or it["title"])[:46]))
 
     lines += ["", "## 二、逐条回顾", ""]
     for i, it in enumerate(items, 1):
@@ -245,7 +247,8 @@ def build_md(items, now, month_key, cand_total):
         lines += ["- 原文标题：%s" % it["title"],
                   "- 原文链接：<%s>" % it["link"], ""]
 
-    lines += ["---", "", "### 统计", "", "- 候选事件：%d 条" % cand_total,
+    lines += ["---", "", "### 统计", "",
+              "- 候选事件：%d 条" % cand_total,
               "- 最终入选：%d 件" % len(items), ""]
     for cat in CATEGORIES:
         n = sum(1 for it in items if it["category"] == cat)
