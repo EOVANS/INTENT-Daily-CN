@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """INTENT Daily CN 构建器
 
-板块一 国际要闻：BBC News / CNN / VOA / NBC（过去 24h，最多 8 条）
+板块一 国际要闻：BBC News / VOA / NBC（过去 24h，最多 8 条）
 板块二 AI 研究：OpenAI Research / Google DeepMind / Anthropic / arXiv cs.AI（过去 21 天，最多 5 条）
 产物：docs/feed.xml、docs/latest.md、docs/daily/YYYY-MM-DD.md、docs/latest.json、archive/YYYY-MM-DD.xml
 仅标准库。
@@ -21,9 +21,10 @@ AI_TOP_N = int(os.environ.get("AI_TOP_N", "5"))
 NO_TRANSLATE = os.environ.get("NO_TRANSLATE", "0") == "1"
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "EOVANS/INTENT-Daily-CN")
-RAW = "https://raw.githubusercontent.com/%s/main" % REPO
-FEED_URL = RAW + "/docs/feed.xml"
-MD_URL = RAW + "/docs/latest.md"
+SITE_BASE = os.environ.get("PAGES_BASE_URL",
+                           "https://eovans.github.io/%s" % REPO.split("/")[-1])
+FEED_URL = SITE_BASE + "/feed.xml"
+MD_URL = SITE_BASE + "/latest.md"
 SITE = "https://github.com/%s" % REPO
 
 UA = {"User-Agent": ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -33,9 +34,6 @@ UA = {"User-Agent": ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML,
 NEWS_SOURCES = {
     "BBC News": {"feeds": ["https://feeds.bbci.co.uk/news/world/rss.xml",
                            "http://feeds.bbci.co.uk/news/world/rss.xml"], "domain": "bbc.co.uk"},
-    "CNN": {"feeds": ["http://rss.cnn.com/rss/edition_world.rss",
-                      "https://rss.cnn.com/rss/edition_world.rss",
-                      "http://rss.cnn.com/rss/edition.rss"], "domain": "cnn.com"},
     "VOA": {"feeds": ["https://www.voanews.com/api/zrqoev-qqm",
                       "https://www.voanews.com/rss"], "domain": "voanews.com"},
     "NBC": {"feeds": ["https://feeds.nbcnews.com/nbcnews/public/world",
@@ -53,7 +51,8 @@ AI_SOURCES = {
                             "https://www.anthropic.com/news/rss.xml"],
                   "domain": "anthropic.com", "google": True},
     "arXiv cs.AI": {"feeds": ["http://export.arxiv.org/rss/cs.AI",
-                              "https://rss.arxiv.org/rss/cs.AI"], "domain": "arxiv.org"},
+                              "https://rss.arxiv.org/rss/cs.AI"], "domain": "arxiv.org",
+                    "google": True},
 }
 
 GOOGLE = "https://news.google.com/rss/search?q=site:%s+when:7d&hl=en-US&gl=US&ceid=US:en"
@@ -79,7 +78,7 @@ AI_KEYWORDS = [
     ("regulation", 3), ("breakthrough", 4), ("state-of-the-art", 5),
 ]
 
-SRC_TIER = {"BBC News": 1.0, "CNN": 1.0, "VOA": 0.9, "NBC": 0.9,
+SRC_TIER = {"BBC News": 1.0, "VOA": 0.9, "NBC": 0.9,
             "OpenAI Research": 1.0, "Google DeepMind": 1.0, "Anthropic": 1.0, "arXiv cs.AI": 0.85}
 
 
@@ -103,9 +102,9 @@ def fetch(url, timeout=25, retries=2):
 def strip_html(text):
     if not text:
         return ""
-    text = re.sub("<script.*?</script>", " ", text, flags=re.S | re.I)
-    text = re.sub("<style.*?</style>", " ", text, flags=re.S | re.I)
-    text = re.sub("<[^>]+>", " ", text)
+    text = re.sub(r"<script.*?</script>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
@@ -122,8 +121,7 @@ def pick_image(node, desc):
         if url and (el.get("type") or "").startswith("image"):
             return url
     if isinstance(desc, str):
-        m = re.search('<img[^>]+src="([^"]+)"', desc, re.I) or \
-            re.search("<img[^>]+src='([^']+)'", desc, re.I)
+        m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
         if m:
             return m.group(1)
     return ""
@@ -202,7 +200,7 @@ def translate(text):
 
 
 def norm(title):
-    return re.sub("[^0-9a-z]+", "", title.lower())[:80]
+    return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", title.lower())[:80]
 
 
 def score_item(item, now, keywords):
@@ -272,7 +270,7 @@ def build_rss(blocks, now):
            "<title>INTENT Daily CN · 每日国际要闻 + AI 研究动态</title>",
            "<link>%s</link>" % html.escape(SITE),
            '<atom:link href="%s" rel="self" type="application/rss+xml"/>' % html.escape(FEED_URL),
-           "<description><![CDATA[每日北京时间 07:35 自动更新。板块一：BBC News / CNN / VOA / NBC "
+           "<description><![CDATA[每日北京时间 07:35 自动更新。板块一：BBC News / VOA / NBC "
            "国际要闻；板块二：OpenAI Research / Google DeepMind / Anthropic / arXiv 的 AI 研究动态。]]></description>",
            "<language>zh-CN</language>",
            "<lastBuildDate>%s</lastBuildDate>" % format_datetime(now),
@@ -352,7 +350,7 @@ def main():
         item["summary_zh"] = translate(item["summary"][:220]) if item["summary"] else ""
         time.sleep(0.1)
 
-    blocks = [{"label": "一、国际要闻（BBC / CNN / VOA / NBC）",
+    blocks = [{"label": "一、国际要闻（BBC / VOA / NBC）",
                "desc": "过去 24 小时全球 Breaking News，按重要性降序。", "items": news},
               {"label": "二、AI 研究动态（OpenAI Research 等）",
                "desc": "OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。",
