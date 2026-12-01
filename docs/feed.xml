@@ -6,14 +6,74 @@
 <atom:link href="https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 04:28:34 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:08:33 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261129-israel-nd-268e93.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-01｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-01.md</link>
+<guid isPermaLink="false">https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml#2026-12-01</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">西班牙大选对欧洲意味着什么</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">西班牙的选举是一系列选举之一，如果其他地方的选民效仿西班牙的领导并拥抱右翼政党，这些选举可能会重塑非洲大陆。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · What Spain&#x27;s election means for Europe</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“我不会回去——我差点丧命”：幸存者讲述致命的加那利群岛穿越事件</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">年轻的西非移民在穿越大西洋上进行了一场致命的赌博，这可能需要长达两周的时间。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;I&#x27;m not going back - I nearly lost my life&#x27;: Survivors tell of deadly Canary Islands crossings</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928" style="color:#111827;text-decoration:none">西班牙右派胜利，为特朗普喝彩，震惊欧洲</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261130-spain-elex-mb-1029-9db314.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">周一，保守派和极右翼政党在西班牙选举中获胜，受到白宫和全球右翼人士的欢呼，给整个欧洲带来了冲击。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Spain’s right triumphs, cheering Trump and sending shock waves across Europe</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">蕾哈娜首次谈论在她家发生的“可怕”驾车枪击事件</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">一名 36 岁的女性因 3 月份的枪击事件而被指控谋杀未遂。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Rihanna speaks about &#x27;terrifying&#x27; drive-by shooting at her home for first time</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“人们已经让它看起来像埃尔多拉多了”：内容创作者为何访问布基纳法索</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">尽管有旅行警告，但来自世界各地的内容创作者仍然被吸引到布基纳法索。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;People made it seem like an El Dorado already&#x27;: Why content creators are visiting Burkina Faso</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/video/conservative-and-far-right-parties-claim-power-in-spain-274354245634" style="color:#111827;text-decoration:none">保守党和极右翼政党声称在西班牙掌权</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1796055658695_now_current_spain_sky_261130_S3_1920x1080-q0two2.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">西班牙选民八年来首次选出右翼政府，击败了长期担任西班牙首相的佩德罗·桑切斯。天空新闻的 Alistair Bunkall 报道选举引发冲击波</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Conservative and far-right parties claim power in Spain</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTVMSnJacjQyUll0QTFXMXhjemlYVHlZUklmSkRjYi1xY1dRYVg0akx3LUpDMmdQbnBEazdFNDZ2clV1VERmVWtEWnJuZlhrMHY4MmZzRHBkeVpSMmdvT3JPUDB0TF93dXlzN3hXekZFbmRSeU1RU2U2bEJyd0RfZHFFTVAxMTA4Z3lVUl9HT1IyVDVwbmZwOENycDAyX2RFS1HSAaQBQVVfeXFMUC0wM05FTzNQb2llWlUwcXlhN3RGaUwwMjhBSXV5Z0ZUWk9ZeGFwM1hHbWVxOTlrSzhlQUVqcEtkeHBCaHQ1N09ndWZNckZLYy1vaTljMnZrbzdUbGE1SF9Pdzl1bUI2UEhkb3JRX2YxQUQ5VTlidm9GVDM0eUZqdERxQjdCalRGN3ZMYkx1UkpRTlpIU0NmZWsycldNMU5jT0NtVWM?oc=5" style="color:#111827;text-decoration:none">台湾地方选举为2028年总统大选奠定基础 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">台湾地方选举为2028年总统大选奠定基础 美国之音 - 美国之音</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Taiwan’s local elections set stage for 2028 presidential race - VOA</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2V3YUttM2ptaXNWX3pyd0o0X2I0ODZYdEpDeDhkY3B5NXpKVkNIZXNmenl0ZjZGNU9TLU5pVkQ4QmEzbGRINlhHa2hnNkRYMFNzXy1uRk9welhJZTlNMFpyRzBaWWJLNzVsa0hhRHZvNE43Y0xxb0tnYmJkaXV3ZXVKRURDRjZnbkhvaFJGZHVHQ0RNYXFaQ3JhQzUxZElINW1KM19EZWNGR1YzUTBwTm1B0gG0AUFVX3lxTE9DSDVrUkRZUm5YTHJwTlJhbW0tYjgxMlFtQ1UtN1pGUklaOVI1a0YwdnVLbldaNGxyaHhod3g0WTVuZEduaWFBS3JuV1ZXdUY0TEpHTmU3VUotVXpYNDVUY3IzRXgtbFc1YUdGaU1xR3lySkFGelBXeVo2V0Q2NHhFdERWZ3VZLWVJek1aSGhaNUYzakhUdU1IRWM3a0dJdl9RUFJOLTVsaVVybkVOVzUyZ0RJMw?oc=5" style="color:#111827;text-decoration:none">致命的库纳尔爆炸后，联合国机构对学校安全表示担忧 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">致命的库纳尔爆炸后，联合国机构对学校安全表示担忧 美国之音 - 美国之音</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · UN agencies voice concern over safety of schools after deadly Kunar blast - VOA</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2611.36849" style="color:#111827;text-decoration:none">SpatialToM：为体现空间智能建模多智能体心理理论</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2611.36849v1 公告类型：交叉 摘要：空间智能不仅是自我中心的，而且从根本上来说是主体间的：它出现在我们感知的世界和其他主体的看不见的世界无缝地结合在一起的地方。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2605.04039" style="color:#111827;text-decoration:none">临床大语言模型中部署条件的安全性和准确性存在差异</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2605.04039v3 公告类型：replace-cross 摘要：临床大语言模型 (LLM) 通常通过增加模型大小、上下文长度、检索复杂性或推理时间计算来扩展，前提是假设</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Safety and accuracy diverge across deployment conditions in clinical large language models</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/" style="color:#111827;text-decoration:none">打开人工智能天气模型背后的数据集</a></h4>
+<p style="margin:0 0 8px"><img src="https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">基础降水和地球静止卫星数据集，可清晰观察地球。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Opening the datasets behind our AI weather models</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/business/customer-stories/netomi-2026" style="color:#111827;text-decoration:none">Netomi 为企业解锁代理网络</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Netomi unlocks the agentic web for the enterprise</p>]]></description>
+<pubDate>Tue, 01 Dec 2026 07:08:33 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-11-30｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-30.md</link>
@@ -362,69 +422,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9e8/live/05da8d30-e7d7-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9e8/live/05da8d30-e7d7-11f1-a094-5fdc692f3e33.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-11-24｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-24.md</link>
-<guid isPermaLink="false">https://raw.githubusercontent.com/EOVANS/INTENT-Daily-CN/main/docs/feed.xml#2026-11-24</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯核卫星报告后北约主席誓言防御太空威胁</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1177/live/c8dee990-e7a8-11f1-96e2-87034e8ab973.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">德国媒体称，俄罗斯计划在未来几周内向太空发射一颗携带核弹头的卫星。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Nato chief vows defence against space threat after Russian nuclear satellite reports</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯船只在利比亚遭到袭击说明乌克兰战争蔓延</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/363b/live/dab0da20-e771-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">弗兰克·加德纳写道，乌克兰在利比亚港口击沉一艘俄罗斯战舰，使战争的风险上升了一个档次。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · What strike on Russian ship in Libya says about spread of Ukraine war</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">乌克兰分享袭击利比亚附近俄罗斯船只的视频</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc6/live/7a950f50-e738-11f1-99b6-a35a62fa4264.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">泽连斯基总统表示，一艘俄罗斯军舰被击沉，一艘俄罗斯货船也被击沉。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ukraine shares video of strikes on Russian ships off Libya</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/ukraine/ukraine-sinks-russian-warship-merkury-libya-naval-drones-war-rcna610822" style="color:#111827;text-decoration:none">乌克兰在利比亚附近击沉俄罗斯军舰，这是战争的最新扩展</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261123-Merkury-ba-rs-0fa909.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">乌克兰已将与俄罗斯的战斗转移到北非海岸，声称在其最新的战争扩张中击沉了利比亚海岸附近的一艘军舰。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Ukraine sinks Russian warship off Libya in latest expansion of the war</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cr930y92dyx4o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">喜剧演员模仿特朗普的舞蹈动作，嘲笑加拿大新闻晚宴上的贸易谈判</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f36/live/7d4e5560-e758-11f1-b407-33329b1ec67a.png" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">模仿者是加拿大喜剧演员马克·克里奇，他对美国总统寻找新新闻秘书和美加贸易谈判进行了取笑。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Comedian impersonates Trump&#x27;s dance moves, mocks trade talks at Canada press dinner</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/video/don-toliver-concert-evacuated-after-unknown-substance-released-in-audience-274060357721" style="color:#111827;text-decoration:none">唐·托利弗 (Don Toliver) 英国音乐会因观众释放不明物质而被疏散</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1795485378039_now_topstory_dontoliver_england_evacuation_261123_S3_1920x1080-inuuqd.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">曼彻斯特唐·托利弗 (Don Toliver) 音乐会上释放的一种不明物质导致 12,000 人被疏散，当局正在调查。音乐会观众报告称，这导致咳嗽、眼睛灼热和呼吸困难</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Don Toliver concert in England evacuated after unknown substance released in audience</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/now/video/don-toliver-concert-in-u-k-forced-to-evacuate-after-unknown-substance-released-into-crowd-274030149515" style="color:#111827;text-decoration:none">唐·托利弗 (Don Toliver) 在英国举行的演唱会因“不明物质”释放到人群中而被迫撤离</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1795460099154_now_daily_a_dha_uk_tolliver_concert_evac_261123_S3_1920x1080-b0opk4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">警方称，在“不明物质”被释放到人群中后，数千名参加美国说唱歌手唐·托利弗 (Don Toliver) 演唱会的人从英国一个主要舞台疏散。 NBC 新闻的 Daniele Hamamdjian 报道</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Don Toliver concert in U.K. forced to evacuate after &#x27;unknown substance&#x27; released into crowd</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/world/united-kingdom/don-toliver-concert-evacuated-coop-live-unknown-substance-released-rcna610820" style="color:#111827;text-decoration:none">美国说唱歌手唐·托利弗(Don Toliver)演唱会释放“不明物质”后，人群撤离</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261123-manchester-3-rs-42dd6c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">英国曼彻斯特——警方表示，周日晚上，数千名参加美国说唱歌手唐·托利弗 (Don Toliver) 演唱会的观众被从英国一个主要舞台疏散，原因是“不明物质”被释放到人群中。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Crowd evacuated from American rapper Don Toliver’s concert after ‘unknown substance’ released</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/control-room" style="color:#111827;text-decoration:none">控制室：一个中央系统，用于跟踪和停止我们研究基础设施中的模型工作负载</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">了解 OpenAI 的控制室如何跟踪我们研究基础设施中的模型工作负载，并在出现安全问题时快速阻止它们。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Control Room: A central system to track and stop model workloads across our research infrastructure</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80SEl5Nm1XTnFSUk1iaEtQYkNkT3F5Ump1TkR1Y1lRQ1c5TllybllYUVhzQ2hOR3cxbzBSWUgwbC1BOFE1VjZiaDc0Rjd0S21NWFR0R3Y4MGg3UW14YzhHc1JrYUhRdm9kOUhnQVNnWDE?oc=5" style="color:#111827;text-decoration:none">回到可解释性的神经元基础，第 2 部分：将神经元用于安全应用</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">回到可解释性的神经元基础，第 2 部分：使用神经元进行安全应用 人类对齐科学博客</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/" style="color:#111827;text-decoration:none">Gemini Robotics 2.5 加速现实世界的通用灵活性</a></h4>
-<p style="margin:0 0 8px"><img src="https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">我们最强大的视觉-语言-动作模型增强了机器人的灵活性、可靠性和安全性</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Gemini Robotics 2.5 accelerates real-world general dexterity</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" style="color:#111827;text-decoration:none">通过代理和形式验证寻找更快的量子算法</a></h4>
-<p style="margin:0 0 8px"><img src="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">使用代理团队和形式验证来改进聚变和化学的量子算法。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Finding faster quantum algorithms with agents and formal verification</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>]]></description>
-<pubDate>Tue, 24 Nov 2026 07:03:50 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1177/live/c8dee990-e7a8-11f1-96e2-87034e8ab973.jpg" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1177/live/c8dee990-e7a8-11f1-96e2-87034e8ab973.jpg"/>
 </item>
 </channel>
 </rss>
