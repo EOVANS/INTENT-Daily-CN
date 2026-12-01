@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:09:18.960662+08:00",
+  "generated_at": "2026-12-01T20:06:47.775470+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -9,6 +9,17 @@
       "items": [
         {
           "rank": 1,
+          "source": "NBC",
+          "title_zh": "特朗普与以色列艾森科特举行第一次通话，警告伊朗不要发动新的袭击",
+          "title_en": "Trump holds 1st call with Israel’s Eisenkot as he warns against new Iran attack",
+          "summary_zh": "这只是一个电话。",
+          "url": "https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg",
+          "published": "2026-12-01T11:56:51+00:00",
+          "score": 13.59
+        },
+        {
+          "rank": 2,
           "source": "BBC News",
           "title_zh": "西班牙大选对欧洲意味着什么",
           "title_en": "What Spain's election means for Europe",
@@ -16,18 +27,7 @@
           "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
           "published": "2026-11-30T19:23:04+00:00",
-          "score": 11.51
-        },
-        {
-          "rank": 2,
-          "source": "BBC News",
-          "title_zh": "“我不会回去——我差点丧命”：幸存者讲述致命的加那利群岛穿越事件",
-          "title_en": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-          "summary_zh": "年轻的西非移民在穿越大西洋上进行了一场致命的赌博，这可能需要长达两周的时间。",
-          "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
-          "published": "2026-11-30T05:46:03+00:00",
-          "score": 10.94
+          "score": 11.3
         },
         {
           "rank": 3,
@@ -38,10 +38,32 @@
           "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261130-spain-elex-mb-1029-9db314.jpg",
           "published": "2026-11-30T11:02:37+00:00",
-          "score": 8.8
+          "score": 8.61
         },
         {
           "rank": 4,
+          "source": "BBC News",
+          "title_zh": "以色列极端分子纵火焚烧约旦河西岸教堂，引发愤怒",
+          "title_en": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+          "summary_zh": "两座教堂遭到破坏，其中一座严重受损，袭击者留下了写着“圣战”的涂鸦。",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg",
+          "published": "2026-12-01T11:36:02+00:00",
+          "score": 8.48
+        },
+        {
+          "rank": 5,
+          "source": "NBC",
+          "title_zh": "金正恩紧随特朗普抵达中国进行首次国事访问",
+          "title_en": "Kim Jong Un arrives for first state visit to China, following close behind Trump",
+          "summary_zh": "金正恩于周二抵达中国进行首次国事访问，不过比美国总统唐纳德·特朗普和俄罗斯领导人弗拉基米尔·普京希望的晚了两周。",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-kim-rs-b18043.jpg",
+          "published": "2026-12-01T06:37:36+00:00",
+          "score": 8.44
+        },
+        {
+          "rank": 6,
           "source": "BBC News",
           "title_zh": "蕾哈娜首次谈论在她家发生的“可怕”驾车枪击事件",
           "title_en": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
@@ -49,10 +71,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
           "published": "2026-11-30T20:25:07+00:00",
-          "score": 8.55
+          "score": 8.35
         },
         {
-          "rank": 5,
+          "rank": 7,
           "source": "BBC News",
           "title_zh": "“人们已经让它看起来像埃尔多拉多了”：内容创作者为何访问布基纳法索",
           "title_en": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
@@ -60,10 +82,10 @@
           "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg",
           "published": "2026-12-01T00:40:19+00:00",
-          "score": 8.23
+          "score": 8.02
         },
         {
-          "rank": 6,
+          "rank": 8,
           "source": "NBC",
           "title_zh": "保守党和极右翼政党声称在西班牙掌权",
           "title_en": "Conservative and far-right parties claim power in Spain",
@@ -71,29 +93,7 @@
           "url": "https://www.nbcnews.com/video/conservative-and-far-right-parties-claim-power-in-spain-274354245634",
           "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1796055658695_now_current_spain_sky_261130_S3_1920x1080-q0two2.jpg",
           "published": "2026-11-30T16:21:05+00:00",
-          "score": 8.09
-        },
-        {
-          "rank": 7,
-          "source": "VOA",
-          "title_zh": "台湾地方选举为2028年总统大选奠定基础 - 美国之音",
-          "title_en": "Taiwan’s local elections set stage for 2028 presidential race - VOA",
-          "summary_zh": "台湾地方选举为2028年总统大选奠定基础 美国之音 - 美国之音",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRTVMSnJacjQyUll0QTFXMXhjemlYVHlZUklmSkRjYi1xY1dRYVg0akx3LUpDMmdQbnBEazdFNDZ2clV1VERmVWtEWnJuZlhrMHY4MmZzRHBkeVpSMmdvT3JPUDB0TF93dXlzN3hXekZFbmRSeU1RU2U2bEJyd0RfZHFFTVAxMTA4Z3lVUl9HT1IyVDVwbmZwOENycDAyX2RFS1HSAaQBQVVfeXFMUC0wM05FTzNQb2llWlUwcXlhN3RGaUwwMjhBSXV5Z0ZUWk9ZeGFwM1hHbWVxOTlrSzhlQUVqcEtkeHBCaHQ1N09ndWZNckZLYy1vaTljMnZrbzdUbGE1SF9Pdzl1bUI2UEhkb3JRX2YxQUQ5VTlidm9GVDM0eUZqdERxQjdCalRGN3ZMYkx1UkpRTlpIU0NmZWsycldNMU5jT0NtVWM?oc=5",
-          "image": "",
-          "published": "2026-11-30T22:05:39+00:00",
-          "score": 7.76
-        },
-        {
-          "rank": 8,
-          "source": "VOA",
-          "title_zh": "致命的库纳尔爆炸后，联合国机构对学校安全表示担忧 - 美国之音",
-          "title_en": "UN agencies voice concern over safety of schools after deadly Kunar blast - VOA",
-          "summary_zh": "致命的库纳尔爆炸后，联合国机构对学校安全表示担忧 美国之音 - 美国之音",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2V3YUttM2ptaXNWX3pyd0o0X2I0ODZYdEpDeDhkY3B5NXpKVkNIZXNmenl0ZjZGNU9TLU5pVkQ4QmEzbGRINlhHa2hnNkRYMFNzXy1uRk9welhJZTlNMFpyRzBaWWJLNzVsa0hhRHZvNE43Y0xxb0tnYmJkaXV3ZXVKRURDRjZnbkhvaFJGZHVHQ0RNYXFaQ3JhQzUxZElINW1KM19EZWNGR1YzUTBwTm1B0gG0AUFVX3lxTE9DSDVrUkRZUm5YTHJwTlJhbW0tYjgxMlFtQ1UtN1pGUklaOVI1a0YwdnVLbldaNGxyaHhod3g0WTVuZEduaWFBS3JuV1ZXdUY0TEpHTmU3VUotVXpYNDVUY3IzRXgtbFc1YUdGaU1xR3lySkFGelBXeVo2V0Q2NHhFdERWZ3VZLWVJek1aSGhaNUYzakhUdU1IRWM3a0dJdl9RUFJOLTVsaVVybkVOVzUyZ0RJMw?oc=5",
-          "image": "",
-          "published": "2026-11-30T17:30:44+00:00",
-          "score": 7.59
+          "score": 7.91
         }
       ]
     },
@@ -109,7 +109,7 @@
           "url": "https://arxiv.org/abs/2611.36849",
           "image": "",
           "published": "2026-12-01T00:00:00-05:00",
-          "score": 20.75
+          "score": 20.57
         },
         {
           "rank": 2,
@@ -120,7 +120,7 @@
           "url": "https://arxiv.org/abs/2605.04039",
           "image": "",
           "published": "2026-12-01T00:00:00-05:00",
-          "score": 20.75
+          "score": 20.57
         },
         {
           "rank": 3,
@@ -135,35 +135,35 @@
         },
         {
           "rank": 4,
-          "source": "Google DeepMind",
-          "title_zh": "打开人工智能天气模型背后的数据集",
-          "title_en": "Opening the datasets behind our AI weather models",
-          "summary_zh": "基础降水和地球静止卫星数据集，可清晰观察地球。",
-          "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-          "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
-          "published": "2026-11-10T11:13:04+00:00",
-          "score": 9.0
+          "source": "OpenAI Research",
+          "title_zh": "为医疗团队推进计算机使用代理",
+          "title_en": "Advancing computer-use agents for healthcare teams",
+          "summary_zh": "",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "image": "",
+          "published": "2026-11-16T06:00:00+00:00",
+          "score": 8.0
         },
         {
           "rank": 5,
-          "source": "OpenAI Research",
-          "title_zh": "Netomi 为企业解锁代理网络",
-          "title_en": "Netomi unlocks the agentic web for the enterprise",
-          "summary_zh": "Netomi 的 Agentic 数字体验工作室使用 OpenAI 的前沿智能来塑造每个客户探索品牌的数字世界。",
-          "url": "https://openai.com/business/customer-stories/netomi-2026",
-          "image": "",
-          "published": "2026-11-30T08:00:00+00:00",
-          "score": 8.04
+          "source": "Google DeepMind",
+          "title_zh": "通过代理和形式验证寻找更快的量子算法",
+          "title_en": "Finding faster quantum algorithms with agents and formal verification",
+          "summary_zh": "使用代理团队和形式验证来改进聚变和化学的量子算法。",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
+          "published": "2026-11-23T16:59:40+00:00",
+          "score": 6.0
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 18,
-    "VOA": 6,
-    "NBC": 6,
-    "OpenAI Research": 58,
-    "Google DeepMind": 9,
+    "BBC News": 20,
+    "VOA": 12,
+    "NBC": 5,
+    "OpenAI Research": 54,
+    "Google DeepMind": 7,
     "Anthropic": 10,
     "arXiv cs.AI": 655
   }
