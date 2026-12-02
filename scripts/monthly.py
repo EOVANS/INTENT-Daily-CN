@@ -132,16 +132,9 @@ def similar(a, b):
     return len(ta & tb) / float(min(len(ta), len(tb))) >= 0.5
 
 
-def load_archives(now, days):
+def load_archives():
     items = []
-    cutoff = now - timedelta(days=days)
     for path in glob.glob("archive/*.xml"):
-        try:
-            day = datetime.strptime(os.path.basename(path)[:10], "%Y-%m-%d")
-        except ValueError:
-            continue
-        if day.date() < cutoff.date():
-            continue
         with open(path, "r", encoding="utf-8") as fh:
             items += bf.parse_feed(fh.read(), "归档")
     return items
@@ -149,11 +142,14 @@ def load_archives(now, days):
 
 def main():
     now = datetime.now(bf.CST)
-    target = (now.replace(day=1) - timedelta(days=1))
+    month_end = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    target = month_end - timedelta(days=1)
+    month_start = target.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     month_key = target.strftime("%Y-%m")
-    log("review month %s" % month_key)
+    log("review month %s (%s to %s)" % (month_key, month_start.isoformat(), month_end.isoformat()))
 
-    pool = load_archives(now, WINDOW_DAYS)
+    pool = [i for i in load_archives()
+            if i["published"] and month_start <= i["published"] < month_end]
     log("archive items: %d" % len(pool))
 
     for cat, cfg in CATEGORIES.items():
@@ -162,16 +158,14 @@ def main():
                                terms=urllib.parse.quote_plus(cfg["query"]),
                                days=WINDOW_DAYS)
             got = bf.parse_feed(bf.fetch(url), DOMAIN_NAME[domain])
-            cutoff = now - timedelta(days=WINDOW_DAYS)
-            got = [i for i in got if i["published"] and i["published"] >= cutoff]
+            got = [i for i in got if i["published"] and month_start <= i["published"] < month_end]
             log("%s / %s -> %d" % (cat, domain, len(got)))
             pool += got
 
     cands = []
     seen_titles, seen_urls = [], set()
-    cutoff = now - timedelta(days=WINDOW_DAYS)
     for item in pool:
-        if not item["published"] or item["published"] < cutoff:
+        if not item["published"] or not (month_start <= item["published"] < month_end):
             continue
         if item["link"].split("?")[0] in seen_urls:
             continue
