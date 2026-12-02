@@ -1,6 +1,6 @@
 # 2026-11 月度重大事件回顾
 
-> 覆盖：过去约一个月（含本月本地归档）｜生成：2026-12-01 15:09｜来源：BBC News / VOA / NBC
+> 覆盖：过去约一个月（含本月本地归档）｜生成：2026-12-02 09:27｜来源：BBC News / VOA / NBC
 > 领域：国际政治 · 科学文明突破 · 航天 · 娱乐（按实际命中情况取舍，不强行凑满）
 
 ## 一、概览
@@ -10,8 +10,8 @@
 | 1 | 国际政治 | 每日新闻·2026-11-18｜13条要闻 |
 | 2 | 国际政治 | 每日新闻·2026-12-01｜13条要闻 |
 | 3 | 国际政治 | 每日新闻·2026-11-19｜13条要闻 |
-| 4 | 娱乐 | 房屋建筑公司将在伍尔弗汉普顿开设第一家英国工厂 |
-| 5 | 国际政治 | 每日新闻·2026-11-30｜13条要闻 |
+| 4 | 国际政治 | 总理安迪·伯纳姆表示，手机紧急警报应首先使用英语 |
+| 5 | 娱乐 | 住房公司将在该市开设第一家英国工厂 |
 | 6 | 航天 | 中国航天任务升空，首位巴基斯坦宇航员登上太空 |
 | 7 | 娱乐 | 每日新闻·2026-11-23｜10条要闻 |
 | 8 | 科学与文明突破 | 猎浣熊犬 Rocker 在全国犬展上荣获最高奖项 |
@@ -33,7 +33,7 @@
 
 **领域**：国际政治　|　**来源**：归档　|　**时间**：2026-12-01
 
-一、国际要闻（BBC / VOA / NBC）过去24小时全球突发新闻，按强迫降序。 1. 西班牙大选对欧洲意味着什么 西班牙的其他选举是一系列选举之一，如果地方的代表效仿西班牙的领导并拥抱右翼政党，这些选举可能会摧毁非洲大陆。 来源：BBC新闻 · 西班牙大选对欧洲意味着什么 2. “我回去——我差点丧命不会”：
+一、国际要闻（BBC / VOA / NBC）过去24小时全球突发新闻，按重要性降序。 1. 特朗普与以色列艾森科特进行首次通话，警告伊朗不要发动新的袭击这只是一个电话。 来源：NBC · 特朗普与以色列艾森科特举行第一次通话，警告伊朗不要发动新的袭击 2. 大选对西班牙欧洲
 
 - 原文标题：每日新闻 · 2026-12-01｜13 条要闻
 - 原文链接：<https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-01.md>
@@ -47,21 +47,19 @@
 - 原文标题：每日新闻 · 2026-11-19｜13 条要闻
 - 原文链接：<https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-19.md>
 
-### 4. 房屋建筑公司将在伍尔弗汉普顿开设第一家英国工厂
+### 4. 总理安迪·伯纳姆表示，手机紧急警报应首先使用英语
+
+**领域**：国际政治　|　**来源**：BBC News　|　**时间**：2026-12-01
+
+- 原文标题：Emergency alerts to mobiles should be English first, says Prime Minister Andy Burnham - BBC
+- 原文链接：<https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DaEJVUENmRXhrYmlCM2xLQ3FfM1ZTU3JwM0dONEJndU5xMWdNUTFYM21zZ3o5Yl9IWTB2NHZ6dXJ3dklCNW9iUEo5U3BUT3BidmJEdHhQeWRqWjk5YXc?oc=5>
+
+### 5. 住房公司将在该市开设第一家英国工厂
 
 **领域**：娱乐　|　**来源**：BBC News　|　**时间**：2026-12-01
 
-- 原文标题：House building firm to open first UK factory in Wolverhampton - BBC
+- 原文标题：Housing firm to open first UK factory in city - BBC
 - 原文链接：<https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSXzUzaTVmVV82czZNbF9sRXBhWHdYQWRIX1hrYkZIcXhIUXVTSzg0UkpzTzlsQnVHQjQ4eTJMaUpFeHpvNDZLWHdVSW5BVF9kVzlHTlZCa2Q5WUc0ekE?oc=5>
-
-### 5. 每日新闻·2026-11-30｜13条要闻
-
-**领域**：国际政治　|　**来源**：归档　|　**时间**：2026-11-30
-
-一、国际要闻（BBC / VOA / NBC）过去24小时全球突发新闻，按暴力降序。 1.以色列内塔尼亚胡和艾森科特就联合政府举行选举，选举后僵局将继续以色列政治对手本杰明·内塔尼亚胡和加迪·艾森科特周日就组建民族团结政府的权力达成了巴勒斯坦权力机构，以打破上个月选举后的僵局。 来源：NBC·以色列内塔尼亚胡和艾森科特保持塔尔
-
-- 原文标题：每日新闻 · 2026-11-30｜13 条要闻
-- 原文链接：<https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-30.md>
 
 ### 6. 中国航天任务升空，首位巴基斯坦宇航员登上太空
 
@@ -104,7 +102,7 @@
 
 ### 统计
 
-- 候选事件：163 条
+- 候选事件：178 条
 - 最终入选：10 件
 
 - 国际政治：4 件
