@@ -1,13 +1,13 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-12-02T09:27:09.290964+08:00",
+  "generated_at": "2026-12-02T09:27:38.851617+08:00",
   "total": 10,
-  "candidates": 178,
+  "candidates": 150,
   "by_category": {
     "国际政治": 4,
-    "娱乐": 2,
     "航天": 3,
-    "科学与文明突破": 1
+    "娱乐": 1,
+    "科学与文明突破": 2
   },
   "items": [
     {
@@ -24,12 +24,12 @@
     {
       "rank": 2,
       "category": "国际政治",
-      "source": "归档",
-      "title_zh": "每日新闻·2026-12-01｜13条要闻",
-      "title_en": "每日新闻 · 2026-12-01｜13 条要闻",
-      "summary_zh": "一、国际要闻（BBC / VOA / NBC）过去24小时全球突发新闻，按重要性降序。 1. 特朗普与以色列艾森科特进行首次通话，警告伊朗不要发动新的袭击这只是一个电话。 来源：NBC · 特朗普与以色列艾森科特举行第一次通话，警告伊朗不要发动新的袭击 2. 大选对西班牙欧洲",
-      "url": "https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-01.md",
-      "published": "2026-12-01T12:06:47+00:00",
+      "source": "BBC News",
+      "title_zh": "以色列领导对手将举行重要会谈以打破选举僵局",
+      "title_en": "Israeli leadership rivals to hold critical talks to break election deadlock - BBC",
+      "summary_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGYldwYk80M0s5M0hVTDd3YnByTTI5LTRoS1piUHBxbENLVXlCTjQyNl9fSU1sRW5wT2lrTEVKQXVINWxrdkxSTldhWEZIcjlZbEFsckE4Vm9rcG5ENnc?oc=5",
+      "published": "2026-11-28T21:06:28+00:00",
       "score": 11.7
     },
     {
@@ -46,27 +46,16 @@
     {
       "rank": 4,
       "category": "国际政治",
-      "source": "BBC News",
-      "title_zh": "总理安迪·伯纳姆表示，手机紧急警报应首先使用英语",
-      "title_en": "Emergency alerts to mobiles should be English first, says Prime Minister Andy Burnham - BBC",
-      "summary_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DaEJVUENmRXhrYmlCM2xLQ3FfM1ZTU3JwM0dONEJndU5xMWdNUTFYM21zZ3o5Yl9IWTB2NHZ6dXJ3dklCNW9iUEo5U3BUT3BidmJEdHhQeWRqWjk5YXc?oc=5",
-      "published": "2026-12-01T10:52:51+00:00",
-      "score": 11.0
+      "source": "归档",
+      "title_zh": "每日新闻·2026-11-30｜13条要闻",
+      "title_en": "每日新闻 · 2026-11-30｜13 条要闻",
+      "summary_zh": "一、国际要闻（BBC / VOA / NBC）过去24小时全球突发新闻，按暴力降序。 1.以色列内塔尼亚胡和艾森科特就联合政府举行选举，选举后僵局将继续以色列政治对手本杰明·内塔尼亚胡和加迪·艾森科特周日就组建民族团结政府的权力达成了巴勒斯坦权力机构，以打破上个月选举后的僵局。 来源：NBC·以色列内塔尼亚胡和艾森科特保持塔尔",
+      "url": "https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-30.md",
+      "published": "2026-11-30T04:28:34+00:00",
+      "score": 10.71
     },
     {
       "rank": 5,
-      "category": "娱乐",
-      "source": "BBC News",
-      "title_zh": "住房公司将在该市开设第一家英国工厂",
-      "title_en": "Housing firm to open first UK factory in city - BBC",
-      "summary_zh": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSXzUzaTVmVV82czZNbF9sRXBhWHdYQWRIX1hrYkZIcXhIUXVTSzg0UkpzTzlsQnVHQjQ4eTJMaUpFeHpvNDZLWHdVSW5BVF9kVzlHTlZCa2Q5WUc0ekE?oc=5",
-      "published": "2026-12-01T06:23:22+00:00",
-      "score": 10.75
-    },
-    {
-      "rank": 6,
       "category": "航天",
       "source": "BBC News",
       "title_zh": "中国航天任务升空，首位巴基斯坦宇航员登上太空",
@@ -77,7 +66,7 @@
       "score": 10.4
     },
     {
-      "rank": 7,
+      "rank": 6,
       "category": "娱乐",
       "source": "归档",
       "title_zh": "每日新闻·2026-11-23｜10条要闻",
@@ -86,6 +75,17 @@
       "url": "https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-11-23.md",
       "published": "2026-11-23T03:56:47+00:00",
       "score": 9.86
+    },
+    {
+      "rank": 7,
+      "category": "科学与文明突破",
+      "source": "BBC News",
+      "title_zh": "伦敦学校是英国第一所获得全球奖项的学校",
+      "title_en": "London school first in England to win global prize - BBC",
+      "summary_zh": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0d3J4TDFENWY2U0RwUEFNcXp0SjFkeGtHRFhiUjFBWEtKckNjMjNiY1ZhaFdEcmEtWU5fTV9qQjB0UzBUV3liVmNkOWRTOXZKc2FLdTVSMG9YYXV5U1E?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "score": 9.8
     },
     {
       "rank": 8,
