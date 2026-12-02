@@ -20,7 +20,6 @@ concurrency:
 
 jobs:
   build:
-    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -47,6 +46,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "no changes to commit"
           else
-            git commit -m "monthly: $(TZ=Asia/Shanghai date +%Y-%m) 月度重大事件回顾"
+            git commit -m "monthly: 上月重大事件回顾"
             git push
           fi
