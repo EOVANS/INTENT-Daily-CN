@@ -1,99 +1,97 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-01（北京时间）｜**生成**：20:06｜每日 07:35 自动更新
+> **日期**：2026-12-02（北京时间）｜**生成**：09:37｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 特朗普与以色列艾森科特举行第一次通话，警告伊朗不要发动新的袭击
+### 1. 俄罗斯在重大白天袭击中袭击了乌克兰主要桥梁
+
+莫斯科向乌克兰发射弹道导弹和巡航导弹，造成基辅 5 人死亡、50 多人受伤。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Russia strikes key Ukrainian bridge in major daytime attack
+- **发布时间**：2026-12-01 23:58
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss>
+
+### 2. 专家表示，金正恩访华提供了在二十国集团峰会前协调对美立场的机会 - 美国之音
+
+专家称，金正恩访华提供了在二十国集团峰会前协调对美立场的机会 美国之音 - 美国之音
+
+- **来源**：VOA
+- **原文标题**：Kim’s China visit offers opportunity to coordinate positions toward US ahead of G20, experts say - VOA
+- **发布时间**：2026-12-02 00:52
+- **原文链接**：<https://news.google.com/rss/articles/CBMic0FVX3lxTE1RcUxOMzNIZU5POTgwNWp0WEt4OFo4cmpMbXhTcDdnMG1UN1lwOGo4WTI0eDhhNjAwRVFTV0xNWTc2b19jWDY2S3Z1SXR0aktvdW9CcHVxQ2ZMXzlMSDhXWGJhU2NucHRBeTFkZkFIdkFuOGPSAXZBVV95cUxQRVU0YU96THlsb1NmcUpVTU13UHlhemhsSF9FWU5MTXktX185VFhHTDZwUjFhT1k1RjRiWXZ4WjlWeElzRUs3X3FlQk03Ri1VNEpic2IyVHM3MVdFMlNlUkZTQXk5blQyeHlZRXFMdXlLYXJtOVZ3?oc=5>
+
+### 3. 联合国称以色列和真主党可能在黎巴嫩冲突中犯下战争罪
+
+以色列否认该报告存在偏见，称联合国人权办公室传达的信息是“恐怖主义是有代价的”。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg)
+
+- **来源**：BBC News
+- **原文标题**：UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
+- **发布时间**：2026-12-02 01:47
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss>
+
+### 4. 西班牙获胜者发誓要执政，但不会不惜一切代价保住权力
+
+保守党赢得了周日的选举，但如果没有反移民政党 Vox 的支持，就无法获得多数席位。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Spain's vote-winner vows to govern but not cling to power at all costs
+- **发布时间**：2026-12-01 23:36
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss>
+
+### 5. 特朗普与以色列前将军艾森科特举行首次通话，距离驱逐内塔尼亚胡又近了一步
 
 这只是一个电话。
 
 ![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg)
 
 - **来源**：NBC
-- **原文标题**：Trump holds 1st call with Israel’s Eisenkot as he warns against new Iran attack
+- **原文标题**：Trump holds first call with Israel’s Eisenkot as ex-general moves closer to ousting Netanyahu
 - **发布时间**：2026-12-01 19:56
 - **原文链接**：<https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141>
 
-### 2. 西班牙大选对欧洲意味着什么
+### 6. 联合国告诉BBC，它将终止对从美国驱逐到喀麦隆的第三国移民的支持
 
-西班牙的选举是一系列选举之一，如果其他地方的选民效仿西班牙的领导并拥抱右翼政党，这些选举可能会重塑非洲大陆。
+国际移民组织表示，此举是在喀麦隆拒绝改善被驱逐到那里的移民的条件之后采取的。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg)
-
-- **来源**：BBC News
-- **原文标题**：What Spain's election means for Europe
-- **发布时间**：2026-12-01 03:23
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss>
-
-### 3. 西班牙右派胜利，为特朗普喝彩，震惊欧洲
-
-周一，保守派和极右翼政党在西班牙选举中获胜，受到白宫和全球右翼人士的欢呼，给整个欧洲带来了冲击。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261130-spain-elex-mb-1029-9db314.jpg)
-
-- **来源**：NBC
-- **原文标题**：Spain’s right triumphs, cheering Trump and sending shock waves across Europe
-- **发布时间**：2026-11-30 19:02
-- **原文链接**：<https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928>
-
-### 4. 以色列极端分子纵火焚烧约旦河西岸教堂，引发愤怒
-
-两座教堂遭到破坏，其中一座严重受损，袭击者留下了写着“圣战”的涂鸦。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Israeli extremists set fire to churches in West Bank, drawing outrage
-- **发布时间**：2026-12-01 19:36
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：UN tells BBC it's ending support for third country migrants deported from US to Cameroon
+- **发布时间**：2026-12-02 03:24
+- **原文链接**：<https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss>
 
-### 5. 金正恩紧随特朗普抵达中国进行首次国事访问
+### 7. 金正恩紧随特朗普抵达中国进行首次国事访问
 
 金正恩于周二抵达中国进行首次国事访问，不过比美国总统唐纳德·特朗普和俄罗斯领导人弗拉基米尔·普京希望的晚了两周。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-kim-rs-b18043.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-kim-xi-rs-15dd12.jpg)
 
 - **来源**：NBC
-- **原文标题**：Kim Jong Un arrives for first state visit to China, following close behind Trump
+- **原文标题**：Kim Jong Un arrives for his first state visit to China, following close behind Trump
 - **发布时间**：2026-12-01 14:37
 - **原文链接**：<https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927>
 
-### 6. 蕾哈娜首次谈论在她家发生的“可怕”驾车枪击事件
+### 8. 金正恩对中国进行国事访问对美国意味着什么
 
-一名 36 岁的女性因 3 月份的枪击事件而被指控谋杀未遂。
+金正恩乘坐装甲列车抵达北京进行罕见的国事访问，这标志着中朝关系正在深化，特朗普对与朝鲜领导人会面的想法表示欢迎。 NBC 新闻的 Janis Mackey Frayer 报道
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Rihanna speaks about 'terrifying' drive-by shooting at her home for first time
-- **发布时间**：2026-12-01 04:25
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss>
-
-### 7. “人们已经让它看起来像埃尔多拉多了”：内容创作者为何访问布基纳法索
-
-尽管有旅行警告，但来自世界各地的内容创作者仍然被吸引到布基纳法索。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg)
-
-- **来源**：BBC News
-- **原文标题**：'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso
-- **发布时间**：2026-12-01 08:40
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss>
-
-### 8. 保守党和极右翼政党声称在西班牙掌权
-
-西班牙选民八年来首次选出右翼政府，击败了长期担任西班牙首相的佩德罗·桑切斯。天空新闻的 Alistair Bunkall 报道选举引发冲击波
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1796055658695_now_current_spain_sky_261130_S3_1920x1080-q0two2.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796163561416_now_daily_b_kim_jong_un_china_visit_261201_S3_1920x1080-vvux0x.jpg)
 
 - **来源**：NBC
-- **原文标题**：Conservative and far-right parties claim power in Spain
-- **发布时间**：2026-12-01 00:21
-- **原文链接**：<https://www.nbcnews.com/video/conservative-and-far-right-parties-claim-power-in-spain-274354245634>
+- **原文标题**：What the Kim Jong Un state visit to China could mean for the U.S.
+- **发布时间**：2026-12-02 06:19
+- **原文链接**：<https://www.nbcnews.com/now/video/what-the-kim-jong-un-state-visit-to-china-could-mean-for-the-u-s-274453573745>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
@@ -133,16 +131,12 @@ OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监�
 - **发布时间**：2026-11-16 14:00
 - **原文链接**：<https://openai.com/index/advancing-computer-use-for-healthcare-teams>
 
-### 5. 通过代理和形式验证寻找更快的量子算法
-
-使用代理团队和形式验证来改进聚变和化学的量子算法。
-
-![Google DeepMind](https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo)
+### 5. CellGemma：预测细胞反应以帮助加速癌症研究
 
 - **来源**：Google DeepMind
-- **原文标题**：Finding faster quantum algorithms with agents and formal verification
-- **发布时间**：2026-11-24 00:59
-- **原文链接**：<https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/>
+- **原文标题**：CellGemma: Predicting cell responses to help accelerate cancer research
+- **发布时间**：2026-12-02 01:01
+- **原文链接**：<https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/>
 
 ---
 
@@ -150,11 +144,11 @@ OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 20 |
-| VOA | 12 |
-| NBC | 5 |
+| BBC News | 18 |
+| VOA | 6 |
+| NBC | 6 |
 | OpenAI Research | 54 |
-| Google DeepMind | 7 |
+| Google DeepMind | 8 |
 | Anthropic | 10 |
 | arXiv cs.AI | 655 |
 
