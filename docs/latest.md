@@ -1,88 +1,57 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-02（北京时间）｜**生成**：09:37｜每日 07:35 自动更新
+> **日期**：2026-12-03（北京时间）｜**生成**：02:26｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 俄罗斯在重大白天袭击中袭击了乌克兰主要桥梁
+### 1. 乌克兰称德国驻基辅大使馆在俄罗斯无人机袭击中受损，造成八人死亡
 
-莫斯科向乌克兰发射弹道导弹和巡航导弹，造成基辅 5 人死亡、50 多人受伤。
+当地官员称，俄罗斯空袭乌克兰第二大城市哈尔科夫的主要巴士总站，造成另外六人死亡。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Russia strikes key Ukrainian bridge in major daytime attack
-- **发布时间**：2026-12-01 23:58
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss>
-
-### 2. 专家表示，金正恩访华提供了在二十国集团峰会前协调对美立场的机会 - 美国之音
-
-专家称，金正恩访华提供了在二十国集团峰会前协调对美立场的机会 美国之音 - 美国之音
-
-- **来源**：VOA
-- **原文标题**：Kim’s China visit offers opportunity to coordinate positions toward US ahead of G20, experts say - VOA
-- **发布时间**：2026-12-02 00:52
-- **原文链接**：<https://news.google.com/rss/articles/CBMic0FVX3lxTE1RcUxOMzNIZU5POTgwNWp0WEt4OFo4cmpMbXhTcDdnMG1UN1lwOGo4WTI0eDhhNjAwRVFTV0xNWTc2b19jWDY2S3Z1SXR0aktvdW9CcHVxQ2ZMXzlMSDhXWGJhU2NucHRBeTFkZkFIdkFuOGPSAXZBVV95cUxQRVU0YU96THlsb1NmcUpVTU13UHlhemhsSF9FWU5MTXktX185VFhHTDZwUjFhT1k1RjRiWXZ4WjlWeElzRUs3X3FlQk03Ri1VNEpic2IyVHM3MVdFMlNlUkZTQXk5blQyeHlZRXFMdXlLYXJtOVZ3?oc=5>
-
-### 3. 联合国称以色列和真主党可能在黎巴嫩冲突中犯下战争罪
-
-以色列否认该报告存在偏见，称联合国人权办公室传达的信息是“恐怖主义是有代价的”。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg)
 
 - **来源**：BBC News
-- **原文标题**：UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict
-- **发布时间**：2026-12-02 01:47
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says
+- **发布时间**：2026-12-03 02:22
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss>
 
-### 4. 西班牙获胜者发誓要执政，但不会不惜一切代价保住权力
+### 2. 沃伦·巴菲特的数十亿美元将流向何处？
 
-保守党赢得了周日的选举，但如果没有反移民政党 Vox 的支持，就无法获得多数席位。
+巴菲特被广泛认为是世界上最成功的投资者，他承诺将其99%以上的财富捐赠给慈善事业。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Spain's vote-winner vows to govern but not cling to power at all costs
-- **发布时间**：2026-12-01 23:36
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss>
-
-### 5. 特朗普与以色列前将军艾森科特举行首次通话，距离驱逐内塔尼亚胡又近了一步
-
-这只是一个电话。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg)
-
-- **来源**：NBC
-- **原文标题**：Trump holds first call with Israel’s Eisenkot as ex-general moves closer to ousting Netanyahu
-- **发布时间**：2026-12-01 19:56
-- **原文链接**：<https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141>
-
-### 6. 联合国告诉BBC，它将终止对从美国驱逐到喀麦隆的第三国移民的支持
-
-国际移民组织表示，此举是在喀麦隆拒绝改善被驱逐到那里的移民的条件之后采取的。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg)
 
 - **来源**：BBC News
-- **原文标题**：UN tells BBC it's ending support for third country migrants deported from US to Cameroon
-- **发布时间**：2026-12-02 03:24
-- **原文链接**：<https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Where will Warren Buffett's billions go?
+- **发布时间**：2026-12-02 21:11
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss>
 
-### 7. 金正恩紧随特朗普抵达中国进行首次国事访问
+### 3. 亿万富翁投资者沃伦·巴菲特去世，享年 96 岁，奥巴马和克林顿带头悼念
 
-金正恩于周二抵达中国进行首次国事访问，不过比美国总统唐纳德·特朗普和俄罗斯领导人弗拉基米尔·普京希望的晚了两周。
+据《福布斯》报道，巴菲特是世界第七大富豪，并以承诺捐出大部分财产而闻名。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-kim-xi-rs-15dd12.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6371/live/ac15eec0-ee57-11f1-99a1-253766e7ad8b.jpg)
 
-- **来源**：NBC
-- **原文标题**：Kim Jong Un arrives for his first state visit to China, following close behind Trump
-- **发布时间**：2026-12-01 14:37
-- **原文链接**：<https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927>
+- **来源**：BBC News
+- **原文标题**：Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96
+- **发布时间**：2026-12-02 17:37
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss>
 
-### 8. 金正恩对中国进行国事访问对美国意味着什么
+### 4. 卢比奥警告乌克兰战争有蔓延到其他国家的风险
+
+美国国务卿在布鲁塞尔举行的北约峰会上发表讲话，盟国越来越担心敌对行动可能在北约领土上蔓延。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Rubio warns Ukraine war risks spreading into other countries
+- **发布时间**：2026-12-03 01:43
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss>
+
+### 5. 金正恩对中国进行国事访问对美国意味着什么
 
 金正恩乘坐装甲列车抵达北京进行罕见的国事访问，这标志着中朝关系正在深化，特朗普对与朝鲜领导人会面的想法表示欢迎。 NBC 新闻的 Janis Mackey Frayer 报道
 
@@ -93,27 +62,60 @@
 - **发布时间**：2026-12-02 06:19
 - **原文链接**：<https://www.nbcnews.com/now/video/what-the-kim-jong-un-state-visit-to-china-could-mean-for-the-u-s-274453573745>
 
+### 6. 金正恩在中国喝茶并游览，邻国誓言深化合作
+
+中国和朝鲜发誓要深化合作——周三，当金正恩与国家主席习近平一起在一座前皇家大院喝茶时，这两个邻国表现出了日益密切的关系。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261202-xi-kim-rs-a6f307.jpg)
+
+- **来源**：NBC
+- **原文标题**：Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation
+- **发布时间**：2026-12-02 19:42
+- **原文链接**：<https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323>
+
+### 7. 印度通过法案扩大议会规模并为女性保留三分之一席位
+
+印度议会下院通过了一项扩大国家立法机构规模并为女性保留更多席位的法案。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261202-modi-rs-a59986.jpg)
+
+- **来源**：NBC
+- **原文标题**：India passes bill to expand Parliament and reserve a third of seats for women
+- **发布时间**：2026-12-02 17:02
+- **原文链接**：<https://www.nbcnews.com/world/india/india-passes-bill-expand-parliament-reserve-third-seats-women-rcna612321>
+
+### 8. 爱沙尼亚关闭所有通往俄罗斯的过境点，造成家庭分裂
+
+爱沙尼亚于 12 月 1 日午夜关闭了与俄罗斯的桥梁和边境口岸，理由是一家国防承包商涉嫌遭到破坏袭击。双方家庭面临分离。 NBC 新闻的 Raf Sanchez 报道。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796163542953_now_daily_b_estonia_shuts_down_crossings_261201_S3_1920x1080-7lvh21.jpg)
+
+- **来源**：NBC
+- **原文标题**：Estonia shuts all border crossings to Russia, dividing families
+- **发布时间**：2026-12-02 06:19
+- **原文链接**：<https://www.nbcnews.com/now/video/estonia-shuts-all-border-crossings-to-russia-dividing-families-274454597660>
+
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. SpatialToM：为体现空间智能建模多智能体心理理论
+### 1. 图像中是谁？对多模态大型语言模型中的任何身份匿名化进行基准测试
 
-arXiv:2611.36849v1 公告类型：交叉 摘要：空间智能不仅是自我中心的，而且从根本上来说是主体间的：它出现在我们感知的世界和其他主体的看不见的世界无缝地结合在一起的地方。
-
-- **来源**：arXiv cs.AI
-- **原文标题**：SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence
-- **发布时间**：2026-12-01 13:00
-- **原文链接**：<https://arxiv.org/abs/2611.36849>
-
-### 2. 临床大语言模型中部署条件的安全性和准确性存在差异
-
-arXiv:2605.04039v3 公告类型：replace-cross 摘要：临床大语言模型 (LLM) 通常通过增加模型大小、上下文长度、检索复杂性或推理时间计算来扩展，前提是假设
+arXiv:2612.01883v1 公告类型：新 摘要：我们研究了多模态大型语言模型（MLLM）中防止任何个人身份泄露的新问题。为了在这个新的环境中实现标准化评估
 
 - **来源**：arXiv cs.AI
-- **原文标题**：Safety and accuracy diverge across deployment conditions in clinical large language models
-- **发布时间**：2026-12-01 13:00
-- **原文链接**：<https://arxiv.org/abs/2605.04039>
+- **原文标题**：Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models
+- **发布时间**：2026-12-02 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.01883>
+
+### 2. 用于集成大气科学中最先进的人工智能预报模型的多智能体人工智能平台
+
+arXiv:2612.00613v1 公告类型：新 摘要：数据驱动的 NWP 模拟器，例如 Pangu-Weather、FuXi、ECMWF AIFS 和 Google WeatherNext2，现在可以与基于操作物理的系统相媲美，其推理能力只是其一小部分
+
+- **来源**：arXiv cs.AI
+- **原文标题**：A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences
+- **发布时间**：2026-12-02 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.00613>
 
 ### 3. 管理前沿人工智能风险：从培训到部署
 
@@ -144,12 +146,12 @@ OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 18 |
-| VOA | 6 |
-| NBC | 6 |
+| BBC News | 26 |
+| VOA | 13 |
+| NBC | 4 |
 | OpenAI Research | 54 |
 | Google DeepMind | 8 |
-| Anthropic | 10 |
-| arXiv cs.AI | 655 |
+| Anthropic | 8 |
+| arXiv cs.AI | 581 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
