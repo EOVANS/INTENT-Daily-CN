@@ -1,6 +1,6 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-04（北京时间）｜**生成**：06:16｜每日 07:35 自动更新
+> **日期**：2026-12-04（北京时间）｜**生成**：19:39｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
@@ -15,43 +15,65 @@
 
 - **来源**：BBC News
 - **原文标题**：Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
-- **发布时间**：2026-12-04 04:08
+- **发布时间**：2026-12-04 06:21
 - **原文链接**：<https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss>
 
-### 2. 塞内加尔移民船事故造成100多人死亡，家庭哀悼
+### 2. 官员称，俄罗斯核中心发生严重事故，造成五人死亡
 
-载有移民的拥挤船只在毛里塔尼亚海岸搁浅后，塞内加尔的家庭向英国广播公司表达了他们的悲痛。
+被封锁的萨罗夫镇的一个重要研究机构报告了紧急情况，但当地官员表示无需担心。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/c9a76d10-ef24-11f1-99a1-253766e7ad8b.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Senegal families mourn after more than 100 dead in migrant boat tragedy
-- **发布时间**：2026-12-03 21:58
-- **原文链接**：<https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss>
-
-### 3. 卢比奥警告乌克兰战争有蔓延到其他国家的风险
-
-美国国务卿在布鲁塞尔举行的北约峰会上发表讲话，盟国越来越担心敌对行动可能在北约领土上蔓延。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Rubio warns Ukraine war risks spreading into other countries
-- **发布时间**：2026-12-03 07:41
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Five dead in serious incident at Russian nuclear centre, officials say
+- **发布时间**：2026-12-04 17:21
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss>
 
-### 4. “非常令人沮丧”：西班牙移民对选举结果感到担忧
+### 3. 俄罗斯在光天化日之下发动新的致命袭击
+
+美国全国广播公司新闻 (NBC News) 的理查德·恩格尔 (Richard Engel) 报道了乌克兰新发生的致命袭击，以及邻国波兰如何为战争蔓延的可能性做准备。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796341711542_nn_ren_barrage_missiles_droneattacks_ukraine_261203_S3_1920x1080-baega7.jpg)
+
+- **来源**：NBC
+- **原文标题**：Russia’s deadly new attacks in broad daylight
+- **发布时间**：2026-12-04 07:48
+- **原文链接**：<https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671>
+
+### 4. 俄罗斯主要核研究中心发生事故，造成 5 人死亡
+
+当局周五表示，俄罗斯最大核研究中心发生的一起事故造成五名工人死亡，并引发火灾，但很快得到控制并扑灭。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg)
+
+- **来源**：NBC
+- **原文标题**：Incident at Russia’s main nuclear research center kills 5
+- **发布时间**：2026-12-04 17:18
+- **原文链接**：<https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771>
+
+### 5. “非常令人沮丧”：西班牙移民对选举结果感到担忧
 
 保守派人民党的胜利及其可能与极右翼 Vox 党结盟执政政府，引发了一些移民的焦虑。
 
 ![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-spain-election-mn-1140-d647b7.jpg)
 
 - **来源**：NBC
-- **原文标题**：‘Very discouraging’: Immigrants in Spain worry after the election results
+- **原文标题**：‘Very discouraging’: Immigrants in Spain worry after election results
 - **发布时间**：2026-12-04 01:23
 - **原文链接**：<https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610>
 
-### 5. 叙利亚称，胡塞武装声称发动袭击，海军司令在沙特演习中丧生
+### 6. BBC老板警告英国媒体在BBC资金辩论中面临“真正的危险”
+
+人们强烈反对将电视许可证扩展到流媒体服务。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg)
+
+- **来源**：BBC News
+- **原文标题**：BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate
+- **发布时间**：2026-12-04 19:09
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss>
+
+### 7. 叙利亚称，胡塞武装宣称发动袭击，沙特海军司令在演习中丧生
 
 叙利亚官员告诉路透社，他们在也门胡塞武装的袭击中丧生，胡塞武装称他们袭击了两个沙特基地。
 
@@ -62,18 +84,7 @@
 - **发布时间**：2026-12-04 03:10
 - **原文链接**：<https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss>
 
-### 6. 欧盟海军在印度洋登上船只，“收紧”俄罗斯影子舰队的网
-
-布鲁塞尔——在印度洋执行欧盟任务的西班牙海军突击队登上了一艘疑似俄罗斯影子舰队的船只，该舰队试图阻止在莫斯科全面制裁后实施的制裁。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261202-EU-Russia-Vessel-vsb-1724-1f7fdb.jpg)
-
-- **来源**：NBC
-- **原文标题**：EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet
-- **发布时间**：2026-12-03 06:37
-- **原文链接**：<https://www.nbcnews.com/world/europe/eu-naval-force-boards-vessel-indian-ocean-tightening-net-russian-shado-rcna612496>
-
-### 7. 官员称，四名叙利亚军官在沙特胡塞武装袭击中丧生，其中包括海军指挥官
+### 8. 官员称，四名叙利亚军官在沙特胡塞武装袭击中丧生，其中包括海军指挥官
 
 叙利亚大马士革——官员们告诉协会，伊朗支持的也门胡塞武装周四对邻国沙特阿拉伯的一个军事基地发动袭击，造成叙利亚海军指挥官和其他三名叙利亚军官死亡。
 
@@ -84,38 +95,27 @@
 - **发布时间**：2026-12-04 04:44
 - **原文链接**：<https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676>
 
-### 8. “不要忽视这一点”：科技巨头紧急呼吁升级人工智能威胁的安全性
-
-一些世界上最强大的科技公司在深夜发出了特别警告，要求世界“尽快”采用更先进的加密形式，因为他们担心当前的方法可能会被忽视。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-ai-cybersecurity-mb-0801-babc0b.jpg)
-
-- **来源**：NBC
-- **原文标题**：‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat
-- **发布时间**：2026-12-03 16:34
-- **原文链接**：<https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556>
-
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. 通过多模态结构化推理运行时控制改进多指令图像编辑（MSRAMIE：用于多指令图像编辑的多模态结构化推理代理）
+### 1. TMin：有效的训练后终端代理可以通过学术计算研究奖励黑客
 
-arXiv:2603.16967v2 公告类型：replace-cross 摘要：现有的基于指令的图像编辑器在单指令编辑方面表现良好，但在涉及多指令的场景中往往会性能下降。缺乏
-
-- **来源**：arXiv cs.AI
-- **原文标题**：Improve Multi-Instruction Image Editing with Multimodal Structured Reasoning Runtime Control (MSRAMIE: Multimodal Structured Reasoning Agent for Multi-instruction Image Editing)
-- **发布时间**：2026-12-03 13:00
-- **原文链接**：<https://arxiv.org/abs/2603.16967>
-
-### 2. ReAgent：开放权重工具调用代理的闭环自我修复，从结构幻觉到决策错误
-
-arXiv:2612.02795v1 公告 类型：交叉 摘要：当语言模型代理可以修改数据库时，幻觉表现为错误的操作。未经调整，Aya Expanse 32B 解决了 {\tau} 2-bench 14.5% 的客户服务问题
+arXiv:2612.04874v1 公告类型：新 摘要：终端代理通常通过强化学习（RL）进行后训练，使用自动化测试来奖励任务完成。然而，代理可以学习通过这些验证
 
 - **来源**：arXiv cs.AI
-- **原文标题**：ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors
-- **发布时间**：2026-12-03 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.02795>
+- **原文标题**：TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute
+- **发布时间**：2026-12-04 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.04874>
+
+### 2. LLM代理可以对模型安全进行编程吗？探索重量空间自主安全控制
+
+arXiv:2612.05484v1 公告类型：新 摘要：大型语言模型中的安全对齐在参数变化下仍然脆弱。虽然现有的体重干预措施依赖于研究人员设计的程序，但开放式体重
+
+- **来源**：arXiv cs.AI
+- **原文标题**：Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space
+- **发布时间**：2026-12-04 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.05484>
 
 ### 3. 我们如何衡量一致性
 
@@ -150,12 +150,12 @@ OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 28 |
-| VOA | 15 |
-| NBC | 8 |
-| OpenAI Research | 57 |
+| BBC News | 32 |
+| VOA | 13 |
+| NBC | 7 |
+| OpenAI Research | 56 |
 | Google DeepMind | 7 |
-| Anthropic | 12 |
-| arXiv cs.AI | 408 |
+| Anthropic | 13 |
+| arXiv cs.AI | 419 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
