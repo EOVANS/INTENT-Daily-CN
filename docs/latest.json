@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T19:39:05.735634+08:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:41:06.718918+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱",
-          "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "summary_zh": "大量的无人机和导弹已经压垮了防空系统，并在基辅造成了流血事件。",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-          "published": "2026-12-03T22:21:29+00:00",
-          "score": 19.45
+          "title_zh": "官员称俄罗斯核中心爆炸造成五人死亡",
+          "title_en": "Five killed in explosion at Russian nuclear centre, officials say",
+          "summary_zh": "紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁​​”。",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+          "published": "2026-12-04T18:19:52+00:00",
+          "score": 20.57
         },
         {
           "rank": 2,
-          "source": "BBC News",
-          "title_zh": "官员称，俄罗斯核中心发生严重事故，造成五人死亡",
-          "title_en": "Five dead in serious incident at Russian nuclear centre, officials say",
-          "summary_zh": "被封锁的萨罗夫镇的一个重要研究机构报告了紧急情况，但当地官员表示无需担心。",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
-          "published": "2026-12-04T09:21:24+00:00",
-          "score": 15.9
+          "source": "NBC",
+          "title_zh": "俄罗斯核设施发生致​​命爆炸",
+          "title_en": "Deadly blast at Russian nuclear facility",
+          "summary_zh": "俄罗斯主要核武器研究中心发生爆炸，造成五人死亡。 NBC 新闻的理查德·恩格尔报道。",
+          "url": "https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796428277126_nn_ren_deadly_russian_blast_261204_S3_1920x1080-bhlrvx.jpg",
+          "published": "2026-12-04T23:51:21+00:00",
+          "score": 18.82
         },
         {
           "rank": 3,
-          "source": "NBC",
-          "title_zh": "俄罗斯在光天化日之下发动新的致命袭击",
-          "title_en": "Russia’s deadly new attacks in broad daylight",
-          "summary_zh": "美国全国广播公司新闻 (NBC News) 的理查德·恩格尔 (Richard Engel) 报道了乌克兰新发生的致命袭击，以及邻国波兰如何为战争蔓延的可能性做准备。",
-          "url": "https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796341711542_nn_ren_barrage_missiles_droneattacks_ukraine_261203_S3_1920x1080-baega7.jpg",
-          "published": "2026-12-03T23:48:37+00:00",
-          "score": 14.06
+          "source": "BBC News",
+          "title_zh": "我们对俄罗斯核中心致命事故的了解",
+          "title_en": "What we know about deadly accident at Russian nuclear centre",
+          "summary_zh": "当地紧急官员表示，俄罗斯中部城镇萨罗夫的一座核研究设施发生事故，造成五人死亡。",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+          "published": "2026-12-04T14:19:25+00:00",
+          "score": 17.9
         },
         {
           "rank": 4,
           "source": "NBC",
-          "title_zh": "俄罗斯主要核研究中心发生事故，造成 5 人死亡",
-          "title_en": "Incident at Russia’s main nuclear research center kills 5",
-          "summary_zh": "当局周五表示，俄罗斯最大核研究中心发生的一起事故造成五名工人死亡，并引发火灾，但很快得到控制并扑灭。",
-          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg",
-          "published": "2026-12-04T09:18:25+00:00",
-          "score": 12.16
+          "title_zh": "假婚礼活动为委内瑞拉地震救灾筹集资金",
+          "title_en": "Fake wedding events raise money for Venezuela earthquake relief",
+          "summary_zh": "这是一场有点曲折的婚礼：情侣们只是说“我愿意”，但实际上并没有结婚。 “这是一场假婚礼”，陌生人可以在这里获得完整的婚礼体验，从仪式到招待会，所有这些都是为了拥有一个美好的婚礼。",
+          "url": "https://www.nbcnews.com/now/video/fake-wedding-events-raise-money-for-venezuela-earthquake-relief-274679365821",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796416865482_now_daily_b_fake_wedding_fundraising_261204_S3_1920x1080-jrdrh5.jpg",
+          "published": "2026-12-04T20:41:11+00:00",
+          "score": 12.4
         },
         {
           "rank": 5,
-          "source": "NBC",
-          "title_zh": "“非常令人沮丧”：西班牙移民对选举结果感到担忧",
-          "title_en": "‘Very discouraging’: Immigrants in Spain worry after election results",
-          "summary_zh": "保守派人民党的胜利及其可能与极右翼 Vox 党结盟执政政府，引发了一些移民的焦虑。",
-          "url": "https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-spain-election-mn-1140-d647b7.jpg",
-          "published": "2026-12-03T17:23:32+00:00",
-          "score": 12.02
+          "source": "BBC News",
+          "title_zh": "印度尼西亚巴布亚地区致命骚乱是如何发生的",
+          "title_en": "How deadly riots in Indonesia's Papua region unfolded",
+          "summary_zh": "警方称，至少 62 人死亡，其中 50 多人是平民。",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+          "published": "2026-12-04T16:00:32+00:00",
+          "score": 11.97
         },
         {
           "rank": 6,
           "source": "BBC News",
-          "title_zh": "BBC老板警告英国媒体在BBC资金辩论中面临“真正的危险”",
-          "title_en": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+          "title_zh": "BBC老板警告英国媒体面临“真正的危险”，因为许可费决定迫在眉睫",
+          "title_en": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
           "summary_zh": "人们强烈反对将电视许可证扩展到流媒体服务。",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
-          "published": "2026-12-04T11:09:58+00:00",
-          "score": 11.98
+          "published": "2026-12-04T21:32:30+00:00",
+          "score": 11.7
         },
         {
           "rank": 7,
-          "source": "BBC News",
-          "title_zh": "叙利亚称，胡塞武装宣称发动袭击，沙特海军司令在演习中丧生",
-          "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "summary_zh": "叙利亚官员告诉路透社，他们在也门胡塞武装的袭击中丧生，胡塞武装称他们袭击了两个沙特基地。",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
-          "published": "2026-12-03T19:10:57+00:00",
-          "score": 11.81
+          "source": "NBC",
+          "title_zh": "美军F-16在霍尔木兹海峡坠毁 飞行员被无人机救起",
+          "title_en": "U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat",
+          "summary_zh": "据一位官员称，一架美国 F-16 在霍尔木兹海峡上空坠毁。飞行员已被无人艇成功救起，并将接受治疗。",
+          "url": "https://www.nbcnews.com/video/u-s-f-16-goes-down-over-strait-of-hormuz-with-pilot-rescued-by-drone-boat-274691653560",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796427063966_now_hallie_f16_iran_rescue_261204_S3_1920x1080-g8l8lt.jpg",
+          "published": "2026-12-04T23:31:08+00:00",
+          "score": 11.61
         },
         {
           "rank": 8,
           "source": "NBC",
-          "title_zh": "官员称，四名叙利亚军官在沙特胡塞武装袭击中丧生，其中包括海军指挥官",
-          "title_en": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-          "summary_zh": "叙利亚大马士革——官员们告诉协会，伊朗支持的也门胡塞武装周四对邻国沙特阿拉伯的一个军事基地发动袭击，造成叙利亚海军指挥官和其他三名叙利亚军官死亡。",
-          "url": "https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-Ahmad-al-Sharaa-ch-1538-7c1ded.jpg",
-          "published": "2026-12-03T20:44:38+00:00",
-          "score": 10.79
+          "title_zh": "F-16在霍尔木兹海峡坠毁，飞行员被美国无人机救起",
+          "title_en": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
+          "summary_zh": "据一位知情官员和知情人士透露，一架美国单座 F-16 周五在霍尔木兹海峡上空坠毁。",
+          "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-F-16-US-Air-Force-ch-1815-0a0dbf.jpg",
+          "published": "2026-12-04T23:28:51+00:00",
+          "score": 11.6
         }
       ]
     },
@@ -109,7 +109,7 @@
           "url": "https://arxiv.org/abs/2612.04874",
           "image": "",
           "published": "2026-12-04T00:00:00-05:00",
-          "score": 20.16
+          "score": 19.56
         },
         {
           "rank": 2,
@@ -120,7 +120,7 @@
           "url": "https://arxiv.org/abs/2612.05484",
           "image": "",
           "published": "2026-12-04T00:00:00-05:00",
-          "score": 18.89
+          "score": 18.29
         },
         {
           "rank": 3,
@@ -131,40 +131,40 @@
           "url": "https://openai.com/index/how-we-measure-alignment",
           "image": "",
           "published": "2026-12-03T12:00:00+00:00",
-          "score": 10.01
+          "score": 9.3
         },
         {
           "rank": 4,
           "source": "OpenAI Research",
-          "title_zh": "对前沿情报的需求",
-          "title_en": "The demand for frontier intelligence",
-          "summary_zh": "OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "title_zh": "管理前沿人工智能风险：从培训到部署",
+          "title_en": "Managing frontier AI risk: From training to deployment",
+          "summary_zh": "OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。",
+          "url": "https://openai.com/index/managing-frontier-ai-risk",
           "image": "",
-          "published": "2026-12-02T20:00:00+00:00",
-          "score": 9.35
+          "published": "2026-11-18T06:00:00+00:00",
+          "score": 9.0
         },
         {
           "rank": 5,
           "source": "Anthropic",
-          "title_zh": "包含带有蜜币的人工智能代理",
-          "title_en": "Containing AI agents with honeytokens",
-          "summary_zh": "包含带有蜜币的 AI 代理 Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+          "title_zh": "衡量模型能力以适应前沿发展",
+          "title_en": "Measuring model capabilities for pacing the frontier",
+          "summary_zh": "测量模型能力以适应前沿 Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
           "image": "",
-          "published": "2026-12-03T16:09:11+00:00",
-          "score": 8.19
+          "published": "2026-12-04T19:45:35+00:00",
+          "score": 8.63
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 32,
-    "VOA": 13,
-    "NBC": 7,
-    "OpenAI Research": 56,
+    "BBC News": 22,
+    "VOA": 9,
+    "NBC": 8,
+    "OpenAI Research": 57,
     "Google DeepMind": 7,
-    "Anthropic": 13,
+    "Anthropic": 16,
     "arXiv cs.AI": 419
   }
 }

@@ -1,99 +1,99 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-04（北京时间）｜**生成**：19:39｜每日 07:35 自动更新
+> **日期**：2026-12-05（北京时间）｜**生成**：12:41｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱
+### 1. 官员称俄罗斯核中心爆炸造成五人死亡
 
-大量的无人机和导弹已经压垮了防空系统，并在基辅造成了流血事件。
+紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁​​”。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
-- **发布时间**：2026-12-04 06:21
-- **原文链接**：<https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss>
-
-### 2. 官员称，俄罗斯核中心发生严重事故，造成五人死亡
-
-被封锁的萨罗夫镇的一个重要研究机构报告了紧急情况，但当地官员表示无需担心。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Five dead in serious incident at Russian nuclear centre, officials say
-- **发布时间**：2026-12-04 17:21
+- **原文标题**：Five killed in explosion at Russian nuclear centre, officials say
+- **发布时间**：2026-12-05 02:19
 - **原文链接**：<https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss>
 
-### 3. 俄罗斯在光天化日之下发动新的致命袭击
+### 2. 俄罗斯核设施发生致​​命爆炸
 
-美国全国广播公司新闻 (NBC News) 的理查德·恩格尔 (Richard Engel) 报道了乌克兰新发生的致命袭击，以及邻国波兰如何为战争蔓延的可能性做准备。
+俄罗斯主要核武器研究中心发生爆炸，造成五人死亡。 NBC 新闻的理查德·恩格尔报道。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796341711542_nn_ren_barrage_missiles_droneattacks_ukraine_261203_S3_1920x1080-baega7.jpg)
-
-- **来源**：NBC
-- **原文标题**：Russia’s deadly new attacks in broad daylight
-- **发布时间**：2026-12-04 07:48
-- **原文链接**：<https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671>
-
-### 4. 俄罗斯主要核研究中心发生事故，造成 5 人死亡
-
-当局周五表示，俄罗斯最大核研究中心发生的一起事故造成五名工人死亡，并引发火灾，但很快得到控制并扑灭。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796428277126_nn_ren_deadly_russian_blast_261204_S3_1920x1080-bhlrvx.jpg)
 
 - **来源**：NBC
-- **原文标题**：Incident at Russia’s main nuclear research center kills 5
-- **发布时间**：2026-12-04 17:18
-- **原文链接**：<https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771>
+- **原文标题**：Deadly blast at Russian nuclear facility
+- **发布时间**：2026-12-05 07:51
+- **原文链接**：<https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653>
 
-### 5. “非常令人沮丧”：西班牙移民对选举结果感到担忧
+### 3. 我们对俄罗斯核中心致命事故的了解
 
-保守派人民党的胜利及其可能与极右翼 Vox 党结盟执政政府，引发了一些移民的焦虑。
+当地紧急官员表示，俄罗斯中部城镇萨罗夫的一座核研究设施发生事故，造成五人死亡。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-spain-election-mn-1140-d647b7.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg)
+
+- **来源**：BBC News
+- **原文标题**：What we know about deadly accident at Russian nuclear centre
+- **发布时间**：2026-12-04 22:19
+- **原文链接**：<https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss>
+
+### 4. 假婚礼活动为委内瑞拉地震救灾筹集资金
+
+这是一场有点曲折的婚礼：情侣们只是说“我愿意”，但实际上并没有结婚。 “这是一场假婚礼”，陌生人可以在这里获得完整的婚礼体验，从仪式到招待会，所有这些都是为了拥有一个美好的婚礼。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796416865482_now_daily_b_fake_wedding_fundraising_261204_S3_1920x1080-jrdrh5.jpg)
 
 - **来源**：NBC
-- **原文标题**：‘Very discouraging’: Immigrants in Spain worry after election results
-- **发布时间**：2026-12-04 01:23
-- **原文链接**：<https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610>
+- **原文标题**：Fake wedding events raise money for Venezuela earthquake relief
+- **发布时间**：2026-12-05 04:41
+- **原文链接**：<https://www.nbcnews.com/now/video/fake-wedding-events-raise-money-for-venezuela-earthquake-relief-274679365821>
 
-### 6. BBC老板警告英国媒体在BBC资金辩论中面临“真正的危险”
+### 5. 印度尼西亚巴布亚地区致命骚乱是如何发生的
+
+警方称，至少 62 人死亡，其中 50 多人是平民。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg)
+
+- **来源**：BBC News
+- **原文标题**：How deadly riots in Indonesia's Papua region unfolded
+- **发布时间**：2026-12-05 00:00
+- **原文链接**：<https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss>
+
+### 6. BBC老板警告英国媒体面临“真正的危险”，因为许可费决定迫在眉睫
 
 人们强烈反对将电视许可证扩展到流媒体服务。
 
 ![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg)
 
 - **来源**：BBC News
-- **原文标题**：BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate
-- **发布时间**：2026-12-04 19:09
+- **原文标题**：BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms
+- **发布时间**：2026-12-05 05:32
 - **原文链接**：<https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss>
 
-### 7. 叙利亚称，胡塞武装宣称发动袭击，沙特海军司令在演习中丧生
+### 7. 美军F-16在霍尔木兹海峡坠毁 飞行员被无人机救起
 
-叙利亚官员告诉路透社，他们在也门胡塞武装的袭击中丧生，胡塞武装称他们袭击了两个沙特基地。
+据一位官员称，一架美国 F-16 在霍尔木兹海峡上空坠毁。飞行员已被无人艇成功救起，并将接受治疗。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack
-- **发布时间**：2026-12-04 03:10
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss>
-
-### 8. 官员称，四名叙利亚军官在沙特胡塞武装袭击中丧生，其中包括海军指挥官
-
-叙利亚大马士革——官员们告诉协会，伊朗支持的也门胡塞武装周四对邻国沙特阿拉伯的一个军事基地发动袭击，造成叙利亚海军指挥官和其他三名叙利亚军官死亡。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-Ahmad-al-Sharaa-ch-1538-7c1ded.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796427063966_now_hallie_f16_iran_rescue_261204_S3_1920x1080-g8l8lt.jpg)
 
 - **来源**：NBC
-- **原文标题**：Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say
-- **发布时间**：2026-12-04 04:44
-- **原文链接**：<https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676>
+- **原文标题**：U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat
+- **发布时间**：2026-12-05 07:31
+- **原文链接**：<https://www.nbcnews.com/video/u-s-f-16-goes-down-over-strait-of-hormuz-with-pilot-rescued-by-drone-boat-274691653560>
+
+### 8. F-16在霍尔木兹海峡坠毁，飞行员被美国无人机救起
+
+据一位知情官员和知情人士透露，一架美国单座 F-16 周五在霍尔木兹海峡上空坠毁。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-F-16-US-Air-Force-ch-1815-0a0dbf.jpg)
+
+- **来源**：NBC
+- **原文标题**：F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat
+- **发布时间**：2026-12-05 07:28
+- **原文链接**：<https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
@@ -126,23 +126,23 @@ arXiv:2612.05484v1 公告类型：新 摘要：大型语言模型中的安全对
 - **发布时间**：2026-12-03 20:00
 - **原文链接**：<https://openai.com/index/how-we-measure-alignment>
 
-### 4. 对前沿情报的需求
+### 4. 管理前沿人工智能风险：从培训到部署
 
-OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。
+OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。
 
 - **来源**：OpenAI Research
-- **原文标题**：The demand for frontier intelligence
-- **发布时间**：2026-12-03 04:00
-- **原文链接**：<https://openai.com/index/the-demand-for-frontier-intelligence>
+- **原文标题**：Managing frontier AI risk: From training to deployment
+- **发布时间**：2026-11-18 14:00
+- **原文链接**：<https://openai.com/index/managing-frontier-ai-risk>
 
-### 5. 包含带有蜜币的人工智能代理
+### 5. 衡量模型能力以适应前沿发展
 
-包含带有蜜币的 AI 代理 Anthropic
+测量模型能力以适应前沿 Anthropic
 
 - **来源**：Anthropic
-- **原文标题**：Containing AI agents with honeytokens
-- **发布时间**：2026-12-04 00:09
-- **原文链接**：<https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5>
+- **原文标题**：Measuring model capabilities for pacing the frontier
+- **发布时间**：2026-12-05 03:45
+- **原文链接**：<https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5>
 
 ---
 
@@ -150,12 +150,12 @@ OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 32 |
-| VOA | 13 |
-| NBC | 7 |
-| OpenAI Research | 56 |
+| BBC News | 22 |
+| VOA | 9 |
+| NBC | 8 |
+| OpenAI Research | 57 |
 | Google DeepMind | 7 |
-| Anthropic | 13 |
+| Anthropic | 16 |
 | arXiv cs.AI | 419 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
