@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T12:41:06.718918+08:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:15:03.175694+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,57 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "官员称俄罗斯核中心爆炸造成五人死亡",
-          "title_en": "Five killed in explosion at Russian nuclear centre, officials say",
-          "summary_zh": "紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁​​”。",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-          "published": "2026-12-04T18:19:52+00:00",
-          "score": 20.57
+          "title_zh": "武装分子袭击巴基斯坦矿井，八人中三人丧生",
+          "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary_zh": "在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+          "published": "2026-12-06T03:21:21+00:00",
+          "score": 12.46
         },
         {
           "rank": 2,
-          "source": "NBC",
-          "title_zh": "俄罗斯核设施发生致​​命爆炸",
-          "title_en": "Deadly blast at Russian nuclear facility",
-          "summary_zh": "俄罗斯主要核武器研究中心发生爆炸，造成五人死亡。 NBC 新闻的理查德·恩格尔报道。",
-          "url": "https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796428277126_nn_ren_deadly_russian_blast_261204_S3_1920x1080-bhlrvx.jpg",
-          "published": "2026-12-04T23:51:21+00:00",
-          "score": 18.82
+          "source": "BBC News",
+          "title_zh": "美军战斗机在霍尔木兹海峡被击落 飞行员获救",
+          "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "summary_zh": "唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+          "published": "2026-12-05T19:04:15+00:00",
+          "score": 10.12
         },
         {
           "rank": 3,
           "source": "BBC News",
-          "title_zh": "我们对俄罗斯核中心致命事故的了解",
-          "title_en": "What we know about deadly accident at Russian nuclear centre",
-          "summary_zh": "当地紧急官员表示，俄罗斯中部城镇萨罗夫的一座核研究设施发生事故，造成五人死亡。",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-          "published": "2026-12-04T14:19:25+00:00",
-          "score": 17.9
+          "title_zh": "BBC 对夫妇柠檬酒中毒死亡事件的调查提出了新问题",
+          "title_en": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+          "summary_zh": "两年前，格蕾塔·奥特森（Greta Otteson）的女儿和她的未婚夫因含有甲醇的饮料中毒，他的父亲仍在寻找答案。",
+          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
+          "published": "2026-12-05T06:02:51+00:00",
+          "score": 10.07
         },
         {
           "rank": 4,
           "source": "NBC",
-          "title_zh": "假婚礼活动为委内瑞拉地震救灾筹集资金",
-          "title_en": "Fake wedding events raise money for Venezuela earthquake relief",
-          "summary_zh": "这是一场有点曲折的婚礼：情侣们只是说“我愿意”，但实际上并没有结婚。 “这是一场假婚礼”，陌生人可以在这里获得完整的婚礼体验，从仪式到招待会，所有这些都是为了拥有一个美好的婚礼。",
-          "url": "https://www.nbcnews.com/now/video/fake-wedding-events-raise-money-for-venezuela-earthquake-relief-274679365821",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796416865482_now_daily_b_fake_wedding_fundraising_261204_S3_1920x1080-jrdrh5.jpg",
-          "published": "2026-12-04T20:41:11+00:00",
-          "score": 12.4
+          "title_zh": "视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树",
+          "title_en": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
+          "summary_zh": "周六从乌克兰东南部城市扎波罗热拍摄的戏剧性镜头似乎显示，无人机爆炸袭击了聚集在一棵大圣诞树旁的许多人。",
+          "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261205-ukraine-strike-ch-1032-181bef.jpg",
+          "published": "2026-12-05T16:00:06+00:00",
+          "score": 7.74
         },
         {
           "rank": 5,
           "source": "BBC News",
-          "title_zh": "印度尼西亚巴布亚地区致命骚乱是如何发生的",
-          "title_en": "How deadly riots in Indonesia's Papua region unfolded",
-          "summary_zh": "警方称，至少 62 人死亡，其中 50 多人是平民。",
-          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
-          "published": "2026-12-04T16:00:32+00:00",
-          "score": 11.97
-        },
-        {
-          "rank": 6,
-          "source": "BBC News",
-          "title_zh": "BBC老板警告英国媒体面临“真正的危险”，因为许可费决定迫在眉睫",
-          "title_en": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "summary_zh": "人们强烈反对将电视许可证扩展到流媒体服务。",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
-          "published": "2026-12-04T21:32:30+00:00",
-          "score": 11.7
-        },
-        {
-          "rank": 7,
-          "source": "NBC",
-          "title_zh": "美军F-16在霍尔木兹海峡坠毁 飞行员被无人机救起",
-          "title_en": "U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat",
-          "summary_zh": "据一位官员称，一架美国 F-16 在霍尔木兹海峡上空坠毁。飞行员已被无人艇成功救起，并将接受治疗。",
-          "url": "https://www.nbcnews.com/video/u-s-f-16-goes-down-over-strait-of-hormuz-with-pilot-rescued-by-drone-boat-274691653560",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796427063966_now_hallie_f16_iran_rescue_261204_S3_1920x1080-g8l8lt.jpg",
-          "published": "2026-12-04T23:31:08+00:00",
-          "score": 11.61
-        },
-        {
-          "rank": 8,
-          "source": "NBC",
-          "title_zh": "F-16在霍尔木兹海峡坠毁，飞行员被美国无人机救起",
-          "title_en": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
-          "summary_zh": "据一位知情官员和知情人士透露，一架美国单座 F-16 周五在霍尔木兹海峡上空坠毁。",
-          "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-F-16-US-Air-Force-ch-1815-0a0dbf.jpg",
-          "published": "2026-12-04T23:28:51+00:00",
-          "score": 11.6
+          "title_zh": "特朗普以电影明星约翰·韦恩的名字重新命名加州森林",
+          "title_en": "Trump renames California forest after film star John Wayne",
+          "summary_zh": "特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+          "published": "2026-12-05T16:59:38+00:00",
+          "score": 7.53
         }
       ]
     },
@@ -102,39 +69,6 @@
       "items": [
         {
           "rank": 1,
-          "source": "arXiv cs.AI",
-          "title_zh": "TMin：有效的训练后终端代理可以通过学术计算研究奖励黑客",
-          "title_en": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-          "summary_zh": "arXiv:2612.04874v1 公告类型：新 摘要：终端代理通常通过强化学习（RL）进行后训练，使用自动化测试来奖励任务完成。然而，代理可以学习通过这些验证",
-          "url": "https://arxiv.org/abs/2612.04874",
-          "image": "",
-          "published": "2026-12-04T00:00:00-05:00",
-          "score": 19.56
-        },
-        {
-          "rank": 2,
-          "source": "arXiv cs.AI",
-          "title_zh": "LLM代理可以对模型安全进行编程吗？探索重量空间自主安全控制",
-          "title_en": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
-          "summary_zh": "arXiv:2612.05484v1 公告类型：新 摘要：大型语言模型中的安全对齐在参数变化下仍然脆弱。虽然现有的体重干预措施依赖于研究人员设计的程序，但开放式体重",
-          "url": "https://arxiv.org/abs/2612.05484",
-          "image": "",
-          "published": "2026-12-04T00:00:00-05:00",
-          "score": 18.29
-        },
-        {
-          "rank": 3,
-          "source": "OpenAI Research",
-          "title_zh": "我们如何衡量一致性",
-          "title_en": "How we measure alignment",
-          "summary_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "image": "",
-          "published": "2026-12-03T12:00:00+00:00",
-          "score": 9.3
-        },
-        {
-          "rank": 4,
           "source": "OpenAI Research",
           "title_zh": "管理前沿人工智能风险：从培训到部署",
           "title_en": "Managing frontier AI risk: From training to deployment",
@@ -145,26 +79,26 @@
           "score": 9.0
         },
         {
-          "rank": 5,
-          "source": "Anthropic",
-          "title_zh": "衡量模型能力以适应前沿发展",
-          "title_en": "Measuring model capabilities for pacing the frontier",
-          "summary_zh": "测量模型能力以适应前沿 Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+          "rank": 2,
+          "source": "OpenAI Research",
+          "title_zh": "我们如何衡量一致性",
+          "title_en": "How we measure alignment",
+          "summary_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。",
+          "url": "https://openai.com/index/how-we-measure-alignment",
           "image": "",
-          "published": "2026-12-04T19:45:35+00:00",
-          "score": 8.63
+          "published": "2026-12-03T12:00:00+00:00",
+          "score": 8.32
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 22,
-    "VOA": 9,
-    "NBC": 8,
-    "OpenAI Research": 57,
-    "Google DeepMind": 7,
-    "Anthropic": 16,
-    "arXiv cs.AI": 419
+    "BBC News": 15,
+    "VOA": 0,
+    "NBC": 1,
+    "OpenAI Research": 58,
+    "Google DeepMind": 0,
+    "Anthropic": 0,
+    "arXiv cs.AI": 0
   }
 }
