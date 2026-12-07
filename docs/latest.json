@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:15:03.175694+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:31:13.265403+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,57 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "武装分子袭击巴基斯坦矿井，八人中三人丧生",
-          "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "summary_zh": "在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-          "published": "2026-12-06T03:21:21+00:00",
-          "score": 12.46
+          "title_zh": "世界卫生组织总干事警告刚果民主共和国的暴力事件正在加剧埃博拉疫情",
+          "title_en": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "summary_zh": "世界卫生组织总干事表示，武装冲突正在使埃博拉疫情爆发中心的应对工作“脱轨”。",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+          "published": "2026-12-06T14:08:35+00:00",
+          "score": 16.4
         },
         {
           "rank": 2,
           "source": "BBC News",
-          "title_zh": "美军战斗机在霍尔木兹海峡被击落 飞行员获救",
-          "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary_zh": "唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-          "published": "2026-12-05T19:04:15+00:00",
-          "score": 10.12
+          "title_zh": "以色列国防军称哈马斯军事首长在加沙夜间袭击中丧生",
+          "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "summary_zh": "以色列总理本杰明·内塔尼亚胡表示，哈马斯军事组织领导人纳菲兹·萨比赫是以色列国防军和辛贝特联合行动的目标。",
+          "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c054/live/1012e590-f169-11f1-b77b-cf755c7e0b43.jpg",
+          "published": "2026-12-06T12:09:25+00:00",
+          "score": 15.82
         },
         {
           "rank": 3,
-          "source": "BBC News",
-          "title_zh": "BBC 对夫妇柠檬酒中毒死亡事件的调查提出了新问题",
-          "title_en": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-          "summary_zh": "两年前，格蕾塔·奥特森（Greta Otteson）的女儿和她的未婚夫因含有甲醇的饮料中毒，他的父亲仍在寻找答案。",
-          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
-          "published": "2026-12-05T06:02:51+00:00",
-          "score": 10.07
+          "source": "NBC",
+          "title_zh": "以色列称，随着推动推翻内塔尼亚胡的最后期限临近，它杀死了哈马斯最新领导人",
+          "title_en": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+          "summary_zh": "以色列周日提心吊胆地想知道一位前将军是否获得了足够的支持，以最终在晚上的最后期限前推翻总理本杰明·内塔尼亚胡。",
+          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-gaza-nd-65781e.jpg",
+          "published": "2026-12-06T10:00:07+00:00",
+          "score": 15.61
         },
         {
           "rank": 4,
-          "source": "NBC",
-          "title_zh": "视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树",
-          "title_en": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
-          "summary_zh": "周六从乌克兰东南部城市扎波罗热拍摄的戏剧性镜头似乎显示，无人机爆炸袭击了聚集在一棵大圣诞树旁的许多人。",
-          "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261205-ukraine-strike-ch-1032-181bef.jpg",
-          "published": "2026-12-05T16:00:06+00:00",
-          "score": 7.74
+          "source": "BBC News",
+          "title_zh": "纽约人游行纪念在地铁袭击中丧生的移民厨师",
+          "title_en": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "summary_zh": "11 月，42 岁的中国移民厨师梁杰才 (Liang Jie Cai) 在下班回家的火车上遭到三名青少年的袭击。",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+          "published": "2026-12-06T16:45:33+00:00",
+          "score": 13.51
         },
         {
           "rank": 5,
           "source": "BBC News",
-          "title_zh": "特朗普以电影明星约翰·韦恩的名字重新命名加州森林",
-          "title_en": "Trump renames California forest after film star John Wayne",
-          "summary_zh": "特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。",
-          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
-          "published": "2026-12-05T16:59:38+00:00",
-          "score": 7.53
+          "title_zh": "霍格沃茨的新情节和角落——哈利·波特在新电视节目中演员阵容",
+          "title_en": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+          "summary_zh": "BBC 与新哈利波特电视剧的明星们坐在片场。",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fede/live/34f3cdf0-ef63-11f1-99b6-a35a62fa4264.jpg",
+          "published": "2026-12-07T01:20:04+00:00",
+          "score": 11.87
+        },
+        {
+          "rank": 6,
+          "source": "NBC",
+          "title_zh": "沙特阿拉伯首都的一座摩天大楼在伊朗支持的胡塞武装袭击中遭到袭击",
+          "title_en": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+          "summary_zh": "卡塔尔多哈——周日，沙特阿拉伯首都的一座摩天大楼遭到伊朗支持的驻邻国也门胡塞武装的袭击，这是叛乱分子在伊朗战争最新战线上发动的最新一次高调袭击。",
+          "url": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-riyadh-saudi-faisaliah-ww-1217-9f5e9f.jpg",
+          "published": "2026-12-06T17:20:08+00:00",
+          "score": 7.33
+        },
+        {
+          "rank": 7,
+          "source": "NBC",
+          "title_zh": "以色列总理加迪·艾森科特表示，他已经组建了一个可能推翻内塔尼亚胡的政府",
+          "title_en": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
+          "summary_zh": "前军事首长加迪·艾森科特周日表示，他已经组建了政府，并将寻求议会批准，这使他距离取代以色列任职时间最长的总理本杰明·内塔尼亚胡又近了一步。",
+          "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-rs-9853b2.jpg",
+          "published": "2026-12-06T19:30:18+00:00",
+          "score": 6.96
+        },
+        {
+          "rank": 8,
+          "source": "VOA",
+          "title_zh": "- ËdāỌ âm Ōᩩā",
+          "title_en": "- صدای آمریکا",
+          "summary_zh": "ËdāỌ âm Ōᩩā",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wbDJSYVMtU2pDUzVKRE9jUExPREpGTEhnQkctMTFwdjZINjdOYUtzRVVsZHlWTERMYzdVWlptNnJqMzFMVWZoTHhNbF96YzFD?oc=5",
+          "image": "",
+          "published": "2026-12-06T21:25:56+00:00",
+          "score": 3.33
         }
       ]
     },
@@ -69,6 +102,28 @@
       "items": [
         {
           "rank": 1,
+          "source": "arXiv cs.AI",
+          "title_zh": "[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 - arXiv",
+          "title_en": "[2612.02850] Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval - arXiv",
+          "summary_zh": "[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 arXiv",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZMW92UEg2aHRtUVY1SjFyalVfSV81Q1FIaEhhdlQ5THNYVEEtYkkzNzAyWHk5MFNYQktSeU9zaUlIYkJ1V2Rr?oc=5",
+          "image": "",
+          "published": "2026-12-01T08:00:00+00:00",
+          "score": 11.9
+        },
+        {
+          "rank": 2,
+          "source": "arXiv cs.AI",
+          "title_zh": "柏拉图式推理：无需配对数据训练的开放世界多模态推理 - arXiv",
+          "title_en": "Platonic Reasoning: Open-World Multimodal ReasoningWithout Training on Paired Data - arXiv",
+          "summary_zh": "柏拉图式推理：无需配对数据训练的开放世界多模态推理 arXiv",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rdk1uNS11UkVSeVNlV2xfTUhfVXVDTFFIQnRVVkpJc2ZrT054SVljSGxzZTVrdlFQX1UyS0lZWWQ2WWdaNUs0U2pCYw?oc=5",
+          "image": "",
+          "published": "2026-11-30T08:00:00+00:00",
+          "score": 11.05
+        },
+        {
+          "rank": 3,
           "source": "OpenAI Research",
           "title_zh": "管理前沿人工智能风险：从培训到部署",
           "title_en": "Managing frontier AI risk: From training to deployment",
@@ -79,26 +134,37 @@
           "score": 9.0
         },
         {
-          "rank": 2,
+          "rank": 4,
           "source": "OpenAI Research",
-          "title_zh": "我们如何衡量一致性",
-          "title_en": "How we measure alignment",
-          "summary_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。",
-          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title_zh": "为医疗团队推进计算机使用代理",
+          "title_en": "Advancing computer-use agents for healthcare teams",
+          "summary_zh": "",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
           "image": "",
-          "published": "2026-12-03T12:00:00+00:00",
-          "score": 8.32
+          "published": "2026-11-16T06:00:00+00:00",
+          "score": 8.0
+        },
+        {
+          "rank": 5,
+          "source": "Anthropic",
+          "title_zh": "衡量模型能力以适应前沿发展",
+          "title_en": "Measuring model capabilities for pacing the frontier",
+          "summary_zh": "测量模型能力以适应前沿 Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+          "image": "",
+          "published": "2026-12-04T19:45:35+00:00",
+          "score": 6.63
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 15,
-    "VOA": 0,
-    "NBC": 1,
-    "OpenAI Research": 58,
-    "Google DeepMind": 0,
-    "Anthropic": 0,
-    "arXiv cs.AI": 0
+    "BBC News": 23,
+    "VOA": 10,
+    "NBC": 3,
+    "OpenAI Research": 54,
+    "Google DeepMind": 7,
+    "Anthropic": 16,
+    "arXiv cs.AI": 100
   }
 }
