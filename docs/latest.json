@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T12:31:13.265403+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:30:35.702286+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "世界卫生组织总干事警告刚果民主共和国的暴力事件正在加剧埃博拉疫情",
-          "title_en": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "summary_zh": "世界卫生组织总干事表示，武装冲突正在使埃博拉疫情爆发中心的应对工作“脱轨”。",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-          "published": "2026-12-06T14:08:35+00:00",
-          "score": 16.4
+          "title_zh": "警告如果更多廉价航空公司倒闭，机票价格将会上涨",
+          "title_en": "Warning ticket prices will rise if more budget airlines collapse",
+          "summary_zh": "中东冲突引发的燃油成本持续大幅上涨，航空公司正面临困境。",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+          "published": "2026-12-07T09:09:20+00:00",
+          "score": 15.03
         },
         {
           "rank": 2,
           "source": "BBC News",
-          "title_zh": "以色列国防军称哈马斯军事首长在加沙夜间袭击中丧生",
-          "title_en": "Hamas military chief killed in overnight Gaza strike, says IDF",
-          "summary_zh": "以色列总理本杰明·内塔尼亚胡表示，哈马斯军事组织领导人纳菲兹·萨比赫是以色列国防军和辛贝特联合行动的目标。",
-          "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c054/live/1012e590-f169-11f1-b77b-cf755c7e0b43.jpg",
-          "published": "2026-12-06T12:09:25+00:00",
-          "score": 15.82
+          "title_zh": "朝鲜人被告知使用应用程序为军舰捐款",
+          "title_en": "North Koreans told to use app to donate for warships",
+          "summary_zh": "报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+          "published": "2026-12-08T04:19:33+00:00",
+          "score": 11.83
         },
         {
           "rank": 3,
           "source": "NBC",
-          "title_zh": "以色列称，随着推动推翻内塔尼亚胡的最后期限临近，它杀死了哈马斯最新领导人",
-          "title_en": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
-          "summary_zh": "以色列周日提心吊胆地想知道一位前将军是否获得了足够的支持，以最终在晚上的最后期限前推翻总理本杰明·内塔尼亚胡。",
-          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-gaza-nd-65781e.jpg",
-          "published": "2026-12-06T10:00:07+00:00",
-          "score": 15.61
+          "title_zh": "伯纳姆在泽连斯基访问时表示，英国将向乌克兰提供更多远程导弹",
+          "title_en": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "summary_zh": "伦敦——英国首相安迪·伯纳姆周一表示，英国将从下个月开始向基辅提供“重要一揽子”远程巡航导弹。",
+          "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-andy-burnham-Volodymyr-Zelensky-ew-600p-990e20.jpg",
+          "published": "2026-12-07T23:09:47+00:00",
+          "score": 11.45
         },
         {
           "rank": 4,
           "source": "BBC News",
-          "title_zh": "纽约人游行纪念在地铁袭击中丧生的移民厨师",
-          "title_en": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "summary_zh": "11 月，42 岁的中国移民厨师梁杰才 (Liang Jie Cai) 在下班回家的火车上遭到三名青少年的袭击。",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-          "published": "2026-12-06T16:45:33+00:00",
-          "score": 13.51
+          "title_zh": "零售巨头 Woolworths 网站因新的疑似网络攻击而瘫痪",
+          "title_en": "Retail giant Woolworths websites down after new suspected cyberattack",
+          "summary_zh": "几天前，这家澳大利亚公司表示，一个包含 1400 万客户信息的数据库被泄露。",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+          "published": "2026-12-08T06:52:29+00:00",
+          "score": 9.93
         },
         {
           "rank": 5,
           "source": "BBC News",
-          "title_zh": "霍格沃茨的新情节和角落——哈利·波特在新电视节目中演员阵容",
-          "title_en": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-          "summary_zh": "BBC 与新哈利波特电视剧的明星们坐在片场。",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fede/live/34f3cdf0-ef63-11f1-99b6-a35a62fa4264.jpg",
-          "published": "2026-12-07T01:20:04+00:00",
-          "score": 11.87
+          "title_zh": "埃塞俄比亚运动员 Frehiwot Gesese 被发现死亡，年仅 20 岁",
+          "title_en": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "summary_zh": "全球和埃塞俄比亚的田径机构对她的“悲惨死亡”表示哀悼，其原因和情况尚未得到证实。",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+          "published": "2026-12-08T05:00:20+00:00",
+          "score": 9.85
         },
         {
           "rank": 6,
           "source": "NBC",
-          "title_zh": "沙特阿拉伯首都的一座摩天大楼在伊朗支持的胡塞武装袭击中遭到袭击",
-          "title_en": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-          "summary_zh": "卡塔尔多哈——周日，沙特阿拉伯首都的一座摩天大楼遭到伊朗支持的驻邻国也门胡塞武装的袭击，这是叛乱分子在伊朗战争最新战线上发动的最新一次高调袭击。",
-          "url": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-riyadh-saudi-faisaliah-ww-1217-9f5e9f.jpg",
-          "published": "2026-12-06T17:20:08+00:00",
-          "score": 7.33
+          "title_zh": "中国移民在纽约被杀，引起家乡和全中国的悲痛",
+          "title_en": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
+          "summary_zh": "对一名中国移民在纽约被杀的愤怒已经蔓延到他的祖国，当局谴责了“歧视性暴力行为”。",
+          "url": "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-Jie-Cai-Liang-mb-0833-edf77d.jpg",
+          "published": "2026-12-07T14:23:56+00:00",
+          "score": 8.87
         },
         {
           "rank": 7,
           "source": "NBC",
-          "title_zh": "以色列总理加迪·艾森科特表示，他已经组建了一个可能推翻内塔尼亚胡的政府",
-          "title_en": "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu",
-          "summary_zh": "前军事首长加迪·艾森科特周日表示，他已经组建了政府，并将寻求议会批准，这使他距离取代以色列任职时间最长的总理本杰明·内塔尼亚胡又近了一步。",
-          "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-rs-9853b2.jpg",
-          "published": "2026-12-06T19:30:18+00:00",
-          "score": 6.96
+          "title_zh": "脆弱的联盟将决定艾森科特取代内塔尼亚胡的努力成败",
+          "title_en": "Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu",
+          "summary_zh": "以色列前军事首领加迪·艾森科特宣布自己准备接替本杰明·内塔尼亚胡担任总理，但他的权力之路取决于一个脆弱的联盟，该联盟可能依赖于阿拉伯领导的和以色列的支持。",
+          "url": "https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-gadi-eisenkot-mb-0921-da9640.jpg",
+          "published": "2026-12-07T15:49:56+00:00",
+          "score": 6.67
         },
         {
           "rank": 8,
-          "source": "VOA",
-          "title_zh": "- ËdāỌ âm Ōᩩā",
-          "title_en": "- صدای آمریکا",
-          "summary_zh": "ËdāỌ âm Ōᩩā",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wbDJSYVMtU2pDUzVKRE9jUExPREpGTEhnQkctMTFwdjZINjdOYUtzRVVsZHlWTERMYzdVWlptNnJqMzFMVWZoTHhNbF96YzFD?oc=5",
-          "image": "",
-          "published": "2026-12-06T21:25:56+00:00",
-          "score": 3.33
+          "source": "NBC",
+          "title_zh": "凶手与15岁女儿交换衣服后逃离比利时监狱",
+          "title_en": "Murderer escapes Belgian prison after swapping clothes with 15-year-old daughter",
+          "summary_zh": "比利时当局称，周末，一名被定罪的杀人犯通过与女儿交换位置从布鲁塞尔郊外的监狱越狱。 NBC 新闻的哈拉·戈拉尼 (Hala Gorani) 讨论杰西卡·兰奇尼 (Jessica Lancini) 如何逃离高度戒备的监狱",
+          "url": "https://www.nbcnews.com/video/murderer-escapes-belgian-prison-after-swapping-clothes-with-15-year-old-daughter-274813509990",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796686586398_now_hallie_hgo_belgian_prison_escape_261207_S3_1920x1080-gl461s.jpg",
+          "published": "2026-12-07T23:36:31+00:00",
+          "score": 4.27
         }
       ]
     },
@@ -103,24 +103,24 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 - arXiv",
-          "title_en": "[2612.02850] Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval - arXiv",
-          "summary_zh": "[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 arXiv",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZMW92UEg2aHRtUVY1SjFyalVfSV81Q1FIaEhhdlQ5THNYVEEtYkkzNzAyWHk5MFNYQktSeU9zaUlIYkJ1V2Rr?oc=5",
+          "title_zh": "PriVisE-Bench：对全场景图像视觉语言模型的人性化上下文隐私推理进行基准测试",
+          "title_en": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
+          "summary_zh": "arXiv:2612.06516v1 公告类型：交叉 摘要：视觉语言模型（VLM）越来越多地用于评估场景隐私，以告知下游隐私敏感决策。 The privacy of a scene is a human judgment d",
+          "url": "https://arxiv.org/abs/2612.06516",
           "image": "",
-          "published": "2026-12-01T08:00:00+00:00",
-          "score": 11.9
+          "published": "2026-12-08T00:00:00-05:00",
+          "score": 19.43
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "柏拉图式推理：无需配对数据训练的开放世界多模态推理 - arXiv",
-          "title_en": "Platonic Reasoning: Open-World Multimodal ReasoningWithout Training on Paired Data - arXiv",
-          "summary_zh": "柏拉图式推理：无需配对数据训练的开放世界多模态推理 arXiv",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rdk1uNS11UkVSeVNlV2xfTUhfVXVDTFFIQnRVVkpJc2ZrT054SVljSGxzZTVrdlFQX1UyS0lZWWQ2WWdaNUs0U2pCYw?oc=5",
+          "title_zh": "看到是不必要的：重新思考具有可验证奖励的多模态强化学习中视觉基础的局限性",
+          "title_en": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+          "summary_zh": "arXiv:2612.06700v1 公告类型：交叉 摘要：具有可验证奖励的强化学习（RLVR）在多模态大语言模型（MLLM）中取得了令人印象深刻的基准收益，但这些改进是否",
+          "url": "https://arxiv.org/abs/2612.06700",
           "image": "",
-          "published": "2026-11-30T08:00:00+00:00",
-          "score": 11.05
+          "published": "2026-12-08T00:00:00-05:00",
+          "score": 19.43
         },
         {
           "rank": 3,
@@ -135,36 +135,36 @@
         },
         {
           "rank": 4,
-          "source": "OpenAI Research",
-          "title_zh": "为医疗团队推进计算机使用代理",
-          "title_en": "Advancing computer-use agents for healthcare teams",
-          "summary_zh": "",
-          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "source": "Anthropic",
+          "title_zh": "编码代理能否加速社会科学发展？",
+          "title_en": "Can coding agents accelerate social science?",
+          "summary_zh": "编码代理能否加速社会科学发展？人择",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
           "image": "",
-          "published": "2026-11-16T06:00:00+00:00",
-          "score": 8.0
+          "published": "2026-12-07T20:15:35+00:00",
+          "score": 8.49
         },
         {
           "rank": 5,
           "source": "Anthropic",
-          "title_zh": "衡量模型能力以适应前沿发展",
-          "title_en": "Measuring model capabilities for pacing the frontier",
-          "summary_zh": "测量模型能力以适应前沿 Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+          "title_zh": "社会科学中的编码代理",
+          "title_en": "Coding Agents in the Social Sciences",
+          "summary_zh": "社会科学中的编码代理 人择",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NWRaOF84M3BQMGVRMTlGYVVhQ2k0dXp2X1FGbG5rV3JHck9zVjdLd3IyZkRfVmEtdERBMjBnNVZEWWdLQ2tLNnFaNkxFT0ljeURweDl2Z3J5MGNuSi1jcmd4Wlk1bUpm?oc=5",
           "image": "",
-          "published": "2026-12-04T19:45:35+00:00",
-          "score": 6.63
+          "published": "2026-12-07T19:10:31+00:00",
+          "score": 8.44
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 23,
-    "VOA": 10,
-    "NBC": 3,
-    "OpenAI Research": 54,
+    "BBC News": 17,
+    "VOA": 12,
+    "NBC": 4,
+    "OpenAI Research": 42,
     "Google DeepMind": 7,
-    "Anthropic": 16,
-    "arXiv cs.AI": 100
+    "Anthropic": 15,
+    "arXiv cs.AI": 338
   }
 }

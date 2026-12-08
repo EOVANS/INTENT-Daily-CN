@@ -6,14 +6,75 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 04:31:13 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 08:30:35 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-08｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-08.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-08</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">警告如果更多廉价航空公司倒闭，机票价格将会上涨</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">中东冲突引发的燃油成本持续大幅上涨，航空公司正面临困境。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Warning ticket prices will rise if more budget airlines collapse</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">朝鲜人被告知使用应用程序为军舰捐款</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · North Koreans told to use app to donate for warships</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414" style="color:#111827;text-decoration:none">伯纳姆在泽连斯基访问时表示，英国将向乌克兰提供更多远程导弹</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-andy-burnham-Volodymyr-Zelensky-ew-600p-990e20.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">伦敦——英国首相安迪·伯纳姆周一表示，英国将从下个月开始向基辅提供“重要一揽子”远程巡航导弹。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">零售巨头 Woolworths 网站因新的疑似网络攻击而瘫痪</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">几天前，这家澳大利亚公司表示，一个包含 1400 万客户信息的数据库被泄露。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Retail giant Woolworths websites down after new suspected cyberattack</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">埃塞俄比亚运动员 Frehiwot Gesese 被发现死亡，年仅 20 岁</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">全球和埃塞俄比亚的田径机构对她的“悲惨死亡”表示哀悼，其原因和情况尚未得到证实。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ethiopian athlete Frehiwot Gesese found dead at 20</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232" style="color:#111827;text-decoration:none">中国移民在纽约被杀，引起家乡和全中国的悲痛</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-Jie-Cai-Liang-mb-0833-edf77d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">对一名中国移民在纽约被杀的愤怒已经蔓延到他的祖国，当局谴责了“歧视性暴力行为”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Chinese immigrant’s killing in NYC draws sorrow in his home village and across China</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241" style="color:#111827;text-decoration:none">脆弱的联盟将决定艾森科特取代内塔尼亚胡的努力成败</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-gadi-eisenkot-mb-0921-da9640.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列前军事首领加迪·艾森科特宣布自己准备接替本杰明·内塔尼亚胡担任总理，但他的权力之路取决于一个脆弱的联盟，该联盟可能依赖于阿拉伯领导的和以色列的支持。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/video/murderer-escapes-belgian-prison-after-swapping-clothes-with-15-year-old-daughter-274813509990" style="color:#111827;text-decoration:none">凶手与15岁女儿交换衣服后逃离比利时监狱</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796686586398_now_hallie_hgo_belgian_prison_escape_261207_S3_1920x1080-gl461s.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">比利时当局称，周末，一名被定罪的杀人犯通过与女儿交换位置从布鲁塞尔郊外的监狱越狱。 NBC 新闻的哈拉·戈拉尼 (Hala Gorani) 讨论杰西卡·兰奇尼 (Jessica Lancini) 如何逃离高度戒备的监狱</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Murderer escapes Belgian prison after swapping clothes with 15-year-old daughter</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.06516" style="color:#111827;text-decoration:none">PriVisE-Bench：对全场景图像视觉语言模型的人性化上下文隐私推理进行基准测试</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.06516v1 公告类型：交叉 摘要：视觉语言模型（VLM）越来越多地用于评估场景隐私，以告知下游隐私敏感决策。 The privacy of a scene is a human judgment d</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.06700" style="color:#111827;text-decoration:none">看到是不必要的：重新思考具有可验证奖励的多模态强化学习中视觉基础的局限性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.06700v1 公告类型：交叉 摘要：具有可验证奖励的强化学习（RLVR）在多模态大语言模型（MLLM）中取得了令人印象深刻的基准收益，但这些改进是否</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5" style="color:#111827;text-decoration:none">编码代理能否加速社会科学发展？</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">编码代理能否加速社会科学发展？人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Can coding agents accelerate social science?</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NWRaOF84M3BQMGVRMTlGYVVhQ2k0dXp2X1FGbG5rV3JHck9zVjdLd3IyZkRfVmEtdERBMjBnNVZEWWdLQ2tLNnFaNkxFT0ljeURweDl2Z3J5MGNuSi1jcmd4Wlk1bUpm?oc=5" style="color:#111827;text-decoration:none">社会科学中的编码代理</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">社会科学中的编码代理 人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Coding Agents in the Social Sciences</p>]]></description>
+<pubDate>Tue, 08 Dec 2026 08:30:35 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-07｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-07.md</link>
@@ -351,67 +412,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-01｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-01.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-01</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141" style="color:#111827;text-decoration:none">特朗普与以色列艾森科特举行第一次通话，警告伊朗不要发动新的袭击</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">这只是一个电话。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump holds 1st call with Israel’s Eisenkot as he warns against new Iran attack</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">西班牙大选对欧洲意味着什么</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">西班牙的选举是一系列选举之一，如果其他地方的选民效仿西班牙的领导并拥抱右翼政党，这些选举可能会重塑非洲大陆。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · What Spain&#x27;s election means for Europe</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928" style="color:#111827;text-decoration:none">西班牙右派胜利，为特朗普喝彩，震惊欧洲</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261130-spain-elex-mb-1029-9db314.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">周一，保守派和极右翼政党在西班牙选举中获胜，受到白宫和全球右翼人士的欢呼，给整个欧洲带来了冲击。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Spain’s right triumphs, cheering Trump and sending shock waves across Europe</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">以色列极端分子纵火焚烧约旦河西岸教堂，引发愤怒</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">两座教堂遭到破坏，其中一座严重受损，袭击者留下了写着“圣战”的涂鸦。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Israeli extremists set fire to churches in West Bank, drawing outrage</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927" style="color:#111827;text-decoration:none">金正恩紧随特朗普抵达中国进行首次国事访问</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-kim-rs-b18043.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">金正恩于周二抵达中国进行首次国事访问，不过比美国总统唐纳德·特朗普和俄罗斯领导人弗拉基米尔·普京希望的晚了两周。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Kim Jong Un arrives for first state visit to China, following close behind Trump</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">蕾哈娜首次谈论在她家发生的“可怕”驾车枪击事件</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">一名 36 岁的女性因 3 月份的枪击事件而被指控谋杀未遂。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Rihanna speaks about &#x27;terrifying&#x27; drive-by shooting at her home for first time</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“人们已经让它看起来像埃尔多拉多了”：内容创作者为何访问布基纳法索</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">尽管有旅行警告，但来自世界各地的内容创作者仍然被吸引到布基纳法索。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;People made it seem like an El Dorado already&#x27;: Why content creators are visiting Burkina Faso</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/video/conservative-and-far-right-parties-claim-power-in-spain-274354245634" style="color:#111827;text-decoration:none">保守党和极右翼政党声称在西班牙掌权</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1796055658695_now_current_spain_sky_261130_S3_1920x1080-q0two2.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">西班牙选民八年来首次选出右翼政府，击败了长期担任西班牙首相的佩德罗·桑切斯。天空新闻的 Alistair Bunkall 报道选举引发冲击波</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Conservative and far-right parties claim power in Spain</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2611.36849" style="color:#111827;text-decoration:none">SpatialToM：为体现空间智能建模多智能体心理理论</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2611.36849v1 公告类型：交叉 摘要：空间智能不仅是自我中心的，而且从根本上来说是主体间的：它出现在我们感知的世界和其他主体的看不见的世界无缝地结合在一起的地方。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2605.04039" style="color:#111827;text-decoration:none">临床大语言模型中部署条件的安全性和准确性存在差异</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2605.04039v3 公告类型：replace-cross 摘要：临床大语言模型 (LLM) 通常通过增加模型大小、上下文长度、检索复杂性或推理时间计算来扩展，前提是假设</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Safety and accuracy diverge across deployment conditions in clinical large language models</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/advancing-computer-use-for-healthcare-teams" style="color:#111827;text-decoration:none">为医疗团队推进计算机使用代理</a></h4>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Advancing computer-use agents for healthcare teams</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" style="color:#111827;text-decoration:none">通过代理和形式验证寻找更快的量子算法</a></h4>
-<p style="margin:0 0 8px"><img src="https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">使用代理团队和形式验证来改进聚变和化学的量子算法。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Finding faster quantum algorithms with agents and formal verification</p>]]></description>
-<pubDate>Tue, 01 Dec 2026 12:06:47 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg" medium="image"/>
-<media:thumbnail url="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-trump-rs-c7f921.jpg"/>
 </item>
 </channel>
 </rss>
