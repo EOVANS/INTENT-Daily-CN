@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>INTENT Daily CN · 每日新闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN</link>
+<atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
+<description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
+<language>zh-CN</language>
+<lastBuildDate>Thu, 10 Dec 2026 11:30:49 GMT</lastBuildDate>
+<generator>INTENT Daily CN</generator>
+<ttl>60</ttl>
+<image>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg</url>
+<title>每日新闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN</link>
+</image>
+<item>
+<title>每日新闻 · 2026-12-10｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-10.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-10</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">哥伦比亚总统称他的直升机是无人机袭击的目标，造成一名妇女死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">一架无人机撞向一所房屋，导致一名妇女死亡，总统阿韦拉多·德拉埃斯普里埃拉称这是一次“恐怖袭击”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Colombian president says his helicopter was targeted in drone attack that killed woman</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">追踪俄罗斯对乌克兰最致命袭击之一的受害者</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">英国广播公司 (BBC) 的莎拉·雷恩斯福德 (Sarah Rainsford) 追踪了俄罗斯对乌克兰最致命的袭击之一中遇难者的故事。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Tracing the victims of one of Russia&#x27;s deadliest attacks on Ukraine</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661" style="color:#111827;text-decoration:none">俄罗斯表示正计划袭击乌克兰扎波罗热，这是普京战争的一个关键目标</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-ukraine-Zaporizhzhia-mn-0910-b39160.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">俄罗斯最高军事指挥官周三表示，俄罗斯军队将很快发起行动，夺取乌克兰东南部城市扎波罗热，这是普京总统战争中的一个关键军事目标。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">伊朗因流感爆发和天然气短缺而关闭</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Iran in public shutdown over flu outbreak and gas shortages</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650" style="color:#111827;text-decoration:none">普京在年度新闻发布会上夸耀核力量和乌克兰的进步</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-putin-2-rs-451cd4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">周四，俄罗斯总统弗拉基米尔·普京在接受俄罗斯公众和记者提问时，夸耀了俄罗斯的核力量和在乌克兰的军事进步，这已成为他标志性的马拉松式年度公关活动。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Putin boasts of nuclear might and Ukraine advances at annual press conference</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">黄的行为导致英伟达的运营受到了多项调查。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Nvidia cuts Jensen Huang&#x27;s pay to $1 and warns of potential fines after alleged China spy scandal</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331" style="color:#111827;text-decoration:none">艾森科特面临推翻内塔尼亚胡并组建以色列新政府的关键投票</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-eisenkot-2-rs-255932.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列前军事长官加迪·艾森科特竞选下一任总理的努力将于周四面临最终考验，议员们将投票决定他的少数派联合政府是否获得执政支持。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/video/indian-officials-deploy-commandos-drones-and-elephants-to-capture-loose-tiger-275008581755" style="color:#111827;text-decoration:none">印度官员部署突击队、无人机和大象捕捉松散的老虎</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796877622402_now_hallie_hunt_tiger_india_261209_S3_1920x1080-0otfut.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">野生动物官员正在印度南部泰米尔纳德邦使用武装突击队、无人机、诱饵和训练有素的大象，努力捕捉一只逃跑的老虎。 NBC 新闻的 Raf Sanchez 报道了当局的抓捕策略</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Indian officials deploy commandos, drones and elephants to capture loose tiger</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.15066" style="color:#111827;text-decoration:none">SafeGuide：从拒绝到积极指导，用于法学硕士安全调整的大规模双语数据集</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.15066v1 公告类型：新 摘要：大型语言模型（LLM）的快速发展凸显了确保其安全的重要性。然而，法学硕士安全调整的进展受到两个因素的阻碍</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.15254" style="color:#111827;text-decoration:none">多模态大语言模型的零样本时间动作检测基准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.15254v1 公告类型：cross 摘要：为体现学习注释未修剪的视频需要准确的时间定位和细粒度交互的忠实语义描述。虽然基因</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5" style="color:#111827;text-decoration:none">预训练数据在错位中发挥着重要作用</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">预训练数据可以在错位中发挥重要作用 人类对齐科学博客</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Pretraining Data Can Play a Large Role in Misalignment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5" style="color:#111827;text-decoration:none">多主体治理的政治经济学</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">多主体治理的政治经济学 人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · The political economy of multi-agent governance</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/mazda-openai-automotive-design-astra" style="color:#111827;text-decoration:none">马自达和 OpenAI 如何通过 Astra 重新思考汽车设计</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">马自达和 OpenAI 探索用于汽车设计的人工智能代理，利用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How Mazda and OpenAI are rethinking automotive design with Astra</p>]]></description>
+<pubDate>Thu, 10 Dec 2026 11:30:49 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-09｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-09.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-09</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455" style="color:#111827;text-decoration:none">二战以来极右翼首次在德国某个州掌权</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-Ulrich-Siegmund-afd-mb-0951-b0efa8.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">周二，萨克森-安哈特州议员投票选出一名极右翼政治家，这是自二战以来首次领导德国一个州。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Far right takes power in a German state for first time since World War II</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">微软警告说，世界在人工智能安全方面的时间已经不多了</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">微软总裁布拉德·史密斯表示，世界不应该等到“真正灾难性的事情发生”才采取行动。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · World on borrowed time with AI safety, Microsoft warns</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">极右翼自第二次世界大战以来首次在德国掌权</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">德国总理警告选择党的乌尔里希·西格蒙德成为萨克森-安哈尔特州领导人后将出现“深刻的转折点”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Far right takes power in German state for first time since World War Two</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/video/armed-men-storm-bolivian-hospital-in-attempt-to-free-alleged-crime-boss-274917957799" style="color:#111827;text-decoration:none">武装人员冲进玻利维亚诊所以释放巴西犯罪头目，并劫持了两名人质</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796781068545_now_topstory_free_crime_boss_bolivia_261208_S3_1920x1080-exc2ft.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">据玻利维亚当局称，一伙全副武装的男子袭击了玻利维亚一家医院，肆无忌惮地试图释放一名被称为“戈亚斯州巴勃罗·埃斯科瓦尔”的巴西犯罪头目。 NBC 新闻的乔治·索利斯报道</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Armed men storm Bolivian clinic in bid to free Brazilian crime boss, taking two hostages</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445" style="color:#111827;text-decoration:none">特朗普威胁称，如果国会不避免政府关门，他将撤军和乌克兰援助</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-ukraine-mb-0859-15645a.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普总统威胁称，如果国会继续让政府关门，他将终止对乌克兰的援助，并从包括北约国家在内的世界各国撤军。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWJGS1Y2Y1N1cWVZY3pEbmZudHlfYzgwaEpVY3k1XzR6WlZ4N2tGQUdGRGd1Rjl3MXNlY1RzZFFWYTFNWDdJekJaQkNfTVRld2oydVJNOTBiYlNUT1FWcTYyLVFWREpDd0Vmb3lzOW5uR1l5ck84ZEJDbVJjNXJTVlJfZ1V1aGZwS1hldHJ2azVuODRpYTdEcTBxOEJ1VkY0Snp0RFRxN3UxQmhuclVoVkxpMNIBtgFBVV95cUxOMFFmbjQ4S1Q5dGt2RjBQZXRpWkVjM1cwVFZxcGctaC16S2xwUU1ydmlmT29aWHU1Z1ppV2lLNVU5WGc3bm40U0VNOXhrTjFhSFpEU2VnWUt5VTgzU1A4ZmhTQmpNUFpsQkVtaUJBTXBDcHRmRlVybGFPOTIyTzg1Rl9RNl82MGVORVFha01HMFBPLXlzd2hGOHY4eWotV3IwUjBLS01PNzJHNXJpQkc3Z0dvN2ZlZw?oc=5" style="color:#111827;text-decoration:none">巴基斯坦在袭击阿富汗采矿项目后发动空袭 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">采矿项目遇袭后巴基斯坦对阿富汗发动空袭 VOA - 美国之音</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Pakistan launches airstrikes in Afghanistan after attack on mining project - VOA</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.11826" style="color:#111827;text-decoration:none">代理人工智能中的正交缩放：为什么 YPipe 全栈神经符号人工智能平台中的 0.8B 小语言模型在安全护栏上优于 70B-671B 法学硕士</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.11826v1 公告类型：新 摘要：自回归 LLM 和思想链 (CoT) 推理模型（o1、o3、DeepSeek-R1）广泛部署在代理 AI 和模型上下文协议 (MCP) 工作流程中</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2409.18142" style="color:#111827;text-decoration:none">多模态基准调查：大型人工智能模型时代</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2409.18142v3 公告类型：替换 摘要：多模态大型语言模型（MLLM）的快速发展带来了人工智能的实质性进步，显着增强了能力</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · A Survey on Multimodal Benchmarks: In the Era of Large AI Models</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/millennium-expands-openai-access" style="color:#111827;text-decoration:none">Millenium 扩大了 OpenAI 模型和专业知识的访问范围</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">Millenium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。 OpenAI 工程师将继续与该投资公司的团队合作。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Millennium expands access to OpenAI models and expertise</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5" style="color:#111827;text-decoration:none">编码代理能否加速社会科学发展？</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">编码代理能否加速社会科学发展？人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Can coding agents accelerate social science?</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="color:#111827;text-decoration:none">GPT-6 模型展示了内在的蛋白质设计能力</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · GPT-6 models demonstrate intrinsic protein-design capabilities</p>]]></description>
+<pubDate>Wed, 09 Dec 2026 07:52:28 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-08｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-08.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-08</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">警告如果更多廉价航空公司倒闭，机票价格将会上涨</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">中东冲突引发的燃油成本持续大幅上涨，航空公司正面临困境。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Warning ticket prices will rise if more budget airlines collapse</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">朝鲜人被告知使用应用程序为军舰捐款</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · North Koreans told to use app to donate for warships</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414" style="color:#111827;text-decoration:none">伯纳姆在泽连斯基访问时表示，英国将向乌克兰提供更多远程导弹</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-andy-burnham-Volodymyr-Zelensky-ew-600p-990e20.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">伦敦——英国首相安迪·伯纳姆周一表示，英国将从下个月开始向基辅提供“重要一揽子”远程巡航导弹。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">零售巨头 Woolworths 网站因新的疑似网络攻击而瘫痪</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">几天前，这家澳大利亚公司表示，一个包含 1400 万客户信息的数据库被泄露。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Retail giant Woolworths websites down after new suspected cyberattack</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">埃塞俄比亚运动员 Frehiwot Gesese 被发现死亡，年仅 20 岁</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">全球和埃塞俄比亚的田径机构对她的“悲惨死亡”表示哀悼，其原因和情况尚未得到证实。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ethiopian athlete Frehiwot Gesese found dead at 20</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232" style="color:#111827;text-decoration:none">中国移民在纽约被杀，引起家乡和全中国的悲痛</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-Jie-Cai-Liang-mb-0833-edf77d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">对一名中国移民在纽约被杀的愤怒已经蔓延到他的祖国，当局谴责了“歧视性暴力行为”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Chinese immigrant’s killing in NYC draws sorrow in his home village and across China</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/middle-east/israel-eisenkot-netanyahu-fragile-coalition-election-rcna613241" style="color:#111827;text-decoration:none">脆弱的联盟将决定艾森科特取代内塔尼亚胡的努力成败</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-gadi-eisenkot-mb-0921-da9640.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列前军事首领加迪·艾森科特宣布自己准备接替本杰明·内塔尼亚胡担任总理，但他的权力之路取决于一个脆弱的联盟，该联盟可能依赖于阿拉伯领导的和以色列的支持。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Fragile coalition will make or break Eisenkot’s bid to replace Netanyahu</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/video/murderer-escapes-belgian-prison-after-swapping-clothes-with-15-year-old-daughter-274813509990" style="color:#111827;text-decoration:none">凶手与15岁女儿交换衣服后逃离比利时监狱</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796686586398_now_hallie_hgo_belgian_prison_escape_261207_S3_1920x1080-gl461s.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">比利时当局称，周末，一名被定罪的杀人犯通过与女儿交换位置从布鲁塞尔郊外的监狱越狱。 NBC 新闻的哈拉·戈拉尼 (Hala Gorani) 讨论杰西卡·兰奇尼 (Jessica Lancini) 如何逃离高度戒备的监狱</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Murderer escapes Belgian prison after swapping clothes with 15-year-old daughter</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.06516" style="color:#111827;text-decoration:none">PriVisE-Bench：对全场景图像视觉语言模型的人性化上下文隐私推理进行基准测试</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.06516v1 公告类型：交叉 摘要：视觉语言模型（VLM）越来越多地用于评估场景隐私，以告知下游隐私敏感决策。 The privacy of a scene is a human judgment d</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.06700" style="color:#111827;text-decoration:none">看到是不必要的：重新思考具有可验证奖励的多模态强化学习中视觉基础的局限性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.06700v1 公告类型：交叉 摘要：具有可验证奖励的强化学习（RLVR）在多模态大语言模型（MLLM）中取得了令人印象深刻的基准收益，但这些改进是否</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5" style="color:#111827;text-decoration:none">编码代理能否加速社会科学发展？</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">编码代理能否加速社会科学发展？人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Can coding agents accelerate social science?</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NWRaOF84M3BQMGVRMTlGYVVhQ2k0dXp2X1FGbG5rV3JHck9zVjdLd3IyZkRfVmEtdERBMjBnNVZEWWdLQ2tLNnFaNkxFT0ljeURweDl2Z3J5MGNuSi1jcmd4Wlk1bUpm?oc=5" style="color:#111827;text-decoration:none">社会科学中的编码代理</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">社会科学中的编码代理 人择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Coding Agents in the Social Sciences</p>]]></description>
+<pubDate>Tue, 08 Dec 2026 08:30:35 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-07｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-07.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-07</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">世界卫生组织总干事警告刚果民主共和国的暴力事件正在加剧埃博拉疫情</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">世界卫生组织总干事表示，武装冲突正在使埃博拉疫情爆发中心的应对工作“脱轨”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Violence in DR Congo is worsening Ebola outbreak, warns WHO chief</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">以色列国防军称哈马斯军事首长在加沙夜间袭击中丧生</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c054/live/1012e590-f169-11f1-b77b-cf755c7e0b43.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列总理本杰明·内塔尼亚胡表示，哈马斯军事组织领导人纳菲兹·萨比赫是以色列国防军和辛贝特联合行动的目标。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Hamas military chief killed in overnight Gaza strike, says IDF</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056" style="color:#111827;text-decoration:none">以色列称，随着推动推翻内塔尼亚胡的最后期限临近，它杀死了哈马斯最新领导人</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-gaza-nd-65781e.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列周日提心吊胆地想知道一位前将军是否获得了足够的支持，以最终在晚上的最后期限前推翻总理本杰明·内塔尼亚胡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">纽约人游行纪念在地铁袭击中丧生的移民厨师</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">11 月，42 岁的中国移民厨师梁杰才 (Liang Jie Cai) 在下班回家的火车上遭到三名青少年的袭击。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · New Yorkers march to honour immigrant chef killed in subway attack</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">霍格沃茨的新情节和角落——哈利·波特在新电视节目中演员阵容</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fede/live/34f3cdf0-ef63-11f1-99b6-a35a62fa4264.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">BBC 与新哈利波特电视剧的明星们坐在片场。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098" style="color:#111827;text-decoration:none">沙特阿拉伯首都的一座摩天大楼在伊朗支持的胡塞武装袭击中遭到袭击</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-riyadh-saudi-faisaliah-ww-1217-9f5e9f.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">卡塔尔多哈——周日，沙特阿拉伯首都的一座摩天大楼遭到伊朗支持的驻邻国也门胡塞武装的袭击，这是叛乱分子在伊朗战争最新战线上发动的最新一次高调袭击。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158" style="color:#111827;text-decoration:none">以色列总理加迪·艾森科特表示，他已经组建了一个可能推翻内塔尼亚胡的政府</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261201-eisenkot-rs-9853b2.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">前军事首长加迪·艾森科特周日表示，他已经组建了政府，并将寻求议会批准，这使他距离取代以色列任职时间最长的总理本杰明·内塔尼亚胡又近了一步。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wbDJSYVMtU2pDUzVKRE9jUExPREpGTEhnQkctMTFwdjZINjdOYUtzRVVsZHlWTERMYzdVWlptNnJqMzFMVWZoTHhNbF96YzFD?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZMW92UEg2aHRtUVY1SjFyalVfSV81Q1FIaEhhdlQ5THNYVEEtYkkzNzAyWHk5MFNYQktSeU9zaUlIYkJ1V2Rr?oc=5" style="color:#111827;text-decoration:none">[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">[2612.02850] Nemotron 3.5 嵌入和重新排序：开放最先进的多模式和多语言检索模型 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · [2612.02850] Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval - arXiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rdk1uNS11UkVSeVNlV2xfTUhfVXVDTFFIQnRVVkpJc2ZrT054SVljSGxzZTVrdlFQX1UyS0lZWWQ2WWdaNUs0U2pCYw?oc=5" style="color:#111827;text-decoration:none">柏拉图式推理：无需配对数据训练的开放世界多模态推理 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">柏拉图式推理：无需配对数据训练的开放世界多模态推理 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Platonic Reasoning: Open-World Multimodal ReasoningWithout Training on Paired Data - arXiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/advancing-computer-use-for-healthcare-teams" style="color:#111827;text-decoration:none">为医疗团队推进计算机使用代理</a></h4>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Advancing computer-use agents for healthcare teams</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5" style="color:#111827;text-decoration:none">衡量模型能力以适应前沿发展</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">测量模型能力以适应前沿 Anthropic</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Measuring model capabilities for pacing the frontier</p>]]></description>
+<pubDate>Mon, 07 Dec 2026 04:31:13 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-06｜7 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-06.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-06</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">武装分子袭击巴基斯坦矿井，八人中三人丧生</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Three foreigners among eight killed in militant attack on Pakistan mine</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">美军战斗机在霍尔木兹海峡被击落 飞行员获救</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Pilot rescued after US fighter jet downed in Strait of Hormuz</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">BBC 对夫妇柠檬酒中毒死亡事件的调查提出了新问题</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">两年前，格蕾塔·奥特森（Greta Otteson）的女儿和她的未婚夫因含有甲醇的饮料中毒，他的父亲仍在寻找答案。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · New questions raised by BBC investigation into couple&#x27;s limoncello poisoning deaths</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966" style="color:#111827;text-decoration:none">视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261205-ukraine-strike-ch-1032-181bef.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">周六从乌克兰东南部城市扎波罗热拍摄的戏剧性镜头似乎显示，无人机爆炸袭击了聚集在一棵大圣诞树旁的许多人。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普以电影明星约翰·韦恩的名字重新命名加州森林</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump renames California forest after film star John Wayne</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#111827;text-decoration:none">我们如何衡量一致性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How we measure alignment</p>]]></description>
+<pubDate>Sun, 06 Dec 2026 04:15:03 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-05｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-05.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-05</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">官员称俄罗斯核中心爆炸造成五人死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">紧急事务官员表示，核武器开发和研究设施发生事件后“不存在威胁​​”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Five killed in explosion at Russian nuclear centre, officials say</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653" style="color:#111827;text-decoration:none">俄罗斯核设施发生致​​命爆炸</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796428277126_nn_ren_deadly_russian_blast_261204_S3_1920x1080-bhlrvx.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">俄罗斯主要核武器研究中心发生爆炸，造成五人死亡。 NBC 新闻的理查德·恩格尔报道。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Deadly blast at Russian nuclear facility</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">我们对俄罗斯核中心致命事故的了解</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">当地紧急官员表示，俄罗斯中部城镇萨罗夫的一座核研究设施发生事故，造成五人死亡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · What we know about deadly accident at Russian nuclear centre</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/now/video/fake-wedding-events-raise-money-for-venezuela-earthquake-relief-274679365821" style="color:#111827;text-decoration:none">假婚礼活动为委内瑞拉地震救灾筹集资金</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796416865482_now_daily_b_fake_wedding_fundraising_261204_S3_1920x1080-jrdrh5.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">这是一场有点曲折的婚礼：情侣们只是说“我愿意”，但实际上并没有结婚。 “这是一场假婚礼”，陌生人可以在这里获得完整的婚礼体验，从仪式到招待会，所有这些都是为了拥有一个美好的婚礼。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Fake wedding events raise money for Venezuela earthquake relief</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">印度尼西亚巴布亚地区致命骚乱是如何发生的</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">警方称，至少 62 人死亡，其中 50 多人是平民。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · How deadly riots in Indonesia&#x27;s Papua region unfolded</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">BBC老板警告英国媒体面临“真正的危险”，因为许可费决定迫在眉睫</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">人们强烈反对将电视许可证扩展到流媒体服务。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · BBC boss warns of &#x27;real jeopardy&#x27; for UK media as licence fee decision looms</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/video/u-s-f-16-goes-down-over-strait-of-hormuz-with-pilot-rescued-by-drone-boat-274691653560" style="color:#111827;text-decoration:none">美军F-16在霍尔木兹海峡坠毁 飞行员被无人机救起</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796427063966_now_hallie_f16_iran_rescue_261204_S3_1920x1080-g8l8lt.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">据一位官员称，一架美国 F-16 在霍尔木兹海峡上空坠毁。飞行员已被无人艇成功救起，并将接受治疗。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916" style="color:#111827;text-decoration:none">F-16在霍尔木兹海峡坠毁，飞行员被美国无人机救起</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-F-16-US-Air-Force-ch-1815-0a0dbf.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">据一位知情官员和知情人士透露，一架美国单座 F-16 周五在霍尔木兹海峡上空坠毁。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.04874" style="color:#111827;text-decoration:none">TMin：有效的训练后终端代理可以通过学术计算研究奖励黑客</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.04874v1 公告类型：新 摘要：终端代理通常通过强化学习（RL）进行后训练，使用自动化测试来奖励任务完成。然而，代理可以学习通过这些验证</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.05484" style="color:#111827;text-decoration:none">LLM代理可以对模型安全进行编程吗？探索重量空间自主安全控制</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.05484v1 公告类型：新 摘要：大型语言模型中的安全对齐在参数变化下仍然脆弱。虽然现有的体重干预措施依赖于研究人员设计的程序，但开放式体重</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#111827;text-decoration:none">我们如何衡量一致性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How we measure alignment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5" style="color:#111827;text-decoration:none">衡量模型能力以适应前沿发展</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">测量模型能力以适应前沿 Anthropic</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Measuring model capabilities for pacing the frontier</p>]]></description>
+<pubDate>Sat, 05 Dec 2026 04:41:06 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"/>
+</item>
+<item>
+<title>每日新闻 · 2026-12-04｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-04.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-04</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">大量的无人机和导弹已经压垮了防空系统，并在基辅造成了流血事件。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">官员称，俄罗斯核中心发生严重事故，造成五人死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">被封锁的萨罗夫镇的一个重要研究机构报告了紧急情况，但当地官员表示无需担心。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Five dead in serious incident at Russian nuclear centre, officials say</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/nightly-news/video/russia-s-deadly-new-attacks-in-broad-daylight-274622021671" style="color:#111827;text-decoration:none">俄罗斯在光天化日之下发动新的致命袭击</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796341711542_nn_ren_barrage_missiles_droneattacks_ukraine_261203_S3_1920x1080-baega7.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">美国全国广播公司新闻 (NBC News) 的理查德·恩格尔 (Richard Engel) 报道了乌克兰新发生的致命袭击，以及邻国波兰如何为战争蔓延的可能性做准备。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Russia’s deadly new attacks in broad daylight</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771" style="color:#111827;text-decoration:none">俄罗斯主要核研究中心发生事故，造成 5 人死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">当局周五表示，俄罗斯最大核研究中心发生的一起事故造成五名工人死亡，并引发火灾，但很快得到控制并扑灭。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Incident at Russia’s main nuclear research center kills 5</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610" style="color:#111827;text-decoration:none">“非常令人沮丧”：西班牙移民对选举结果感到担忧</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-spain-election-mn-1140-d647b7.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">保守派人民党的胜利及其可能与极右翼 Vox 党结盟执政政府，引发了一些移民的焦虑。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · ‘Very discouraging’: Immigrants in Spain worry after election results</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">BBC老板警告英国媒体在BBC资金辩论中面临“真正的危险”</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">人们强烈反对将电视许可证扩展到流媒体服务。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · BBC boss warns of &#x27;real jeopardy&#x27; for UK media amid BBC funding debate</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">叙利亚称，胡塞武装宣称发动袭击，沙特海军司令在演习中丧生</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">叙利亚官员告诉路透社，他们在也门胡塞武装的袭击中丧生，胡塞武装称他们袭击了两个沙特基地。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/world/saudi-arabia/navy-commander-4-syrian-officers-killed-houthi-attack-saudi-arabia-off-rcna612676" style="color:#111827;text-decoration:none">官员称，四名叙利亚军官在沙特胡塞武装袭击中丧生，其中包括海军指挥官</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-Ahmad-al-Sharaa-ch-1538-7c1ded.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">叙利亚大马士革——官员们告诉协会，伊朗支持的也门胡塞武装周四对邻国沙特阿拉伯的一个军事基地发动袭击，造成叙利亚海军指挥官和其他三名叙利亚军官死亡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.04874" style="color:#111827;text-decoration:none">TMin：有效的训练后终端代理可以通过学术计算研究奖励黑客</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.04874v1 公告类型：新 摘要：终端代理通常通过强化学习（RL）进行后训练，使用自动化测试来奖励任务完成。然而，代理可以学习通过这些验证</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.05484" style="color:#111827;text-decoration:none">LLM代理可以对模型安全进行编程吗？探索重量空间自主安全控制</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.05484v1 公告类型：新 摘要：大型语言模型中的安全对齐在参数变化下仍然脆弱。虽然现有的体重干预措施依赖于研究人员设计的程序，但开放式体重</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#111827;text-decoration:none">我们如何衡量一致性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How we measure alignment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/the-demand-for-frontier-intelligence" style="color:#111827;text-decoration:none">对前沿情报的需求</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · The demand for frontier intelligence</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5" style="color:#111827;text-decoration:none">包含带有蜜币的人工智能代理</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">包含带有蜜币的 AI 代理 Anthropic</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Containing AI agents with honeytokens</p>]]></description>
+<pubDate>Fri, 04 Dec 2026 11:39:05 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"/>
+</item>
+</channel>
+</rss>

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T15:52:28.772746+08:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:30:49.261538+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人",
-          "title_en": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "summary_zh": "科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png",
-          "published": "2026-12-09T05:54:58+00:00",
-          "score": 14.92
+          "title_zh": "哥伦比亚总统称他的直升机是无人机袭击的目标，造成一名妇女死亡",
+          "title_en": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "summary_zh": "一架无人机撞向一所房屋，导致一名妇女死亡，总统阿韦拉多·德拉埃斯普里埃拉称这是一次“恐怖袭击”。",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
+          "published": "2026-12-10T06:07:39+00:00",
+          "score": 15.78
         },
         {
           "rank": 2,
-          "source": "NBC",
-          "title_zh": "二战以来极右翼首次在德国某个州掌权",
-          "title_en": "Far right takes power in a German state for first time since World War II",
-          "summary_zh": "周二，萨克森-安哈特州议员投票选出一名极右翼政治家，这是自二战以来首次领导德国一个州。",
-          "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-Ulrich-Siegmund-afd-mb-0951-b0efa8.jpg",
-          "published": "2026-12-08T10:57:59+00:00",
-          "score": 11.92
+          "source": "BBC News",
+          "title_zh": "追踪俄罗斯对乌克兰最致命袭击之一的受害者",
+          "title_en": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "summary_zh": "英国广播公司 (BBC) 的莎拉·雷恩斯福德 (Sarah Rainsford) 追踪了俄罗斯对乌克兰最致命的袭击之一中遇难者的故事。",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+          "published": "2026-12-09T09:31:05+00:00",
+          "score": 13.92
         },
         {
           "rank": 3,
-          "source": "BBC News",
-          "title_zh": "微软警告说，世界在人工智能安全方面的时间已经不多了",
-          "title_en": "World on borrowed time with AI safety, Microsoft warns",
-          "summary_zh": "微软总裁布拉德·史密斯表示，世界不应该等到“真正灾难性的事情发生”才采取行动。",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
-          "published": "2026-12-08T17:47:05+00:00",
-          "score": 11.41
+          "source": "NBC",
+          "title_zh": "俄罗斯表示正计划袭击乌克兰扎波罗热，这是普京战争的一个关键目标",
+          "title_en": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
+          "summary_zh": "俄罗斯最高军事指挥官周三表示，俄罗斯军队将很快发起行动，夺取乌克兰东南部城市扎波罗热，这是普京总统战争中的一个关键军事目标。",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-ukraine-Zaporizhzhia-mn-0910-b39160.jpg",
+          "published": "2026-12-09T14:45:56+00:00",
+          "score": 12.82
         },
         {
           "rank": 4,
           "source": "BBC News",
-          "title_zh": "极右翼自第二次世界大战以来首次在德国掌权",
-          "title_en": "Far right takes power in German state for first time since World War Two",
-          "summary_zh": "德国总理警告选择党的乌尔里希·西格蒙德成为萨克森-安哈尔特州领导人后将出现“深刻的转折点”。",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
-          "published": "2026-12-08T16:56:50+00:00",
-          "score": 11.38
+          "title_zh": "伊朗因流感爆发和天然气短缺而关闭",
+          "title_en": "Iran in public shutdown over flu outbreak and gas shortages",
+          "summary_zh": "伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
+          "published": "2026-12-09T12:49:43+00:00",
+          "score": 12.55
         },
         {
           "rank": 5,
-          "source": "BBC News",
-          "title_zh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤",
-          "title_en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "summary_zh": "也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg",
-          "published": "2026-12-09T05:46:52+00:00",
-          "score": 10.91
+          "source": "NBC",
+          "title_zh": "普京在年度新闻发布会上夸耀核力量和乌克兰的进步",
+          "title_en": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
+          "summary_zh": "周四，俄罗斯总统弗拉基米尔·普京在接受俄罗斯公众和记者提问时，夸耀了俄罗斯的核力量和在乌克兰的军事进步，这已成为他标志性的马拉松式年度公关活动。",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-putin-2-rs-451cd4.jpg",
+          "published": "2026-12-10T07:00:40+00:00",
+          "score": 12.53
         },
         {
           "rank": 6,
-          "source": "NBC",
-          "title_zh": "武装人员冲进玻利维亚诊所以释放巴西犯罪头目，并劫持了两名人质",
-          "title_en": "Armed men storm Bolivian clinic in bid to free Brazilian crime boss, taking two hostages",
-          "summary_zh": "据玻利维亚当局称，一伙全副武装的男子袭击了玻利维亚一家医院，肆无忌惮地试图释放一名被称为“戈亚斯州巴勃罗·埃斯科瓦尔”的巴西犯罪头目。 NBC 新闻的乔治·索利斯报道",
-          "url": "https://www.nbcnews.com/video/armed-men-storm-bolivian-hospital-in-attempt-to-free-alleged-crime-boss-274917957799",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796781068545_now_topstory_free_crime_boss_bolivia_261208_S3_1920x1080-exc2ft.jpg",
-          "published": "2026-12-09T01:51:13+00:00",
-          "score": 8.87
+          "source": "BBC News",
+          "title_zh": "因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款",
+          "title_en": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "summary_zh": "黄的行为导致英伟达的运营受到了多项调查。",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+          "published": "2026-12-10T10:10:25+00:00",
+          "score": 11.94
         },
         {
           "rank": 7,
           "source": "NBC",
-          "title_zh": "特朗普威胁称，如果国会不避免政府关门，他将撤军和乌克兰援助",
-          "title_en": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
-          "summary_zh": "唐纳德·特朗普总统威胁称，如果国会继续让政府关门，他将终止对乌克兰的援助，并从包括北约国家在内的世界各国撤军。",
-          "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-ukraine-mb-0859-15645a.jpg",
-          "published": "2026-12-08T11:31:51+00:00",
-          "score": 7.89
+          "title_zh": "艾森科特面临推翻内塔尼亚胡并组建以色列新政府的关键投票",
+          "title_en": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+          "summary_zh": "以色列前军事长官加迪·艾森科特竞选下一任总理的努力将于周四面临最终考验，议员们将投票决定他的少数派联合政府是否获得执政支持。",
+          "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-eisenkot-2-rs-255932.jpg",
+          "published": "2026-12-10T08:41:00+00:00",
+          "score": 10.79
         },
         {
           "rank": 8,
-          "source": "VOA",
-          "title_zh": "巴基斯坦在袭击阿富汗采矿项目后发动空袭 - 美国之音",
-          "title_en": "Pakistan launches airstrikes in Afghanistan after attack on mining project - VOA",
-          "summary_zh": "采矿项目遇袭后巴基斯坦对阿富汗发动空袭 VOA - 美国之音",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWJGS1Y2Y1N1cWVZY3pEbmZudHlfYzgwaEpVY3k1XzR6WlZ4N2tGQUdGRGd1Rjl3MXNlY1RzZFFWYTFNWDdJekJaQkNfTVRld2oydVJNOTBiYlNUT1FWcTYyLVFWREpDd0Vmb3lzOW5uR1l5ck84ZEJDbVJjNXJTVlJfZ1V1aGZwS1hldHJ2azVuODRpYTdEcTBxOEJ1VkY0Snp0RFRxN3UxQmhuclVoVkxpMNIBtgFBVV95cUxOMFFmbjQ4S1Q5dGt2RjBQZXRpWkVjM1cwVFZxcGctaC16S2xwUU1ydmlmT29aWHU1Z1ppV2lLNVU5WGc3bm40U0VNOXhrTjFhSFpEU2VnWUt5VTgzU1A4ZmhTQmpNUFpsQkVtaUJBTXBDcHRmRlVybGFPOTIyTzg1Rl9RNl82MGVORVFha01HMFBPLXlzd2hGOHY4eWotV3IwUjBLS01PNzJHNXJpQkc3Z0dvN2ZlZw?oc=5",
-          "image": "",
-          "published": "2026-12-08T20:33:11+00:00",
-          "score": 7.68
+          "source": "NBC",
+          "title_zh": "印度官员部署突击队、无人机和大象捕捉松散的老虎",
+          "title_en": "Indian officials deploy commandos, drones and elephants to capture loose tiger",
+          "summary_zh": "野生动物官员正在印度南部泰米尔纳德邦使用武装突击队、无人机、诱饵和训练有素的大象，努力捕捉一只逃跑的老虎。 NBC 新闻的 Raf Sanchez 报道了当局的抓捕策略",
+          "url": "https://www.nbcnews.com/video/indian-officials-deploy-commandos-drones-and-elephants-to-capture-loose-tiger-275008581755",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796877622402_now_hallie_hunt_tiger_india_261209_S3_1920x1080-0otfut.jpg",
+          "published": "2026-12-10T04:40:27+00:00",
+          "score": 7.94
         }
       ]
     },
@@ -103,68 +103,68 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "代理人工智能中的正交缩放：为什么 YPipe 全栈神经符号人工智能平台中的 0.8B 小语言模型在安全护栏上优于 70B-671B 法学硕士",
-          "title_en": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-          "summary_zh": "arXiv:2612.11826v1 公告类型：新 摘要：自回归 LLM 和思想链 (CoT) 推理模型（o1、o3、DeepSeek-R1）广泛部署在代理 AI 和模型上下文协议 (MCP) 工作流程中",
-          "url": "https://arxiv.org/abs/2612.11826",
+          "title_zh": "SafeGuide：从拒绝到积极指导，用于法学硕士安全调整的大规模双语数据集",
+          "title_en": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+          "summary_zh": "arXiv:2612.15066v1 公告类型：新 摘要：大型语言模型（LLM）的快速发展凸显了确保其安全的重要性。然而，法学硕士安全调整的进展受到两个因素的阻碍",
+          "url": "https://arxiv.org/abs/2612.15066",
           "image": "",
-          "published": "2026-12-09T00:00:00-05:00",
-          "score": 22.0
+          "published": "2026-12-10T00:00:00-05:00",
+          "score": 21.02
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "多模态基准调查：大型人工智能模型时代",
-          "title_en": "A Survey on Multimodal Benchmarks: In the Era of Large AI Models",
-          "summary_zh": "arXiv:2409.18142v3 公告类型：替换 摘要：多模态大型语言模型（MLLM）的快速发展带来了人工智能的实质性进步，显着增强了能力",
-          "url": "https://arxiv.org/abs/2409.18142",
+          "title_zh": "多模态大语言模型的零样本时间动作检测基准",
+          "title_en": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+          "summary_zh": "arXiv:2612.15254v1 公告类型：cross 摘要：为体现学习注释未修剪的视频需要准确的时间定位和细粒度交互的忠实语义描述。虽然基因",
+          "url": "https://arxiv.org/abs/2612.15254",
           "image": "",
-          "published": "2026-12-09T00:00:00-05:00",
-          "score": 20.3
+          "published": "2026-12-10T00:00:00-05:00",
+          "score": 19.32
         },
         {
           "rank": 3,
-          "source": "OpenAI Research",
-          "title_zh": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
-          "title_en": "Millennium expands access to OpenAI models and expertise",
-          "summary_zh": "Millenium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。 OpenAI 工程师将继续与该投资公司的团队合作。",
-          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "Anthropic",
+          "title_zh": "预训练数据在错位中发挥着重要作用",
+          "title_en": "Pretraining Data Can Play a Large Role in Misalignment",
+          "summary_zh": "预训练数据可以在错位中发挥重要作用 人类对齐科学博客",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
           "image": "",
-          "published": "2026-12-08T05:00:00+00:00",
-          "score": 7.88
+          "published": "2026-12-09T19:59:22+00:00",
+          "score": 12.35
         },
         {
           "rank": 4,
           "source": "Anthropic",
-          "title_zh": "编码代理能否加速社会科学发展？",
-          "title_en": "Can coding agents accelerate social science?",
-          "summary_zh": "编码代理能否加速社会科学发展？人择",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+          "title_zh": "多主体治理的政治经济学",
+          "title_en": "The political economy of multi-agent governance",
+          "summary_zh": "多主体治理的政治经济学 人择",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
           "image": "",
-          "published": "2026-12-07T20:15:35+00:00",
-          "score": 7.52
+          "published": "2026-12-09T18:28:01+00:00",
+          "score": 8.29
         },
         {
           "rank": 5,
           "source": "OpenAI Research",
-          "title_zh": "GPT-6 模型展示了内在的蛋白质设计能力",
-          "title_en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "summary_zh": "GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
+          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "summary_zh": "马自达和 OpenAI 探索用于汽车设计的人工智能代理，利用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
           "image": "",
-          "published": "2026-11-24T13:00:00+00:00",
-          "score": 7.5
+          "published": "2026-12-09T16:00:00+00:00",
+          "score": 7.69
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 20,
-    "VOA": 11,
-    "NBC": 8,
-    "OpenAI Research": 41,
-    "Google DeepMind": 8,
-    "Anthropic": 18,
-    "arXiv cs.AI": 210
+    "BBC News": 30,
+    "VOA": 13,
+    "NBC": 6,
+    "OpenAI Research": 35,
+    "Google DeepMind": 5,
+    "Anthropic": 16,
+    "arXiv cs.AI": 406
   }
 }
