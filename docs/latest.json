@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T19:30:49.261538+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:16:26.870300+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "哥伦比亚总统称他的直升机是无人机袭击的目标，造成一名妇女死亡",
-          "title_en": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "summary_zh": "一架无人机撞向一所房屋，导致一名妇女死亡，总统阿韦拉多·德拉埃斯普里埃拉称这是一次“恐怖袭击”。",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
-          "published": "2026-12-10T06:07:39+00:00",
-          "score": 15.78
+          "title_zh": "普京称征服东乌克兰“不可避免”，俄罗斯人询问战争何时结束",
+          "title_en": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "summary_zh": "在一年一度的马拉松电话会议中，俄罗斯领导人发誓要继续战争直至胜利。",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg",
+          "published": "2026-12-10T13:44:50+00:00",
+          "score": 14.06
         },
         {
           "rank": 2,
           "source": "BBC News",
-          "title_zh": "追踪俄罗斯对乌克兰最致命袭击之一的受害者",
-          "title_en": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "summary_zh": "英国广播公司 (BBC) 的莎拉·雷恩斯福德 (Sarah Rainsford) 追踪了俄罗斯对乌克兰最致命的袭击之一中遇难者的故事。",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
-          "published": "2026-12-09T09:31:05+00:00",
-          "score": 13.92
+          "title_zh": "“我们不需要懦弱的公众人物”：敦促中国名人谴责纽约厨师被杀事件",
+          "title_en": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+          "summary_zh": "中国社交媒体用户希望名人为梁洁才发声，否则将面临中国利润丰厚的市场的制裁。",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg",
+          "published": "2026-12-10T23:43:05+00:00",
+          "score": 13.48
         },
         {
           "rank": 3,
-          "source": "NBC",
-          "title_zh": "俄罗斯表示正计划袭击乌克兰扎波罗热，这是普京战争的一个关键目标",
-          "title_en": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-          "summary_zh": "俄罗斯最高军事指挥官周三表示，俄罗斯军队将很快发起行动，夺取乌克兰东南部城市扎波罗热，这是普京总统战争中的一个关键军事目标。",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-ukraine-Zaporizhzhia-mn-0910-b39160.jpg",
-          "published": "2026-12-09T14:45:56+00:00",
-          "score": 12.82
+          "source": "BBC News",
+          "title_zh": "新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗",
+          "title_en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "summary_zh": "机场现警告乘客警惕诈骗电话或电子邮件。",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+          "published": "2026-12-10T11:25:53+00:00",
+          "score": 12.46
         },
         {
           "rank": 4,
-          "source": "BBC News",
-          "title_zh": "伊朗因流感爆发和天然气短缺而关闭",
-          "title_en": "Iran in public shutdown over flu outbreak and gas shortages",
-          "summary_zh": "伊朗领导人警告人们，由于美国对其天然气基础设施的袭击，今年冬天将变得更糟。",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
-          "published": "2026-12-09T12:49:43+00:00",
-          "score": 12.55
+          "source": "NBC",
+          "title_zh": "警方称基辅市中心汽车爆炸和火灾导致四人死亡",
+          "title_en": "Four dead after car blast and fire in central Kyiv, police say",
+          "summary_zh": "乌克兰首都警方称，周五基辅市中心发生“汽车爆炸”，导致两辆车起火，造成四人死亡。",
+          "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-kyiv-car-rs-a876b4.jpg",
+          "published": "2026-12-11T10:37:16+00:00",
+          "score": 11.29
         },
         {
           "rank": 5,
-          "source": "NBC",
-          "title_zh": "普京在年度新闻发布会上夸耀核力量和乌克兰的进步",
-          "title_en": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
-          "summary_zh": "周四，俄罗斯总统弗拉基米尔·普京在接受俄罗斯公众和记者提问时，夸耀了俄罗斯的核力量和在乌克兰的军事进步，这已成为他标志性的马拉松式年度公关活动。",
-          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-putin-2-rs-451cd4.jpg",
-          "published": "2026-12-10T07:00:40+00:00",
-          "score": 12.53
+          "source": "BBC News",
+          "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
+          "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "summary_zh": "美国总统邀请加迪·艾森科特在以色列新政府在驱逐本杰明·内塔尼亚胡后就职之际访问白宫。",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+          "published": "2026-12-11T11:40:39+00:00",
+          "score": 10.98
         },
         {
           "rank": 6,
-          "source": "BBC News",
-          "title_zh": "因涉嫌中国间谍丑闻，英伟达将黄仁勋的薪酬削减至 1 美元，并警告可能面临罚款",
-          "title_en": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "summary_zh": "黄的行为导致英伟达的运营受到了多项调查。",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
-          "published": "2026-12-10T10:10:25+00:00",
-          "score": 11.94
+          "source": "NBC",
+          "title_zh": "内塔尼亚胡投票落选以色列总理",
+          "title_en": "Netanyahu voted out as Israel’s Prime Minister",
+          "summary_zh": "任职时间最长的总理本杰明·内塔尼亚胡被正式投票罢免，由前军事将军加迪·艾森科特接替。 NBC 新闻的马特·布拉德利报道。",
+          "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796948357297_nn_mbr_new_israel_govt_261210_S3_1920x1080-diwkdh.jpg",
+          "published": "2026-12-11T00:19:22+00:00",
+          "score": 10.45
         },
         {
           "rank": 7,
           "source": "NBC",
-          "title_zh": "艾森科特面临推翻内塔尼亚胡并组建以色列新政府的关键投票",
-          "title_en": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
-          "summary_zh": "以色列前军事长官加迪·艾森科特竞选下一任总理的努力将于周四面临最终考验，议员们将投票决定他的少数派联合政府是否获得执政支持。",
-          "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-eisenkot-2-rs-255932.jpg",
-          "published": "2026-12-10T08:41:00+00:00",
-          "score": 10.79
+          "title_zh": "加迪·艾森科特宣誓就任以色列总理，罢免内塔尼亚胡",
+          "title_en": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
+          "summary_zh": "以色列任职时间最长的总理本雅明·内塔尼亚胡(Benjamin Netanyahu)下台，取而代之的是前将军加迪·艾森科特(Gadi Eisenkot)，后者继承了多线战争和与美国公众的紧张关系。 NBC 新闻的马特·布拉德利报道。",
+          "url": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796955753251_now_topstory_gadi_eisenkot_israel_pm_261210_S3_1920x1080-8lq58f.jpg",
+          "published": "2026-12-11T02:22:40+00:00",
+          "score": 10.08
         },
         {
           "rank": 8,
           "source": "NBC",
-          "title_zh": "印度官员部署突击队、无人机和大象捕捉松散的老虎",
-          "title_en": "Indian officials deploy commandos, drones and elephants to capture loose tiger",
-          "summary_zh": "野生动物官员正在印度南部泰米尔纳德邦使用武装突击队、无人机、诱饵和训练有素的大象，努力捕捉一只逃跑的老虎。 NBC 新闻的 Raf Sanchez 报道了当局的抓捕策略",
-          "url": "https://www.nbcnews.com/video/indian-officials-deploy-commandos-drones-and-elephants-to-capture-loose-tiger-275008581755",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796877622402_now_hallie_hunt_tiger_india_261209_S3_1920x1080-0otfut.jpg",
-          "published": "2026-12-10T04:40:27+00:00",
-          "score": 7.94
+          "title_zh": "联盟赢得信任投票后，加迪·艾森科特成为以色列新总理",
+          "title_en": "Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote",
+          "summary_zh": "在以色列议会批准联合政府后，亚沙尔党领导人加迪·艾森科特被选为以色列新总理。艾森科特的胜利意味着本杰明·内塔尼亚胡备受争议的长期统治的结束",
+          "url": "https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796935429740_now_daily_b_gadi_eisenkot_win_261210_S3_1920x1080-nxdqcq.jpg",
+          "published": "2026-12-10T20:43:58+00:00",
+          "score": 8.97
         }
       ]
     },
@@ -103,24 +103,24 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "SafeGuide：从拒绝到积极指导，用于法学硕士安全调整的大规模双语数据集",
-          "title_en": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
-          "summary_zh": "arXiv:2612.15066v1 公告类型：新 摘要：大型语言模型（LLM）的快速发展凸显了确保其安全的重要性。然而，法学硕士安全调整的进展受到两个因素的阻碍",
-          "url": "https://arxiv.org/abs/2612.15066",
+          "title_zh": "迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？",
+          "title_en": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "summary_zh": "arXiv:2612.17333v1 公告类型：新 摘要：人工智能系统越来越有能力构建其后继者，将递归自我改进（RSI）从一个想法转变为可测量的能力。然而，大多数",
+          "url": "https://arxiv.org/abs/2612.17333",
           "image": "",
-          "published": "2026-12-10T00:00:00-05:00",
-          "score": 21.02
+          "published": "2026-12-11T00:00:00-05:00",
+          "score": 21.42
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "多模态大语言模型的零样本时间动作检测基准",
-          "title_en": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-          "summary_zh": "arXiv:2612.15254v1 公告类型：cross 摘要：为体现学习注释未修剪的视频需要准确的时间定位和细粒度交互的忠实语义描述。虽然基因",
-          "url": "https://arxiv.org/abs/2612.15254",
+          "title_zh": "MI-MMSearch：多模式代理搜索的多图像视觉中心基准",
+          "title_en": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "summary_zh": "arXiv:2612.17347v1 公告类型：交叉 摘要：多模态大语言模型（MLLM）现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统",
+          "url": "https://arxiv.org/abs/2612.17347",
           "image": "",
-          "published": "2026-12-10T00:00:00-05:00",
-          "score": 19.32
+          "published": "2026-12-11T00:00:00-05:00",
+          "score": 20.99
         },
         {
           "rank": 3,
@@ -131,40 +131,40 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
           "image": "",
           "published": "2026-12-09T19:59:22+00:00",
-          "score": 12.35
+          "score": 11.32
         },
         {
           "rank": 4,
           "source": "Anthropic",
-          "title_zh": "多主体治理的政治经济学",
-          "title_en": "The political economy of multi-agent governance",
-          "summary_zh": "多主体治理的政治经济学 人择",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
+          "title_zh": "更新我们八月风险报告中的一致性和人工智能研发风险评估",
+          "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "summary_zh": "从我们的八月风险报告 Anthropic 更新一致性和人工智能研发风险评估",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
           "image": "",
-          "published": "2026-12-09T18:28:01+00:00",
-          "score": 8.29
+          "published": "2026-12-11T00:35:13+00:00",
+          "score": 8.51
         },
         {
           "rank": 5,
           "source": "OpenAI Research",
-          "title_zh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-          "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "summary_zh": "马自达和 OpenAI 探索用于汽车设计的人工智能代理，利用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "title_zh": "GPT-6 模型展示了内在的蛋白质设计能力",
+          "title_en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "summary_zh": "GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
           "image": "",
-          "published": "2026-12-09T16:00:00+00:00",
-          "score": 7.69
+          "published": "2026-11-24T13:00:00+00:00",
+          "score": 7.5
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 30,
-    "VOA": 13,
-    "NBC": 6,
-    "OpenAI Research": 35,
-    "Google DeepMind": 5,
-    "Anthropic": 16,
-    "arXiv cs.AI": 406
+    "BBC News": 29,
+    "VOA": 20,
+    "NBC": 5,
+    "OpenAI Research": 36,
+    "Google DeepMind": 7,
+    "Anthropic": 20,
+    "arXiv cs.AI": 402
   }
 }
