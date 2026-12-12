@@ -1,48 +1,48 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-11（北京时间）｜**生成**：20:16｜每日 07:35 自动更新
+> **日期**：2026-12-12（北京时间）｜**生成**：20:27｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 普京称征服东乌克兰“不可避免”，俄罗斯人询问战争何时结束
+### 1. 加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿
 
-在一年一度的马拉松电话会议中，俄罗斯领导人发誓要继续战争直至胜利。
+最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
-- **发布时间**：2026-12-10 21:44
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss>
-
-### 2. “我们不需要懦弱的公众人物”：敦促中国名人谴责纽约厨师被杀事件
-
-中国社交媒体用户希望名人为梁洁才发声，否则将面临中国利润丰厚的市场的制裁。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg)
 
 - **来源**：BBC News
-- **原文标题**：'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
-- **发布时间**：2026-12-11 07:43
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Gaza doctors save baby delivered from mother killed in Israeli air strike
+- **发布时间**：2026-12-12 19:25
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss>
 
-### 3. 新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗
+### 2. 乌克兰和俄罗斯表示支持特朗普支持的圣诞节和新年停火
 
-机场现警告乘客警惕诈骗电话或电子邮件。
+普京和泽伦斯基分别与特朗普通话，讨论计划中的囚犯交换和停火提案。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Data of 1.7 million passengers stolen in Singapore Changi airport hack
-- **发布时间**：2026-12-10 19:25
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+- **发布时间**：2026-12-12 14:02
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss>
+
+### 3. 特朗普称普京已同意乌克兰假期停火
+
+唐纳德·特朗普总统周五在与俄罗斯总统通话后宣布，弗拉基米尔·普京已同意乌克兰在假期期间进行两次短暂停火。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-russia-putin-mn-1255-9908b1.jpg)
+
+- **来源**：NBC
+- **原文标题**：Trump says Putin has agreed to holiday ceasefires in Ukraine
+- **发布时间**：2026-12-12 02:23
+- **原文链接**：<https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095>
 
 ### 4. 警方称基辅市中心汽车爆炸和火灾导致四人死亡
 
-乌克兰首都警方称，周五基辅市中心发生“汽车爆炸”，导致两辆车起火，造成四人死亡。
+周五，基辅市中心发生“汽车爆炸”，导致两辆车起火，造成四人死亡，乌克兰当局称此次事件为俄罗斯“恐怖袭击”。
 
 ![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-kyiv-car-rs-a876b4.jpg)
 
@@ -62,38 +62,34 @@
 - **发布时间**：2026-12-11 19:40
 - **原文链接**：<https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss>
 
-### 6. 内塔尼亚胡投票落选以色列总理
+### 6. 密尔沃基清真寺“针对穆斯林社区的针对性袭击”造成一人死亡
 
-任职时间最长的总理本杰明·内塔尼亚胡被正式投票罢免，由前军事将军加迪·艾森科特接替。 NBC 新闻的马特·布拉德利报道。
+这名 19 岁嫌疑人被一名武装人员开枪打死，他身穿带有纳粹标志的防弹衣。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796948357297_nn_mbr_new_israel_govt_261210_S3_1920x1080-diwkdh.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg)
 
-- **来源**：NBC
-- **原文标题**：Netanyahu voted out as Israel’s Prime Minister
-- **发布时间**：2026-12-11 08:19
-- **原文链接**：<https://www.nbcnews.com/nightly-news/video/netanyahu-voted-out-as-israel-s-prime-minister-275072069704>
+- **来源**：BBC News
+- **原文标题**：One person killed in 'targeted attack on Muslim community' at Milwaukee mosque
+- **发布时间**：2026-12-12 09:25
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss>
 
-### 7. 加迪·艾森科特宣誓就任以色列总理，罢免内塔尼亚胡
+### 7. - 美国之音
 
-以色列任职时间最长的总理本雅明·内塔尼亚胡(Benjamin Netanyahu)下台，取而代之的是前将军加迪·艾森科特(Gadi Eisenkot)，后者继承了多线战争和与美国公众的紧张关系。 NBC 新闻的马特·布拉德利报道。
+VOA - 美国之音英语新闻
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796955753251_now_topstory_gadi_eisenkot_israel_pm_261210_S3_1920x1080-8lq58f.jpg)
+- **来源**：VOA
+- **原文标题**：- VOA
+- **发布时间**：2026-12-12 16:07
+- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZmRybW11a1p5eHFYSlYxYTJnUjUxTjEySlFtNEZEcWJDMlk4cVJVeFlSREZBaGNOVlFlaUhLMEVzVmY5bnF3WHNXa21uMTk5aEhB?oc=5>
 
-- **来源**：NBC
-- **原文标题**：Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu
-- **发布时间**：2026-12-11 10:22
-- **原文链接**：<https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786>
+### 8. - ËdāỌ âm Ōᩩā
 
-### 8. 联盟赢得信任投票后，加迪·艾森科特成为以色列新总理
+ËdāỌ âm Ōᩩā
 
-在以色列议会批准联合政府后，亚沙尔党领导人加迪·艾森科特被选为以色列新总理。艾森科特的胜利意味着本杰明·内塔尼亚胡备受争议的长期统治的结束
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796935429740_now_daily_b_gadi_eisenkot_win_261210_S3_1920x1080-nxdqcq.jpg)
-
-- **来源**：NBC
-- **原文标题**：Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote
-- **发布时间**：2026-12-11 04:43
-- **原文链接**：<https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519>
+- **来源**：VOA
+- **原文标题**：- صدای آمریکا
+- **发布时间**：2026-12-12 05:23
+- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZk5mMTZMa21TTko2NVpMXzVZZmpUYS13V2QtRS04dlF5dUgyZzg5dGtVNTFhbUQwQjh5R01DVTJ5SjI4NTN3cnFKVE5PRnBFQmc?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
@@ -105,7 +101,7 @@ arXiv:2612.17333v1 公告类型：新 摘要：人工智能系统越来越有能
 
 - **来源**：arXiv cs.AI
 - **原文标题**：Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
-- **发布时间**：2026-12-11 13:00
+- **发布时间**：2026-12-12 13:00
 - **原文链接**：<https://arxiv.org/abs/2612.17333>
 
 ### 2. MI-MMSearch：多模式代理搜索的多图像视觉中心基准
@@ -114,12 +110,12 @@ arXiv:2612.17347v1 公告类型：交叉 摘要：多模态大语言模型（MLL
 
 - **来源**：arXiv cs.AI
 - **原文标题**：MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
-- **发布时间**：2026-12-11 13:00
+- **发布时间**：2026-12-12 13:00
 - **原文链接**：<https://arxiv.org/abs/2612.17347>
 
 ### 3. 预训练数据在错位中发挥着重要作用
 
-预训练数据可以在错位中发挥重要作用 人类对齐科学博客
+预训练数据在错位中发挥重要作用 人类对齐科学博客
 
 - **来源**：Anthropic
 - **原文标题**：Pretraining Data Can Play a Large Role in Misalignment
@@ -132,7 +128,7 @@ arXiv:2612.17347v1 公告类型：交叉 摘要：多模态大语言模型（MLL
 
 - **来源**：Anthropic
 - **原文标题**：Updating the alignment and AI R&D risk assessments from our August Risk Report
-- **发布时间**：2026-12-11 08:35
+- **发布时间**：2026-12-11 15:22
 - **原文链接**：<https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5>
 
 ### 5. GPT-6 模型展示了内在的蛋白质设计能力
@@ -150,12 +146,12 @@ GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 29 |
-| VOA | 20 |
-| NBC | 5 |
-| OpenAI Research | 36 |
-| Google DeepMind | 7 |
-| Anthropic | 20 |
+| BBC News | 21 |
+| VOA | 7 |
+| NBC | 2 |
+| OpenAI Research | 38 |
+| Google DeepMind | 8 |
+| Anthropic | 17 |
 | arXiv cs.AI | 402 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
