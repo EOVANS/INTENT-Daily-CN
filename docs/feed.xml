@@ -6,14 +6,68 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 12 Dec 2026 12:27:15 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 10:13:11 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-13｜12 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-13.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-13</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">我们对塞尔维亚工厂致命爆炸的了解</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">当局并未排除蓄意破坏引发多起爆炸、造成 11 人死亡、数百人受伤的可能性。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · What we know about the deadly Serbia factory blast</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Gaza doctors save baby delivered from mother killed in Israeli air strike</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“我的世界崩溃了”——古巴移民被美国驱逐到中非共和国</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">BBC 的汤姆·贝特曼探讨了特朗普政府所谓的第三国驱逐计划的影响，该计划将移民驱逐到与他们没有联系的国家。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;My world fell apart&#x27; - Cuban migrant deported by US to Central African Republic</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">贝尔格莱德附近巴里奇夜间发生爆炸后，全国哀悼三天。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Serbia explosion survivors describe waking to screams and blasts rocking homes</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxNllWbHN6UzJMYW9Ic0IzRHdsSDkwdy1ROTJkLTVjMDlUR1h1VFNDLWwwM1c5TFMzanVvZ1VRdEV6bHpzYWtSb1VFS05VYlNSbUdJ?oc=5" style="color:#111827;text-decoration:none">- 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">VOA - 美国之音英语新闻</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - VOA</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0WF9qSjZnVWNyZWdJQ1JaYS00RXlSU0ZfYXo5OTdmb0pvaGZPTG1yaFREWE0yb0J0dG5tbXZ0by04ejZVRmVWNlE1OHZoNkNhcXZweGlXM2g?oc=5" style="color:#111827;text-decoration:none">- 美国之音 阿姆哈拉语</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">美国之音 阿姆哈拉语</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - VOA Amharic</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR1hNMk5zNU80Q1RsVGRWQXpGU2FFZXNzbnpVNllhbWl3QXVxbGdSbkJxTk83WWc5RGhQMERHOGtrX2Nqd0E3NHh5VDFjb0FNZkE?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yTm1UTkpCdUE2X0pEWW1kZ2lJeHVFVS1TdFJmaDlpQ1lFZTl4amV1Z2tLRnZ3MVhCSE1JdHNzWU4wZGN5NEVJ?oc=5" style="color:#111827;text-decoration:none">[2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">[2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · [2612.15277] Steer-S1: Scaling World-Action Models via Steerability Pretraining - arXiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6Sk5hbzdFSzJ2S1lVYUwta3ZhN1laTF9RWkpvMGR6cDdfME50bFcyZHRKWXhjRlg1Q21nSkFQN2FUUHpEVVBLQjU5WQ?oc=5" style="color:#111827;text-decoration:none">MiniMax-M4：在计算约束下扩展模型智能 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">MiniMax-M4：在计算约束下扩展模型智能 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · MiniMax-M4: Scaling Model Intelligence Under Compute Constraints - arXiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5" style="color:#111827;text-decoration:none">预训练数据在错位中发挥着重要作用</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">预训练数据可以在错位中发挥重要作用 人类对齐科学博客</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Pretraining Data Can Play a Large Role in Misalignment</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="color:#111827;text-decoration:none">GPT-6 模型展示了内在的蛋白质设计能力</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · GPT-6 models demonstrate intrinsic protein-design capabilities</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#111827;text-decoration:none">我们如何衡量一致性</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释了每种方法可以揭示什么以及它的不足之处。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How we measure alignment</p>]]></description>
+<pubDate>Sun, 13 Dec 2026 10:13:11 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-12｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-12.md</link>
@@ -374,46 +428,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-06｜7 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-06.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-06</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">武装分子袭击巴基斯坦矿井，八人中三人丧生</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">在俾路支省雷科迪克采矿项目的袭击中，还有数十人被扣为人质。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Three foreigners among eight killed in militant attack on Pakistan mine</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">美军战斗机在霍尔木兹海峡被击落 飞行员获救</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普表示，飞行员“状态良好”，“没有人确切知道飞机发生了什么事”。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Pilot rescued after US fighter jet downed in Strait of Hormuz</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">BBC 对夫妇柠檬酒中毒死亡事件的调查提出了新问题</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">两年前，格蕾塔·奥特森（Greta Otteson）的女儿和她的未婚夫因含有甲醇的饮料中毒，他的父亲仍在寻找答案。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · New questions raised by BBC investigation into couple&#x27;s limoncello poisoning deaths</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966" style="color:#111827;text-decoration:none">视频捕捉到无人机爆炸袭击乌克兰扎波罗热集会的圣诞树</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261205-ukraine-strike-ch-1032-181bef.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">周六从乌克兰东南部城市扎波罗热拍摄的戏剧性镜头似乎显示，无人机爆炸袭击了聚集在一棵大圣诞树旁的许多人。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普以电影明星约翰·韦恩的名字重新命名加州森林</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">特朗普对圣贝纳迪诺国家森林进行了重新命名，此前该演员的名字已从附近的机场被抹去。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump renames California forest after film star John Wayne</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/managing-frontier-ai-risk" style="color:#111827;text-decoration:none">管理前沿人工智能风险：从培训到部署</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">OpenAI 解释了它如何通过模型对齐、沙盒、阻止防护措施和监控来管理从培训到部署的前沿人工智能风险。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Managing frontier AI risk: From training to deployment</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#111827;text-decoration:none">我们如何衡量一致性</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释每种方法可以揭示什么以及它的不足之处。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · How we measure alignment</p>]]></description>
-<pubDate>Sun, 06 Dec 2026 04:15:03 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"/>
 </item>
 </channel>
 </rss>

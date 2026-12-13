@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:27:15.531612+08:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:13:11.338004+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,79 @@
         {
           "rank": 1,
           "source": "BBC News",
+          "title_zh": "我们对塞尔维亚工厂致命爆炸的了解",
+          "title_en": "What we know about the deadly Serbia factory blast",
+          "summary_zh": "当局并未排除蓄意破坏引发多起爆炸、造成 11 人死亡、数百人受伤的可能性。",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg",
+          "published": "2026-12-13T06:34:05+00:00",
+          "score": 14.85
+        },
+        {
+          "rank": 2,
+          "source": "BBC News",
           "title_zh": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿",
           "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
           "summary_zh": "最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。",
           "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-          "published": "2026-12-12T11:25:39+00:00",
-          "score": 14.96
-        },
-        {
-          "rank": 2,
-          "source": "BBC News",
-          "title_zh": "乌克兰和俄罗斯表示支持特朗普支持的圣诞节和新年停火",
-          "title_en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "summary_zh": "普京和泽伦斯基分别与特朗普通话，讨论计划中的囚犯交换和停火提案。",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-          "published": "2026-12-12T06:02:14+00:00",
-          "score": 14.23
+          "published": "2026-12-12T12:44:39+00:00",
+          "score": 14.11
         },
         {
           "rank": 3,
-          "source": "NBC",
-          "title_zh": "特朗普称普京已同意乌克兰假期停火",
-          "title_en": "Trump says Putin has agreed to holiday ceasefires in Ukraine",
-          "summary_zh": "唐纳德·特朗普总统周五在与俄罗斯总统通话后宣布，弗拉基米尔·普京已同意乌克兰在假期期间进行两次短暂停火。",
-          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-russia-putin-mn-1255-9908b1.jpg",
-          "published": "2026-12-11T18:23:20+00:00",
-          "score": 13.82
+          "source": "BBC News",
+          "title_zh": "“我的世界崩溃了”——古巴移民被美国驱逐到中非共和国",
+          "title_en": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "summary_zh": "BBC 的汤姆·贝特曼探讨了特朗普政府所谓的第三国驱逐计划的影响，该计划将移民驱逐到与他们没有联系的国家。",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
+          "published": "2026-12-13T04:13:21+00:00",
+          "score": 10.25
         },
         {
           "rank": 4,
-          "source": "NBC",
-          "title_zh": "警方称基辅市中心汽车爆炸和火灾导致四人死亡",
-          "title_en": "Four dead after car blast and fire in central Kyiv, police say",
-          "summary_zh": "周五，基辅市中心发生“汽车爆炸”，导致两辆车起火，造成四人死亡，乌克兰当局称此次事件为俄罗斯“恐怖袭击”。",
-          "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-kyiv-car-rs-a876b4.jpg",
-          "published": "2026-12-11T10:37:16+00:00",
-          "score": 10.38
+          "source": "BBC News",
+          "title_zh": "塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠",
+          "title_en": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "summary_zh": "贝尔格莱德附近巴里奇夜间发生爆炸后，全国哀悼三天。",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+          "published": "2026-12-12T19:36:43+00:00",
+          "score": 9.39
         },
         {
           "rank": 5,
-          "source": "BBC News",
-          "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
-          "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "summary_zh": "美国总统邀请加迪·艾森科特在以色列新政府在驱逐本杰明·内塔尼亚胡后就职之际访问白宫。",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
-          "published": "2026-12-11T11:40:39+00:00",
-          "score": 9.97
-        },
-        {
-          "rank": 6,
-          "source": "BBC News",
-          "title_zh": "密尔沃基清真寺“针对穆斯林社区的针对性袭击”造成一人死亡",
-          "title_en": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "summary_zh": "这名 19 岁嫌疑人被一名武装人员开枪打死，他身穿带有纳粹标志的防弹衣。",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-          "published": "2026-12-12T01:25:30+00:00",
-          "score": 9.54
-        },
-        {
-          "rank": 7,
           "source": "VOA",
           "title_zh": "- 美国之音",
           "title_en": "- VOA",
           "summary_zh": "VOA - 美国之音英语新闻",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZmRybW11a1p5eHFYSlYxYTJnUjUxTjEySlFtNEZEcWJDMlk4cVJVeFlSREZBaGNOVlFlaUhLMEVzVmY5bnF3WHNXa21uMTk5aEhB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxNllWbHN6UzJMYW9Ic0IzRHdsSDkwdy1ROTJkLTVjMDlUR1h1VFNDLWwwM1c5TFMzanVvZ1VRdEV6bHpzYWtSb1VFS05VYlNSbUdJ?oc=5",
           "image": "",
-          "published": "2026-12-12T08:07:57+00:00",
-          "score": 3.44
+          "published": "2026-12-13T06:06:24+00:00",
+          "score": 3.45
         },
         {
-          "rank": 8,
+          "rank": 6,
+          "source": "VOA",
+          "title_zh": "- 美国之音 阿姆哈拉语",
+          "title_en": "- VOA Amharic",
+          "summary_zh": "美国之音 阿姆哈拉语",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0WF9qSjZnVWNyZWdJQ1JaYS00RXlSU0ZfYXo5OTdmb0pvaGZPTG1yaFREWE0yb0J0dG5tbXZ0by04ejZVRmVWNlE1OHZoNkNhcXZweGlXM2g?oc=5",
+          "image": "",
+          "published": "2026-12-12T21:59:28+00:00",
+          "score": 3.14
+        },
+        {
+          "rank": 7,
           "source": "VOA",
           "title_zh": "- ËdāỌ âm Ōᩩā",
           "title_en": "- صدای آمریکا",
           "summary_zh": "ËdāỌ âm Ōᩩā",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZk5mMTZMa21TTko2NVpMXzVZZmpUYS13V2QtRS04dlF5dUgyZzg5dGtVNTFhbUQwQjh5R01DVTJ5SjI4NTN3cnFKVE5PRnBFQmc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR1hNMk5zNU80Q1RsVGRWQXpGU2FFZXNzbnpVNllhbWl3QXVxbGdSbkJxTk83WWc5RGhQMERHOGtrX2Nqd0E3NHh5VDFjb0FNZkE?oc=5",
           "image": "",
-          "published": "2026-12-11T21:23:34+00:00",
-          "score": 3.04
+          "published": "2026-12-12T21:06:11+00:00",
+          "score": 3.11
         }
       ]
     },
@@ -103,49 +92,38 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？",
-          "title_en": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-          "summary_zh": "arXiv:2612.17333v1 公告类型：新 摘要：人工智能系统越来越有能力构建其后继者，将递归自我改进（RSI）从一个想法转变为可测量的能力。然而，大多数",
-          "url": "https://arxiv.org/abs/2612.17333",
+          "title_zh": "[2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 - arXiv",
+          "title_en": "[2612.15277] Steer-S1: Scaling World-Action Models via Steerability Pretraining - arXiv",
+          "summary_zh": "[2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 arXiv",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yTm1UTkpCdUE2X0pEWW1kZ2lJeHVFVS1TdFJmaDlpQ1lFZTl4amV1Z2tLRnZ3MVhCSE1JdHNzWU4wZGN5NEVJ?oc=5",
           "image": "",
-          "published": "2026-12-12T00:00:00-05:00",
-          "score": 21.41
+          "published": "2026-12-10T11:16:12+00:00",
+          "score": 11.94
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "MI-MMSearch：多模式代理搜索的多图像视觉中心基准",
-          "title_en": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-          "summary_zh": "arXiv:2612.17347v1 公告类型：交叉 摘要：多模态大语言模型（MLLM）现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统",
-          "url": "https://arxiv.org/abs/2612.17347",
+          "title_zh": "MiniMax-M4：在计算约束下扩展模型智能 - arXiv",
+          "title_en": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints - arXiv",
+          "summary_zh": "MiniMax-M4：在计算约束下扩展模型智能 arXiv",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6Sk5hbzdFSzJ2S1lVYUwta3ZhN1laTF9RWkpvMGR6cDdfME50bFcyZHRKWXhjRlg1Q21nSkFQN2FUUHpEVVBLQjU5WQ?oc=5",
           "image": "",
-          "published": "2026-12-12T00:00:00-05:00",
-          "score": 20.99
+          "published": "2026-12-08T09:34:26+00:00",
+          "score": 10.2
         },
         {
           "rank": 3,
           "source": "Anthropic",
           "title_zh": "预训练数据在错位中发挥着重要作用",
           "title_en": "Pretraining Data Can Play a Large Role in Misalignment",
-          "summary_zh": "预训练数据在错位中发挥重要作用 人类对齐科学博客",
+          "summary_zh": "预训练数据可以在错位中发挥重要作用 人类对齐科学博客",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
           "image": "",
           "published": "2026-12-09T19:59:22+00:00",
-          "score": 10.31
+          "score": 9.41
         },
         {
           "rank": 4,
-          "source": "Anthropic",
-          "title_zh": "更新我们八月风险报告中的一致性和人工智能研发风险评估",
-          "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "summary_zh": "从我们的八月风险报告 Anthropic 更新一致性和人工智能研发风险评估",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-          "image": "",
-          "published": "2026-12-11T07:22:11+00:00",
-          "score": 7.79
-        },
-        {
-          "rank": 5,
           "source": "OpenAI Research",
           "title_zh": "GPT-6 模型展示了内在的蛋白质设计能力",
           "title_en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -154,17 +132,28 @@
           "image": "",
           "published": "2026-11-24T13:00:00+00:00",
           "score": 7.5
+        },
+        {
+          "rank": 5,
+          "source": "OpenAI Research",
+          "title_zh": "我们如何衡量一致性",
+          "title_en": "How we measure alignment",
+          "summary_zh": "我们通过静态评估、训练和部署期间的监控以及对抗性审计来衡量一致性。我们解释了每种方法可以揭示什么以及它的不足之处。",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "image": "",
+          "published": "2026-12-03T12:00:00+00:00",
+          "score": 7.0
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 21,
-    "VOA": 7,
-    "NBC": 2,
-    "OpenAI Research": 38,
+    "BBC News": 16,
+    "VOA": 14,
+    "NBC": 0,
+    "OpenAI Research": 37,
     "Google DeepMind": 8,
     "Anthropic": 17,
-    "arXiv cs.AI": 402
+    "arXiv cs.AI": 98
   }
 }
