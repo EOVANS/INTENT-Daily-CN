@@ -1,108 +1,121 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-13（北京时间）｜**生成**：18:13｜每日 07:35 自动更新
+> **日期**：2026-12-14（北京时间）｜**生成**：18:57｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 我们对塞尔维亚工厂致命爆炸的了解
+### 1. 中国山区地震造成数十人死亡
 
-当局并未排除蓄意破坏引发多起爆炸、造成 11 人死亡、数百人受伤的可能性。
+中国西北部甘肃省发生5.8级地震后，救援队一直在大雪中开展工作。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg)
-
-- **来源**：BBC News
-- **原文标题**：What we know about the deadly Serbia factory blast
-- **发布时间**：2026-12-13 14:34
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss>
-
-### 2. 加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿
-
-最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a29/live/79e31c20-f799-11f1-a11e-7d1d67700488.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Gaza doctors save baby delivered from mother killed in Israeli air strike
-- **发布时间**：2026-12-12 20:44
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Scores killed as earthquake strikes mountainous Chinese region
+- **发布时间**：2026-12-14 17:19
+- **原文链接**：<https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss>
 
-### 3. “我的世界崩溃了”——古巴移民被美国驱逐到中非共和国
+### 2. 塞尔维亚爆炸死亡人数上升至14人，数千人仍流离失所
 
-BBC 的汤姆·贝特曼探讨了特朗普政府所谓的第三国驱逐计划的影响，该计划将移民驱逐到与他们没有联系的国家。
+巴里奇爆炸造成 1,700 多人受伤，目前尚不清楚，官员警告不要进行猜测。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg)
-
-- **来源**：BBC News
-- **原文标题**：'My world fell apart' - Cuban migrant deported by US to Central African Republic
-- **发布时间**：2026-12-13 12:13
-- **原文链接**：<https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss>
-
-### 4. 塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠
-
-贝尔格莱德附近巴里奇夜间发生爆炸后，全国哀悼三天。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Serbia explosion survivors describe waking to screams and blasts rocking homes
-- **发布时间**：2026-12-13 03:36
-- **原文链接**：<https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Serbia explosion death toll rises to 14 as thousands still displaced
+- **发布时间**：2026-12-14 04:59
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss>
 
-### 5. - 美国之音
+### 3. 伯纳姆表示，如果普京通过视频加入G20，他将点名批评他
+
+总理表示，在与俄罗斯总统的任何会晤中，他都将要求乌克兰立即停火。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbb5/live/9b315030-f7a9-11f1-8195-9b194497d3ab.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Burnham says he will call out Putin if he joins G20 via video
+- **发布时间**：2026-12-14 17:15
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss>
+
+### 4. 中国地震已造成61人死亡 救援人员在寒冷天气中搜寻幸存者
+
+据信，甘肃地震导致建筑物和房屋倒塌，有数十人被困。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg)
+
+- **来源**：BBC News
+- **原文标题**：China earthquake kills 61 as rescuers search for survivors in freezing weather
+- **发布时间**：2026-12-14 17:43
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss>
+
+### 5. 以色列寻求在艾森科特领导下重启与西方的外交关系，但继续对加沙进行袭击
+
+以色列新任外长在总理加迪·艾森科特上台几天后，就发出了与西方盟友和知名批评者进行重大外交调整的信号。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261213-gaza-strike-victim-vl-954a-0e3535.jpg)
+
+- **来源**：NBC
+- **原文标题**：Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes
+- **发布时间**：2026-12-13 23:44
+- **原文链接**：<https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297>
+
+### 6. 塞尔维亚哀悼毁灭性爆炸造成 13 人死亡、1,700 人受伤的遇难者
+
+周日，塞尔维亚一家炸药工厂发生一系列巨大爆炸，造成至少 14 人死亡、1700 多人受伤，这场悲剧震惊了巴尔干国家，随后塞尔维亚开始了为期三天的全国哀悼。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-serbia-rs-4c3740.jpg)
+
+- **来源**：NBC
+- **原文标题**：Serbia mourns victims of devastating blasts that killed 13 and injured 1,700
+- **发布时间**：2026-12-13 20:10
+- **原文链接**：<https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291>
+
+### 7. - 美国之音
 
 VOA - 美国之音英语新闻
 
 - **来源**：VOA
 - **原文标题**：- VOA
-- **发布时间**：2026-12-13 14:06
-- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxNllWbHN6UzJMYW9Ic0IzRHdsSDkwdy1ROTJkLTVjMDlUR1h1VFNDLWwwM1c5TFMzanVvZ1VRdEV6bHpzYWtSb1VFS05VYlNSbUdJ?oc=5>
+- **发布时间**：2026-12-14 13:31
+- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PdWI4Sks3NkgyT0hpM0hiRnJyUFpCSUFTT3RkTm43d1hHXzR4ZWVQaFdTdjZsQmpDb3BYY1kxZWcxNFRUX0ZXM3JFSTk0cTRDSjNN?oc=5>
 
-### 6. - 美国之音 阿姆哈拉语
+### 8. - 美国之音 蒂格里尼亚
 
-美国之音 阿姆哈拉语
-
-- **来源**：VOA
-- **原文标题**：- VOA Amharic
-- **发布时间**：2026-12-13 05:59
-- **原文链接**：<https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0WF9qSjZnVWNyZWdJQ1JaYS00RXlSU0ZfYXo5OTdmb0pvaGZPTG1yaFREWE0yb0J0dG5tbXZ0by04ejZVRmVWNlE1OHZoNkNhcXZweGlXM2g?oc=5>
-
-### 7. - ËdāỌ âm Ōᩩā
-
-ËdāỌ âm Ōᩩā
+美国之音 蒂格里尼亚
 
 - **来源**：VOA
-- **原文标题**：- صدای آمریکا
-- **发布时间**：2026-12-13 05:06
-- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR1hNMk5zNU80Q1RsVGRWQXpGU2FFZXNzbnpVNllhbWl3QXVxbGdSbkJxTk83WWc5RGhQMERHOGtrX2Nqd0E3NHh5VDFjb0FNZkE?oc=5>
+- **原文标题**：- VOA Tigrigna
+- **发布时间**：2026-12-14 06:08
+- **原文链接**：<https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2b1dQWi1qSDUwLVlsUWNJWlQ0amdmV1FhVV9YZ04tdVhLaXQ3b0V4UTdFajROTDVjUmVmenh2UUwtOVFlb2ZyRXFoSldRek5nOFhrUTRpZnRsZw?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. [2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 - arXiv
+### 1. 通过性能建模和基准评估 LLM 推理中的并行策略
 
-[2612.15277] Steer-S1：通过可操纵性预训练扩展世界动作模型 arXiv
-
-- **来源**：arXiv cs.AI
-- **原文标题**：[2612.15277] Steer-S1: Scaling World-Action Models via Steerability Pretraining - arXiv
-- **发布时间**：2026-12-10 19:16
-- **原文链接**：<https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yTm1UTkpCdUE2X0pEWW1kZ2lJeHVFVS1TdFJmaDlpQ1lFZTl4amV1Z2tLRnZ3MVhCSE1JdHNzWU4wZGN5NEVJ?oc=5>
-
-### 2. MiniMax-M4：在计算约束下扩展模型智能 - arXiv
-
-MiniMax-M4：在计算约束下扩展模型智能 arXiv
+arXiv:2612.17570v1 公告类型：交叉 摘要：大型语言模型 (LLM) 对于代理和科学计算工作流程越来越重要。大型开放重量模型超过 HBM 总容量
 
 - **来源**：arXiv cs.AI
-- **原文标题**：MiniMax-M4: Scaling Model Intelligence Under Compute Constraints - arXiv
-- **发布时间**：2026-12-08 17:34
-- **原文链接**：<https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6Sk5hbzdFSzJ2S1lVYUwta3ZhN1laTF9RWkpvMGR6cDdfME50bFcyZHRKWXhjRlg1Q21nSkFQN2FUUHpEVVBLQjU5WQ?oc=5>
+- **原文标题**：Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking
+- **发布时间**：2026-12-14 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.17570>
+
+### 2. MaxSail：利用代理搜索在网络信息的海洋中遨游
+
+arXiv:2612.12367v2 公告类型：替换 摘要：我们推出 MaxSail，一个用于持续的、基于证据的开放网络研究的代理搜索系统。 MaxSail 将以能力为导向的中期培训与后期培训相结合
+
+- **来源**：arXiv cs.AI
+- **原文标题**：MaxSail: Navigating the Sea of Web Information with Agentic Search
+- **发布时间**：2026-12-14 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.12367>
 
 ### 3. 预训练数据在错位中发挥着重要作用
 
-预训练数据可以在错位中发挥重要作用 人类对齐科学博客
+预训练数据在错位中发挥重要作用 人类对齐科学博客
 
 - **来源**：Anthropic
 - **原文标题**：Pretraining Data Can Play a Large Role in Misalignment
@@ -133,12 +146,12 @@ GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 16 |
-| VOA | 14 |
-| NBC | 0 |
-| OpenAI Research | 37 |
-| Google DeepMind | 8 |
-| Anthropic | 17 |
-| arXiv cs.AI | 98 |
+| BBC News | 18 |
+| VOA | 10 |
+| NBC | 2 |
+| OpenAI Research | 35 |
+| Google DeepMind | 4 |
+| Anthropic | 16 |
+| arXiv cs.AI | 381 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
