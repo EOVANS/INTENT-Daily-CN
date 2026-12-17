@@ -6,7 +6,7 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:17:05 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 03:28:28 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
@@ -14,6 +14,65 @@
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-17｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-17.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-17</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">为期两天的活动即将结束，乌克兰主导了讨论，但人工智能监管方面进展甚微。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684" style="color:#111827;text-decoration:none">美国加强对芯片的控制，中国展示军用机器人、无人机和战斗机</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797468203357_now_hallie_china_drones_chips_261216_S3_1920x1080-9vt6dw.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">人形和狗形军用机器人、隐形飞机和集群无人机都在珠海举行的中国国际航空航天展览会上展出。但关于切割内部的内容仍然存在疑问</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · China shows off military robots, drones and fighter jets as U.S. tightens grip on chips</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870" style="color:#111827;text-decoration:none">奇普斯和台湾：中国说特朗普在 G20 晚宴上对习近平说的话</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">美国总统特朗普告诉习近平，美国愿意增加对中国的计算芯片出口，但不支持台湾领导人的“观点和行动”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Chips and Taiwan: What China says Trump told Xi at their G20 dinner</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">佛罗里达夫妇在托儿所宠物浣熊杀死婴儿后被指控</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">警方称，这只即将被安乐死的浣熊被留在家庭经营的托儿所“自由漫步”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Florida couple charged after pet raccoon kills baby at nursery</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">G20暴露特朗普与盟友在俄罗斯问题上的分歧</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 重点介绍了峰会的关键时刻，以及美国与其最亲密伙伴之间出现的分歧。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · G20 exposes rifts between Trump and allies on Russia</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">以色列军方表示，炮火“无意中”击中戈兰高地的联合国阵地，造成尼泊尔维和人员死亡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjJGaWV1dzNQM01OQmMtWDNseS10eTZhdi02bDctaUdUbi1OS1RJZE9wWXctV21kY3F5bXdmeGtNWlVzd1JHZG1PdlNwdWdCUU9xMTNhcFF4bzh4dHozaW9na25IQ1JJS3FIRTMyWHQ2cEw0MlFzVGdQTlk5VDkzMElUWHd6TmdKQzV6ZDlIUDlDSFXSAZYBQVVfeXFMUEcwR0FxRkpFN2dqR3pYZ2FFLXR4cG5ENGs5SktVclZxcktxcnFkenJFQXcwTFJGMExzY0F0LUszQzlySDZOdFpEbzdZMFVUX0J5WjNrYThrUEZkRmZFSEVLZC1NTkZnWElkZVlvSUdvOElOcTN5VVhUcVVROWJyVjdqSUdySkVhQUJqd203dkY5bHpIdFN3?oc=5" style="color:#111827;text-decoration:none">联合国警告喀布尔面临地下水枯竭的风险 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">联合国警告喀布尔面临地下水枯竭的风险 美国之音 - 美国之音</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Kabul faces risk of groundwater depletion, UN warns - VOA</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873" style="color:#111827;text-decoration:none">耶路撒冷抗议活动中针对阿拉伯人的种族主义暴力考验以色列新政府</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-jerusalem-2-rs-1f4372.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">耶路撒冷的反政府示威活动发生暴力事件，数百名抗议以色列新政府的活动人士与警察发生冲突。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Racist violence targeting Arabs at Jerusalem protest tests Israel’s new government</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.24283" style="color:#111827;text-decoration:none">Orderbench：跨多模式、世界模型和具体人工智能系统的时间和因果推理的统一基准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.24283v1 公告类型：新 摘要：在现实世界中运行的智能系统，无论是生成未来预测、执行具体指令，还是解释复杂的视觉场景，都共享一个 c</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.23324" style="color:#111827;text-decoration:none">保护代理对话：基于安全的保护模型和实时代理间流量的多标签基准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.23324v1 公告类型：新 摘要：人工智能代理越来越多地跨组织边界进行谈判、委托和交易，引入了传统内容安全之外的风险。现有的警卫主要是</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5" style="color:#111827;text-decoration:none">来自 Anthropic 结垢剂的证据</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">来自 Anthropic 结垢剂的证据 Anthropic</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Evidence from scaling agents at Anthropic</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5" style="color:#111827;text-decoration:none">使用 Arm 推进模型硬件标准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">使用 Arm Anthropic 推进模型硬件标准</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Advancing the Model Hardware Standard with Arm</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" style="color:#111827;text-decoration:none">Gemini 决策 2：前沿决策模型</a></h4>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Gemini Decision 2: A frontier decision model</p>]]></description>
+<pubDate>Thu, 17 Dec 2026 03:28:28 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-16｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-16.md</link>
@@ -366,66 +425,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-09｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-09.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-09</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">护士、救援人员和图书管理员：追踪俄罗斯在乌克兰袭击中丧生的数十人</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">科梅舒瓦卡 (Komyshuvakha) 罢工发生一个月后，英国广播公司 (BBC) 与死者的朋友和亲属进行了交谈。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455" style="color:#111827;text-decoration:none">二战以来极右翼首次在德国某个州掌权</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-Ulrich-Siegmund-afd-mb-0951-b0efa8.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">周二，萨克森-安哈特州议员投票选出一名极右翼政治家，这是自二战以来首次领导德国一个州。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Far right takes power in a German state for first time since World War II</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">微软警告说，世界在人工智能安全方面的时间已经不多了</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">微软总裁布拉德·史密斯表示，世界不应该等到“真正灾难性的事情发生”才采取行动。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · World on borrowed time with AI safety, Microsoft warns</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">极右翼自第二次世界大战以来首次在德国掌权</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">德国总理警告选择党的乌尔里希·西格蒙德成为萨克森-安哈尔特州领导人后将出现“深刻的转折点”。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Far right takes power in German state for first time since World War Two</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">也门伊朗支持的胡塞叛军警告称，他们正准备在周二晚上袭击之前袭击王国塔。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/video/armed-men-storm-bolivian-hospital-in-attempt-to-free-alleged-crime-boss-274917957799" style="color:#111827;text-decoration:none">武装人员冲进玻利维亚诊所以释放巴西犯罪头目，并劫持了两名人质</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796781068545_now_topstory_free_crime_boss_bolivia_261208_S3_1920x1080-exc2ft.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">据玻利维亚当局称，一伙全副武装的男子袭击了玻利维亚一家医院，肆无忌惮地试图释放一名被称为“戈亚斯州巴勃罗·埃斯科瓦尔”的巴西犯罪头目。 NBC 新闻的乔治·索利斯报道</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Armed men storm Bolivian clinic in bid to free Brazilian crime boss, taking two hostages</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445" style="color:#111827;text-decoration:none">特朗普威胁称，如果国会不避免政府关门，他将撤军和乌克兰援助</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-ukraine-mb-0859-15645a.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普总统威胁称，如果国会继续让政府关门，他将终止对乌克兰的援助，并从包括北约国家在内的世界各国撤军。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWJGS1Y2Y1N1cWVZY3pEbmZudHlfYzgwaEpVY3k1XzR6WlZ4N2tGQUdGRGd1Rjl3MXNlY1RzZFFWYTFNWDdJekJaQkNfTVRld2oydVJNOTBiYlNUT1FWcTYyLVFWREpDd0Vmb3lzOW5uR1l5ck84ZEJDbVJjNXJTVlJfZ1V1aGZwS1hldHJ2azVuODRpYTdEcTBxOEJ1VkY0Snp0RFRxN3UxQmhuclVoVkxpMNIBtgFBVV95cUxOMFFmbjQ4S1Q5dGt2RjBQZXRpWkVjM1cwVFZxcGctaC16S2xwUU1ydmlmT29aWHU1Z1ppV2lLNVU5WGc3bm40U0VNOXhrTjFhSFpEU2VnWUt5VTgzU1A4ZmhTQmpNUFpsQkVtaUJBTXBDcHRmRlVybGFPOTIyTzg1Rl9RNl82MGVORVFha01HMFBPLXlzd2hGOHY4eWotV3IwUjBLS01PNzJHNXJpQkc3Z0dvN2ZlZw?oc=5" style="color:#111827;text-decoration:none">巴基斯坦在袭击阿富汗采矿项目后发动空袭 - 美国之音</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">采矿项目遇袭后巴基斯坦对阿富汗发动空袭 VOA - 美国之音</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Pakistan launches airstrikes in Afghanistan after attack on mining project - VOA</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.11826" style="color:#111827;text-decoration:none">代理人工智能中的正交缩放：为什么 YPipe 全栈神经符号人工智能平台中的 0.8B 小语言模型在安全护栏上优于 70B-671B 法学硕士</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.11826v1 公告类型：新 摘要：自回归 LLM 和思想链 (CoT) 推理模型（o1、o3、DeepSeek-R1）广泛部署在代理 AI 和模型上下文协议 (MCP) 工作流程中</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2409.18142" style="color:#111827;text-decoration:none">多模态基准调查：大型人工智能模型时代</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2409.18142v3 公告类型：替换 摘要：多模态大型语言模型（MLLM）的快速发展带来了人工智能的实质性进步，显着增强了能力</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · A Survey on Multimodal Benchmarks: In the Era of Large AI Models</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/millennium-expands-openai-access" style="color:#111827;text-decoration:none">Millenium 扩大了 OpenAI 模型和专业知识的访问范围</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">Millenium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。 OpenAI 工程师将继续与该投资公司的团队合作。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Millennium expands access to OpenAI models and expertise</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5" style="color:#111827;text-decoration:none">编码代理能否加速社会科学发展？</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">编码代理能否加速社会科学发展？人择</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Can coding agents accelerate social science?</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="color:#111827;text-decoration:none">GPT-6 模型展示了内在的蛋白质设计能力</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · GPT-6 models demonstrate intrinsic protein-design capabilities</p>]]></description>
-<pubDate>Wed, 09 Dec 2026 07:52:28 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png"/>
 </item>
 </channel>
 </rss>
