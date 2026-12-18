@@ -1,24 +1,35 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-17（北京时间）｜**生成**：11:28｜每日 07:35 自动更新
+> **日期**：2026-12-18（北京时间）｜**生成**：10:39｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意
+### 1. 佛罗里达州飞机失事前飞行员收到恶劣天气警告
 
-为期两天的活动即将结束，乌克兰主导了讨论，但人工智能监管方面进展甚微。
+一份新报告还显示，里尔喷气式飞机在坠机前几秒以每分钟 50,000 英尺以上的速度直线下降。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Trump closes G20 summit saying Putin wants a deal, but Zelensky does not
-- **发布时间**：2026-12-16 18:02
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Pilots were warned of bad weather before fatal Florida jet crash
+- **发布时间**：2026-12-17 21:52
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss>
 
-### 2. 美国加强对芯片的控制，中国展示军用机器人、无人机和战斗机
+### 2. “网络安全的混乱阶段已经到来”——一种人工智能工具如何增强黑客攻击
+
+过去两个月，黑客攻击激增，对服务和大品牌造成了同样的打击。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg)
+
+- **来源**：BBC News
+- **原文标题**：'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking
+- **发布时间**：2026-12-18 08:32
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss>
+
+### 3. 美国加强对芯片的控制，中国展示军用机器人、无人机和战斗机
 
 人形和狗形军用机器人、隐形飞机和集群无人机都在珠海举行的中国国际航空航天展览会上展出。但关于切割内部的内容仍然存在疑问
 
@@ -29,91 +40,82 @@
 - **发布时间**：2026-12-17 08:43
 - **原文链接**：<https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684>
 
-### 3. 奇普斯和台湾：中国说特朗普在 G20 晚宴上对习近平说的话
+### 4. 秘鲁安第斯山脉泥石流造成至少13人死亡
 
-美国总统特朗普告诉习近平，美国愿意增加对中国的计算芯片出口，但不支持台湾领导人的“观点和行动”。
+厄尔尼诺现象加剧了过量降雨，导致山体滑坡，将房屋掩埋在三层楼高的泥石流中。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-trump-xi-rs-67b45a.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg)
+
+- **来源**：BBC News
+- **原文标题**：At least 13 killed by mudslide in Peruvian Andes
+- **发布时间**：2026-12-18 04:51
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss>
+
+### 5. 泽伦斯基表示，特朗普称乌克兰不希望达成和平协议是“无稽之谈”
+
+乌克兰总统表示，特朗普在迈阿密G20峰会上的言论表明他“站在俄罗斯一边”。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says
+- **发布时间**：2026-12-17 22:55
+- **原文链接**：<https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss>
+
+### 6. 特习晚宴后，美国淡化芯片或台湾问题的任何转变
+
+一名美国官员告诉 NBC 新闻，美国对台湾的政策或对中国的芯片出口没有变化，并淡化了北京方面对唐纳德·特朗普总统与中国国家主席私人晚宴的报道后的任何变化。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-trump-xi-rs-6209f4.jpg)
 
 - **来源**：NBC
-- **原文标题**：Chips and Taiwan: What China says Trump told Xi at their G20 dinner
-- **发布时间**：2026-12-16 22:19
-- **原文链接**：<https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870>
+- **原文标题**：U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner
+- **发布时间**：2026-12-17 21:03
+- **原文链接**：<https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119>
 
-### 4. 佛罗里达夫妇在托儿所宠物浣熊杀死婴儿后被指控
+### 7. 为什么伯纳姆废除上议院的计划将是“一个重大改变”
 
-警方称，这只即将被安乐死的浣熊被留在家庭经营的托儿所“自由漫步”。
+总理安迪·伯纳姆 (Andy Burnham) 公布了一项到 2030 年取代具有 700 年历史的议会上议院的提案，作为他对该国新的 10 年愿景的一部分。 NBC 新闻的 Raf Sanchez 详细介绍了潜在的政治影响
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Florida couple charged after pet raccoon kills baby at nursery
-- **发布时间**：2026-12-17 01:46
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss>
-
-### 5. G20暴露特朗普与盟友在俄罗斯问题上的分歧
-
-英国广播公司 (BBC) 的莎拉·史密斯 (Sarah Smith) 重点介绍了峰会的关键时刻，以及美国与其最亲密伙伴之间出现的分歧。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg)
-
-- **来源**：BBC News
-- **原文标题**：G20 exposes rifts between Trump and allies on Russia
-- **发布时间**：2026-12-16 09:44
-- **原文链接**：<https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss>
-
-### 6. 机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死
-
-以色列军方表示，炮火“无意中”击中戈兰高地的联合国阵地，造成尼泊尔维和人员死亡。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says
-- **发布时间**：2026-12-17 09:00
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss>
-
-### 7. 联合国警告喀布尔面临地下水枯竭的风险 - 美国之音
-
-联合国警告喀布尔面临地下水枯竭的风险 美国之音 - 美国之音
-
-- **来源**：VOA
-- **原文标题**：Kabul faces risk of groundwater depletion, UN warns - VOA
-- **发布时间**：2026-12-17 05:29
-- **原文链接**：<https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjJGaWV1dzNQM01OQmMtWDNseS10eTZhdi02bDctaUdUbi1OS1RJZE9wWXctV21kY3F5bXdmeGtNWlVzd1JHZG1PdlNwdWdCUU9xMTNhcFF4bzh4dHozaW9na25IQ1JJS3FIRTMyWHQ2cEw0MlFzVGdQTlk5VDkzMElUWHd6TmdKQzV6ZDlIUDlDSFXSAZYBQVVfeXFMUEcwR0FxRkpFN2dqR3pYZ2FFLXR4cG5ENGs5SktVclZxcktxcnFkenJFQXcwTFJGMExzY0F0LUszQzlySDZOdFpEbzdZMFVUX0J5WjNrYThrUEZkRmZFSEVLZC1NTkZnWElkZVlvSUdvOElOcTN5VVhUcVVROWJyVjdqSUdySkVhQUJqd203dkY5bHpIdFN3?oc=5>
-
-### 8. 耶路撒冷抗议活动中针对阿拉伯人的种族主义暴力考验以色列新政府
-
-耶路撒冷的反政府示威活动发生暴力事件，数百名抗议以色列新政府的活动人士与警察发生冲突。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-jerusalem-2-rs-1f4372.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797543216668_now_daily_a_sanchez_burnham_lords_261217_S3_1920x1080-wl4yti.jpg)
 
 - **来源**：NBC
-- **原文标题**：Racist violence targeting Arabs at Jerusalem protest tests Israel’s new government
-- **发布时间**：2026-12-16 20:59
-- **原文链接**：<https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873>
+- **原文标题**：Why Burnham's plan to abolish the House of Lords would be 'a major change'
+- **发布时间**：2026-12-18 05:33
+- **原文链接**：<https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587>
+
+### 8. 新纪录片引发了对当时安德鲁王子在杰弗里·爱泼斯坦丑闻中所扮演角色的审查
+
+一部关于杰弗里·爱泼斯坦的新英国纪录片对他与前安德鲁王子的关系进行了新的审视。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-epstein-andrew-rs-708f34.jpg)
+
+- **来源**：NBC
+- **原文标题**：New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal
+- **发布时间**：2026-12-18 01:04
+- **原文链接**：<https://www.nbcnews.com/world/united-kingdom/prince-andrew-jeffrey-epstein-files-documentary-scrutiny-royal-family-rcna615120>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. Orderbench：跨多模式、世界模型和具体人工智能系统的时间和因果推理的统一基准
+### 1. 通过代理对大型语言模型进行基准测试并推进物理推理
 
-arXiv:2612.24283v1 公告类型：新 摘要：在现实世界中运行的智能系统，无论是生成未来预测、执行具体指令，还是解释复杂的视觉场景，都共享一个 c
-
-- **来源**：arXiv cs.AI
-- **原文标题**：Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems
-- **发布时间**：2026-12-16 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.24283>
-
-### 2. 保护代理对话：基于安全的保护模型和实时代理间流量的多标签基准
-
-arXiv:2612.23324v1 公告类型：新 摘要：人工智能代理越来越多地跨组织边界进行谈判、委托和交易，引入了传统内容安全之外的风险。现有的警卫主要是
+arXiv:2612.25837v1 公告类型：新 摘要：处理物体的机器人需要一些关于它们行为方式的工作知识，而大多数语言系统并不是为此而构建的。我们询问是否有现成的大语言
 
 - **来源**：arXiv cs.AI
-- **原文标题**：Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic
-- **发布时间**：2026-12-16 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.23324>
+- **原文标题**：Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents
+- **发布时间**：2026-12-17 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.25837>
+
+### 2. 文博：通过动态DAG调度扩展Agent推理
+
+arXiv:2612.25224v1 公告类型：交叉 摘要：大规模 LLM 代理服务面临资源碎片问题，因为现有系统为每个任务分配固定的 GPU 和 CPU 资源包。我们介绍文博，一位D
+
+- **来源**：arXiv cs.AI
+- **原文标题**：Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling
+- **发布时间**：2026-12-17 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.25224>
 
 ### 3. 来自 Anthropic 结垢剂的证据
 
@@ -124,7 +126,16 @@ arXiv:2612.23324v1 公告类型：新 摘要：人工智能代理越来越多地
 - **发布时间**：2026-12-15 15:59
 - **原文链接**：<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5>
 
-### 4. 使用 Arm 推进模型硬件标准
+### 4. Gemini Live 1 - 模型卡 - Google DeepMind
+
+Gemini Live 1 - 模型卡 Google DeepMind
+
+- **来源**：Google DeepMind
+- **原文标题**：Gemini Live 1 - Model Card - Google DeepMind
+- **发布时间**：2026-12-17 04:20
+- **原文链接**：<https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldHpaX0t6MnBRMGF5dXpueWFIMWpmcXZUZUs0N3FZODRTdmZxdkczaFhWZW9xSFoyUEFNZlVUTkJObzBXQ3I3VkFtbWdiWEIxb0t1RHdOaUdKTTMzV3ZJVzF1T1hsX1B6?oc=5>
+
+### 5. 使用 Arm 推进模型硬件标准
 
 使用 Arm Anthropic 推进模型硬件标准
 
@@ -133,25 +144,18 @@ arXiv:2612.23324v1 公告类型：新 摘要：人工智能代理越来越多地
 - **发布时间**：2026-12-16 23:58
 - **原文链接**：<https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5>
 
-### 5. Gemini 决策 2：前沿决策模型
-
-- **来源**：Google DeepMind
-- **原文标题**：Gemini Decision 2: A frontier decision model
-- **发布时间**：2026-12-15 17:55
-- **原文链接**：<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/>
-
 ---
 
 ### 抓取概况
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 26 |
-| VOA | 14 |
-| NBC | 4 |
-| OpenAI Research | 42 |
-| Google DeepMind | 11 |
-| Anthropic | 21 |
-| arXiv cs.AI | 452 |
+| BBC News | 24 |
+| VOA | 20 |
+| NBC | 6 |
+| OpenAI Research | 44 |
+| Google DeepMind | 4 |
+| Anthropic | 19 |
+| arXiv cs.AI | 359 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
