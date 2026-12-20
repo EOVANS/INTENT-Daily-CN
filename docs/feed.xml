@@ -6,14 +6,72 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:32:36 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 02:16:19 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-20｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-20.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-20</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">他令人震惊的考试成绩引发了人工智能作弊的怀疑 - 然后他被发现死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">学习教练李振宇的去世让人们关注考试在决定韩国年轻人未来方面所发挥的巨大作用。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · His stunning exam results sparked suspicions of AI cheating - then he was found dead</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">乌克兰表示已确定基辅汽车炸弹袭击事件的嫌疑人，导致高级将军死亡</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">俄罗斯交通运输部表示，火车服务暂时停止，但受损程度尚不清楚。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ukraine strikes Russian bridge to Crimea, Russia says</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">美国称数千名索马里难民可能被驱逐出境</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">美国国务院声称索马里难民对美国构成“持续的恐怖主义威胁”。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · US says thousands of Somali refugees could be deported</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458" style="color:#111827;text-decoration:none">圣诞节访问加沙时，天主教领袖发现帐篷被淹，人们“需要一切”</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-gaza-2-nd-20beaa.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">教皇利奥在圣地的最高代表本周在圣诞节前夕访问了遭受洪水袭击的加沙，走过泥泞的水域，亲眼目睹了数十万流离失所的巴勒斯坦人的悲惨处境。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtTnZ6TDUwTWctOUxxX0RJYWxhc19yajVNQUxWVWQwRDgtVHJPWTRmbHNMckZ1cEl1MEJjNktyUVR5ajRpdTFmZ1hUQ0laeV9QVmc?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XM0hYeXN4WFpGM0thajRIb3RJZGtVU0dLZzhSVUxQRFBJaHEtRTctaE9XTVNVZy05UXBjeVkwWXZZWnllSU5DR2NnWFhhSFZ2VkZj?oc=5" style="color:#111827;text-decoration:none">- 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">VOA - 美国之音英语新闻</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - VOA</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0N2Nl9xWEpZeG9salVUMnZEcE1VdTdSMExvV19HMk9kTkYwcFluZ0FwVU5DQlUybmJPdUtXYllsZ290Qk9ZY19nTlg0RGlNY3QzNlJ6ZUg0MkRiSkozYkRocF9uZjRxZ3c1dGhiemplZlozY1k1dVVHTXFFMnkyLUVMV0Ixb0NMenVKSnJPMWNjZGp5X0NGOWktTG9ndUpNVWxqUVFRM2hNbElNRGlZdXFCTVJWd0tKQUNfSlRTb9IBwgFBVV95cUxOUzNaOVkxUmFPMHpDQ2Q3dGVsTmF6WDB3aGxwNjNtbTlQZkVFRXpIblI0Qll0eXdRSmJoNlB0SVBOVVVzcnN2X29CZjRZeHdqUHN4V3Rxb3BCTXRoY1JoMFR1QnJxLUtWRDZMWFMxVld1Q2R4NHRDeHNPZEFCZmlMSHVrd3p1Zm5sV1A0djVtZnBSMVhuRThJenlndldHcm12WXhNNlFveFNCZV8zcnB4LWdReXA4X2R1RXJNWU9PbXdfZw?oc=5" style="color:#111827;text-decoration:none">在伊拉克库尔德斯坦的一个村庄，基督徒和穆斯林共存了几个世纪 - 美国之音</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">美国之音 - 在伊拉克库尔德斯坦的一个村庄，基督徒和穆斯林共存了几个世纪</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · In an Iraqi Kurdistan village, Christians and Muslims share centuries of coexistence - VOA</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://openai.com/index/human-oversight-of-ai-research" style="color:#111827;text-decoration:none">保持在循环中：衡量人类对代理介导的人工智能研究的监督</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://openai.com/index/faster-inference-with-etched" style="color:#111827;text-decoration:none">使用 Etched 从更好的模型到更快的推理</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内构建并优化了 Kimi-K3 内核，使其达到了预期性能上限的 97%。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · From better models to faster inference with Etched</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ya1dmNlRDUXJSUjZfMnpQY1Y0UkZRUE1XLVBmM3hRazZIRnh6NWZ3YTVSQ1JFazlRY2YzRy1IcUJQbzUzdC1j?oc=5" style="color:#111827;text-decoration:none">[2612.29424] FrontierCutBench：专业视频编辑和创作的 AI 代理基准测试 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">[2612.29424] FrontierCutBench：专业视频编辑和创作的 AI 代理基准测试 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · [2612.29424] FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation - arXiv</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5" style="color:#111827;text-decoration:none">来自 Anthropic 结垢剂的证据</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">来自 Anthropic 结垢剂的证据 Anthropic</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Evidence from scaling agents at Anthropic</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tanNXRzJoZFpKVDdEeVEyQ3VrRVl6ZzVzYllEY3VBemVoVll6SFduZXlMYUN6ellnejBRT2t2YUw0YjNab1hz?oc=5" style="color:#111827;text-decoration:none">LLM代理可以设计真实的机器吗？机械装配的无参考基准 - arXiv</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">LLM代理可以设计真实的机器吗？机械装配的无参考基准 arXiv</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies - arXiv</p>]]></description>
+<pubDate>Sun, 20 Dec 2026 02:16:19 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-19｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-19.md</link>
@@ -363,65 +421,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-12｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-12.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-12</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Gaza doctors save baby delivered from mother killed in Israeli air strike</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">乌克兰和俄罗斯表示支持特朗普支持的圣诞节和新年停火</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">普京和泽伦斯基分别与特朗普通话，讨论计划中的囚犯交换和停火提案。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095" style="color:#111827;text-decoration:none">特朗普称普京已同意乌克兰假期停火</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-russia-putin-mn-1255-9908b1.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普总统周五在与俄罗斯总统通话后宣布，弗拉基米尔·普京已同意乌克兰在假期期间进行两次短暂停火。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump says Putin has agreed to holiday ceasefires in Ukraine</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037" style="color:#111827;text-decoration:none">警方称基辅市中心汽车爆炸和火灾导致四人死亡</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-kyiv-car-rs-a876b4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">周五，基辅市中心发生“汽车爆炸”，导致两辆车起火，造成四人死亡，乌克兰当局称此次事件为俄罗斯“恐怖袭击”。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Four dead after car blast and fire in central Kyiv, police say</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">美国总统邀请加迪·艾森科特在以色列新政府在驱逐本杰明·内塔尼亚胡后就职之际访问白宫。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">密尔沃基清真寺“针对穆斯林社区的针对性袭击”造成一人死亡</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">这名 19 岁嫌疑人被一名武装人员开枪打死，他身穿带有纳粹标志的防弹衣。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · One person killed in &#x27;targeted attack on Muslim community&#x27; at Milwaukee mosque</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZmRybW11a1p5eHFYSlYxYTJnUjUxTjEySlFtNEZEcWJDMlk4cVJVeFlSREZBaGNOVlFlaUhLMEVzVmY5bnF3WHNXa21uMTk5aEhB?oc=5" style="color:#111827;text-decoration:none">- 美国之音</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">VOA - 美国之音英语新闻</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - VOA</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZk5mMTZMa21TTko2NVpMXzVZZmpUYS13V2QtRS04dlF5dUgyZzg5dGtVNTFhbUQwQjh5R01DVTJ5SjI4NTN3cnFKVE5PRnBFQmc?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.17333" style="color:#111827;text-decoration:none">迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.17333v1 公告类型：新 摘要：人工智能系统越来越有能力构建其后继者，将递归自我改进（RSI）从一个想法转变为可测量的能力。然而，大多数</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.17347" style="color:#111827;text-decoration:none">MI-MMSearch：多模式代理搜索的多图像视觉中心基准</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.17347v1 公告类型：交叉 摘要：多模态大语言模型（MLLM）现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5" style="color:#111827;text-decoration:none">预训练数据在错位中发挥着重要作用</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">预训练数据在错位中发挥重要作用 人类对齐科学博客</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Pretraining Data Can Play a Large Role in Misalignment</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5" style="color:#111827;text-decoration:none">更新我们八月风险报告中的一致性和人工智能研发风险评估</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">从我们的八月风险报告 Anthropic 更新一致性和人工智能研发风险评估</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="color:#111827;text-decoration:none">GPT-6 模型展示了内在的蛋白质设计能力</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · GPT-6 models demonstrate intrinsic protein-design capabilities</p>]]></description>
-<pubDate>Sat, 12 Dec 2026 12:27:15 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"/>
 </item>
 </channel>
 </rss>

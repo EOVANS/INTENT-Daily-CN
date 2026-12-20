@@ -1,9 +1,9 @@
 {
-  "started": "2026-12-19T02:32:36+0000",
+  "started": "2026-12-20T02:16:19+0000",
   "feeds": {
     "https://feeds.bbci.co.uk/news/world/rss.xml": {
       "ok": true,
-      "bytes": 17845,
+      "bytes": 17420,
       "entries": 22
     },
     "https://www.voanews.com/api/zrqoev-qqm": {
@@ -18,12 +18,12 @@
     },
     "https://news.google.com/rss/search?q=site:voanews.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 107460,
+      "bytes": 107181,
       "entries": 100
     },
     "https://feeds.nbcnews.com/nbcnews/public/world": {
       "ok": true,
-      "bytes": 73141,
+      "bytes": 73338,
       "entries": 25
     },
     "https://openai.com/news/rss.xml": {
@@ -46,13 +46,23 @@
     },
     "https://news.google.com/rss/search?q=site:anthropic.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 20388,
-      "entries": 21
+      "bytes": 22135,
+      "entries": 23
     },
     "http://export.arxiv.org/rss/cs.AI": {
       "ok": true,
-      "bytes": 1063122,
-      "entries": 480
+      "bytes": 892,
+      "entries": 0
+    },
+    "https://rss.arxiv.org/rss/cs.AI": {
+      "ok": true,
+      "bytes": 892,
+      "entries": 0
+    },
+    "https://news.google.com/rss/search?q=site:arxiv.org+when:7d&hl=en-US&gl=US&ceid=US:en": {
+      "ok": true,
+      "bytes": 86953,
+      "entries": 100
     }
   },
   "translate": {
@@ -66,17 +76,17 @@
   "sources": {
     "BBC News": {
       "raw": 20,
-      "in_window": 19,
+      "in_window": 16,
       "from_google": 0,
       "undated": 0,
-      "used": 19
+      "used": 16
     },
     "VOA": {
-      "raw": 22,
-      "in_window": 22,
-      "from_google": 22,
+      "raw": 13,
+      "in_window": 13,
+      "from_google": 13,
       "undated": 0,
-      "used": 22
+      "used": 13
     },
     "NBC": {
       "raw": 25,
@@ -100,20 +110,20 @@
       "used": 12
     },
     "Anthropic": {
-      "raw": 20,
-      "in_window": 20,
-      "from_google": 21,
+      "raw": 22,
+      "in_window": 22,
+      "from_google": 23,
       "undated": 0,
-      "used": 20
+      "used": 22
     },
     "arXiv cs.AI": {
-      "raw": 480,
-      "in_window": 480,
-      "from_google": 0,
+      "raw": 100,
+      "in_window": 100,
+      "from_google": 100,
       "undated": 0,
-      "used": 480
+      "used": 100
     }
   },
   "error": null,
-  "finished": "2026-12-19T02:32:58+0000"
+  "finished": "2026-12-20T02:16:44+0000"
 }
