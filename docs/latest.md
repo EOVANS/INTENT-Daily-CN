@@ -1,66 +1,64 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-20（北京时间）｜**生成**：10:16｜每日 07:35 自动更新
+> **日期**：2026-12-21（北京时间）｜**生成**：10:33｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 他令人震惊的考试成绩引发了人工智能作弊的怀疑 - 然后他被发现死亡
+### 1. 约旦因教堂枪击事件而处决三名男子
 
-学习教练李振宇的去世让人们关注考试在决定韩国年轻人未来方面所发挥的巨大作用。
+他们与另外六人一起被处决，这是该国近十年来最大规模的处决。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg)
-
-- **来源**：BBC News
-- **原文标题**：His stunning exam results sparked suspicions of AI cheating - then he was found dead
-- **发布时间**：2026-12-20 07:05
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss>
-
-### 2. 乌克兰表示已确定基辅汽车炸弹袭击事件的嫌疑人，导致高级将军死亡
-
-乌克兰官员尚未公布他们想要缺席指控的恐怖主义罪名男子的姓名。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Ukraine says it has identified suspect in Kyiv car bomb that killed senior general
-- **发布时间**：2026-12-19 23:59
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Jordan executes three men over deadly church shooting
+- **发布时间**：2026-12-20 19:32
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss>
 
-### 3. 俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁
+### 2. 乌克兰称，普京克里米亚大桥的新一轮袭击导致铁路交通中断
 
-俄罗斯交通运输部表示，火车服务暂时停止，但受损程度尚不清楚。
+由于官员检查桥梁结构是否受损，大桥上的服务已暂停。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Ukraine strikes Russian bridge to Crimea, Russia says
-- **发布时间**：2026-12-19 13:13
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss>
-
-### 4. 美国称数千名索马里难民可能被驱逐出境
-
-美国国务院声称索马里难民对美国构成“持续的恐怖主义威胁”。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg)
 
 - **来源**：BBC News
-- **原文标题**：US says thousands of Somali refugees could be deported
-- **发布时间**：2026-12-19 15:27
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+- **发布时间**：2026-12-21 06:19
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss>
 
-### 5. 圣诞节访问加沙时，天主教领袖发现帐篷被淹，人们“需要一切”
+### 3. 塞尔维亚寻求国际帮助调查工厂爆炸
 
-教皇利奥在圣地的最高代表本周在圣诞节前夕访问了遭受洪水袭击的加沙，走过泥泞的水域，亲眼目睹了数十万流离失所的巴勒斯坦人的悲惨处境。
+塞尔维亚表示，不排除造成 16 人死亡的爆炸的任何原因，而据称美国官员指责俄罗斯间谍。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-gaza-2-nd-20beaa.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg)
 
-- **来源**：NBC
-- **原文标题**：On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’
-- **发布时间**：2026-12-19 21:17
-- **原文链接**：<https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458>
+- **来源**：BBC News
+- **原文标题**：Serbia seeks international help to investigate factory explosion
+- **发布时间**：2026-12-20 10:00
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss>
+
+### 4. 万斯在保守派会议上遭到嘘声，向质问者大声喊叫
+
+当人群中的抗议者高呼反对伊朗战争的口号时，副总统猛烈抨击了“咬脚踝的人”。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Vance calls out hecklers as he's booed at conservative conference
+- **发布时间**：2026-12-20 23:29
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss>
+
+### 5. - 美国之音
+
+VOA - 美国之音英语新闻
+
+- **来源**：VOA
+- **原文标题**：- VOA
+- **发布时间**：2026-12-21 08:01
+- **原文链接**：<https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jbHBTNkRLdHFHQXd2Uk5IWFFKdmN3R21MSE5JRkZZbVB4ZGUtVkE0UlpuSTl1R0tyTzdadmdZak43YnpzeGwtQTM2dTh0eExGanlLMkk2TDQ0WGFOdWZKSUR6TQ?oc=5>
 
 ### 6. - ËdāỌ âm Ōᩩā
 
@@ -68,26 +66,17 @@
 
 - **来源**：VOA
 - **原文标题**：- صدای آمریکا
-- **发布时间**：2026-12-20 07:56
-- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtTnZ6TDUwTWctOUxxX0RJYWxhc19yajVNQUxWVWQwRDgtVHJPWTRmbHNMckZ1cEl1MEJjNktyUVR5ajRpdTFmZ1hUQ0laeV9QVmc?oc=5>
+- **发布时间**：2026-12-21 06:58
+- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sSzlSazRJbktTM3F0NGRvN1BhcTNMS0t2ZWNSMlpPVXlySThQRl8tczdmMnpKMkVRWkpKdi1Yc3pDbTJUZkRNdmgtNVV0ZkVJYkE?oc=5>
 
-### 7. - 美国之音
+### 7. 20 - 美国之音
 
-VOA - 美国之音英语新闻
-
-- **来源**：VOA
-- **原文标题**：- VOA
-- **发布时间**：2026-12-19 16:33
-- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XM0hYeXN4WFpGM0thajRIb3RJZGtVU0dLZzhSVUxQRFBJaHEtRTctaE9XTVNVZy05UXBjeVkwWXZZWnllSU5DR2NnWFhhSFZ2VkZj?oc=5>
-
-### 8. 在伊拉克库尔德斯坦的一个村庄，基督徒和穆斯林共存了几个世纪 - 美国之音
-
-美国之音 - 在伊拉克库尔德斯坦的一个村庄，基督徒和穆斯林共存了几个世纪
+20 VOA - 美国之音英语新闻
 
 - **来源**：VOA
-- **原文标题**：In an Iraqi Kurdistan village, Christians and Muslims share centuries of coexistence - VOA
-- **发布时间**：2026-12-19 09:32
-- **原文链接**：<https://news.google.com/rss/articles/CBMivwFBVV95cUxPM0N2Nl9xWEpZeG9salVUMnZEcE1VdTdSMExvV19HMk9kTkYwcFluZ0FwVU5DQlUybmJPdUtXYllsZ290Qk9ZY19nTlg0RGlNY3QzNlJ6ZUg0MkRiSkozYkRocF9uZjRxZ3c1dGhiemplZlozY1k1dVVHTXFFMnkyLUVMV0Ixb0NMenVKSnJPMWNjZGp5X0NGOWktTG9ndUpNVWxqUVFRM2hNbElNRGlZdXFCTVJWd0tKQUNfSlRTb9IBwgFBVV95cUxOUzNaOVkxUmFPMHpDQ2Q3dGVsTmF6WDB3aGxwNjNtbTlQZkVFRXpIblI0Qll0eXdRSmJoNlB0SVBOVVVzcnN2X29CZjRZeHdqUHN4V3Rxb3BCTXRoY1JoMFR1QnJxLUtWRDZMWFMxVld1Q2R4NHRDeHNPZEFCZmlMSHVrd3p1Zm5sV1A0djVtZnBSMVhuRThJenlndldHcm12WXhNNlFveFNCZV8zcnB4LWdReXA4X2R1RXJNWU9PbXdfZw?oc=5>
+- **原文标题**：20 - VOA
+- **发布时间**：2026-12-20 17:38
+- **原文链接**：<https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GdXhiWTh0ZWtvdEppTlUzSXJUblg3VFQ3aGRlQjhuRTBIdXRpWDUySUpWWk1IZ2x6dzhXTHZZbUtRZ2JXVTFHSUlrUG41Z0JPTnJXYUZpQmVmQUZFT3BUdEtB?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
@@ -102,7 +91,16 @@ OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验
 - **发布时间**：2026-12-18 19:30
 - **原文链接**：<https://openai.com/index/human-oversight-of-ai-research>
 
-### 2. 使用 Etched 从更好的模型到更快的推理
+### 2. 来自 Anthropic 结垢剂的证据
+
+来自 Anthropic 结垢剂的证据 Anthropic
+
+- **来源**：Anthropic
+- **原文标题**：Evidence from scaling agents at Anthropic
+- **发布时间**：2026-12-15 15:59
+- **原文链接**：<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5>
+
+### 3. 使用 Etched 从更好的模型到更快的推理
 
 OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内构建并优化了 Kimi-K3 内核，使其达到了预期性能上限的 97%。
 
@@ -111,7 +109,7 @@ OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内�
 - **发布时间**：2026-12-18 08:00
 - **原文链接**：<https://openai.com/index/faster-inference-with-etched>
 
-### 3. [2612.29424] FrontierCutBench：专业视频编辑和创作的 AI 代理基准测试 - arXiv
+### 4. [2612.29424] FrontierCutBench：专业视频编辑和创作的 AI 代理基准测试 - arXiv
 
 [2612.29424] FrontierCutBench：专业视频编辑和创作的 AI 代理基准测试 arXiv
 
@@ -119,15 +117,6 @@ OpenAI 模型加快了 Etched 芯片上的推理速度。他们在 28 小时内�
 - **原文标题**：[2612.29424] FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation - arXiv
 - **发布时间**：2026-12-17 16:00
 - **原文链接**：<https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ya1dmNlRDUXJSUjZfMnpQY1Y0UkZRUE1XLVBmM3hRazZIRnh6NWZ3YTVSQ1JFazlRY2YzRy1IcUJQbzUzdC1j?oc=5>
-
-### 4. 来自 Anthropic 结垢剂的证据
-
-来自 Anthropic 结垢剂的证据 Anthropic
-
-- **来源**：Anthropic
-- **原文标题**：Evidence from scaling agents at Anthropic
-- **发布时间**：2026-12-15 15:59
-- **原文链接**：<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5>
 
 ### 5. LLM代理可以设计真实的机器吗？机械装配的无参考基准 - arXiv
 
@@ -144,10 +133,10 @@ LLM代理可以设计真实的机器吗？机械装配的无参考基准 arXiv
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 16 |
-| VOA | 13 |
-| NBC | 1 |
-| OpenAI Research | 51 |
+| BBC News | 13 |
+| VOA | 12 |
+| NBC | 0 |
+| OpenAI Research | 49 |
 | Google DeepMind | 12 |
 | Anthropic | 22 |
 | arXiv cs.AI | 100 |
