@@ -6,14 +6,74 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 04:06:19 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 03:34:50 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2026-12-23｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-23.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-23</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">伊朗指责美国对伊拉克发动致命无人机袭击</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Iran blames US for deadly drone strike in Iraq</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998" style="color:#111827;text-decoration:none">特朗普和艾森科特的战时伙伴关系将如何影响中东关系</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">特朗普总统在以色列总理加迪·艾森科特取代本杰明·内塔尼亚胡后首次会见了后者。 NBC 新闻的马特·布拉德利 (Matt Bradley) 和加勒特·哈克 (Garrett Haake) 讨论了领导人的新伙伴关系将如何影响</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · How Trump and Eisenkot&#x27;s wartime partnership could affect relations in the Middle East</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">胡塞武装和也门政府在袭击造成17人死亡后相互指责</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Houthis and Yemen government trade blame after strike kills 17</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">美国通过法案禁止预测市场对死亡和战争的押注</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · US passes bill to ban prediction market bets on death and war</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331" style="color:#111827;text-decoration:none">古巴人描述严重缺水时期的生活：“生存的压力持续存在”</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">哈瓦那——六个月前，埃迪乌米斯·阿罗什公寓的管道干涸了。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825" style="color:#111827;text-decoration:none">在严重的洪水和风暴中，加沙的脑膜炎病例增加了四倍</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Meningitis-Gaza-ew-238p-4a74ad.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">2026 年，加沙的脑膜炎病例比前一年增加了四倍。据世界卫生组织称，自 10 月中旬以来，已报告至少 570 例疑似脑膜炎病例。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Meningitis cases quadruple in Gaza amid intense flooding and storms</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRnZlZDdoQ3ZWQW1MV0tJNDhDWW1DaWdpVmU3OXRGMTFzTmRBUlhzemxvUFNMMG02bWtjbWZDMy1XYUVyNlg3RkRfZURabmZhZEE?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.32598" style="color:#111827;text-decoration:none">Surge-RSI：作为培训后研究人员对前沿模型进行基准测试</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.32598v1 公告类型：新 摘要：前沿实验室现在报告满足其人工智能自我改进和关键领域自动化研发阈值的模型，而模型的后训练就是其中之一</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.32677" style="color:#111827;text-decoration:none">IMP-act：用于扩展基础设施管理规划的 JAX 加速多代理强化学习基准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.32677v1 公告类型：交叉 摘要：由于系统级交互的复杂性，基础设施管理规划（IMP）对多智能体强化学习（MARL）提出了重大挑战</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5" style="color:#111827;text-decoration:none">尝试解决内部安全或安全措施 - 人类联盟博客</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">尝试解决内部安全或安全措施 人类联盟博客</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Trying to work around internal security or safety measures - Anthropic Alignment Blog</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/openai-safety-cases-update" style="color:#111827;text-decoration:none">OpenAI 安全案例方法的更新</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · An update on OpenAI’s approach to safety cases</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5" style="color:#111827;text-decoration:none">Anthropic 的对齐训练干预措施 - Anthropic Alignment 博客</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">Anthropic 的对齐训练干预 Anthropic Alignment 博客</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Anthropic’s alignment training interventions - Anthropic Alignment Blog</p>]]></description>
+<pubDate>Wed, 23 Dec 2026 03:34:50 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-22｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-22.md</link>
@@ -360,65 +420,6 @@
 <h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" style="color:#111827;text-decoration:none">Gemini 决策 2：前沿决策模型</a></h4>
 <p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Gemini Decision 2: A frontier decision model</p>]]></description>
 <pubDate>Thu, 17 Dec 2026 03:28:28 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-16｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-16.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-16</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">为期两天的活动即将结束，乌克兰主导了讨论，但人工智能监管方面进展甚微。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.nbcnews.com/world/ukraine/russian-missile-attack-kills-seven-kyiv-zelenskyy-says-moscow-hurting-rcna614830" style="color:#111827;text-decoration:none">俄罗斯导弹袭击在基辅造成七人死亡，泽连斯基称莫斯科损害了和平努力</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-Russia-Ukraine-War-vsb-1930-f42e6b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">俄罗斯军队周二晚上用导弹袭击了乌克兰首都基辅，造成至少 7 人死亡、10 人受伤，总统弗拉基米尔·泽连斯基表示，莫斯科的行动表明它正在尽一切努力伤害</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">他们建立了一个价值 2 亿美元的移民保释帝国 - 现在他们面临令人不安的虐待指控</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">五名年轻男子对美国一家大型移民企业的前老板提出性侵犯指控。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · They built a $200m migrant bail empire - now they face disturbing allegations of abuse</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlhBeFVaSjVEZTc1MjZTdGd4N3BOMV80NGpHdG85bzcxYi13TXZ1N3N0SW5kOEJSU3JMZ0tRaGd4SnQ4N04zbXp1ZHdSal9BSG5JRzIyYl9EbHVTMTctNVJzTWdWUTFuSDdwc1J0cVI5djA2OUpOR0lRWXNaMGxOeG12cmtGN01nbW83ZFJhMGJoQXFucG1ac012WlgxQWxUVnEtRjN0QmNJY2t2RThhMG1WZlZYd9IBuAFBVV95cUxQUjBuU0VKWFVHV3B2SmZyc3Y2Ymd3SDF5RENOdDRIY1oxVktrSjNPQTFoenFoVHE1c2w0a3VMZnlBdDZrd2tUS0g2WGZ6N1dNcFdfVG5NR3gzTEJlS0l1LTRwMnZTbVB1MWo1eGtjaEZkU0dmOThORDViSFNtanh6RzN4WWU0akpiWWhDNHhLOGRLeTdQUXVGRjN6eHoySXFOOUdrclF0Q3ppQmJRNm93QlJ3ZzI4MXRV?oc=5" style="color:#111827;text-decoration:none">联合国警告禁止女性接种疫苗将威胁阿富汗根除脊髓灰质炎 - 美国之音</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">联合国警告禁止女性接种疫苗将威胁阿富汗根除脊髓灰质炎 美国之音 - 美国之音</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · UN warns ban on women vaccinators threatens polio eradication in Afghanistan - VOA</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">芭蕾舞帮助内罗毕最大贫民窟的孩子们实现梦想</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f83/live/ca107440-f889-11f1-9640-53a78e398cb4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">犯罪、少女怀孕和儿童缺乏安全空间是基贝拉贫民窟家庭面临的挑战。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Ballet helps children in Nairobi&#x27;s biggest slum leap towards their dreams</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">俄罗斯和乌克兰开始战争中最大规模的战俘交换</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">上个月在阿布扎比举行的会谈期间就交换达成一致后，交换的第一部分于周二在白俄罗斯进行。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Russia and Ukraine begin largest prisoner exchange of the war</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/video/australia-s-largest-grocery-store-faces-some-empty-shelves-after-cyberattack-275342917525" style="color:#111827;text-decoration:none">澳大利亚最大的杂货店在网络攻击后面临一些空货架</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797381709714_now_hallie_dha_australia_grocery_cyberattack_261215_S3_1920x1080-ya7sy8.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">澳大利亚最大的连锁超市 Woolworths 本月早些时候遭到黑客攻击，泄露了大约 1400 万顾客的个人信息。澳大利亚政府呼吁企业加强网络安全</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Australia’s largest grocery store faces some empty shelves after cyberattack</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673" style="color:#111827;text-decoration:none">特朗普斥责世界领导人，美国官员与普京高级外交官共饮</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-trump-rs-503cf4.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">在凸显全球分歧的开幕日之后，唐纳德·特朗普总统在 G20 峰会上共进晚餐，欢迎世界各国领导人，并宣称他既不喜欢也不尊重其中一些领导人。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · U.S. officials share drinks with Putin’s top diplomat as Trump chides world leaders</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.24283" style="color:#111827;text-decoration:none">Orderbench：跨多模式、世界模型和具体人工智能系统的时间和因果推理的统一基准</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.24283v1 公告类型：新 摘要：在现实世界中运行的智能系统，无论是生成未来预测、执行具体指令，还是解释复杂的视觉场景，都共享一个 c</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.23324" style="color:#111827;text-decoration:none">保护代理对话：基于安全的保护模型和实时代理间流量的多标签基准</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.23324v1 公告类型：新 摘要：人工智能代理越来越多地跨组织边界进行谈判、委托和交易，引入了传统内容安全之外的风险。现有的警卫主要是</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5" style="color:#111827;text-decoration:none">来自 Anthropic 结垢剂的证据</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">来自 Anthropic 结垢剂的证据 Anthropic</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Evidence from scaling agents at Anthropic</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5" style="color:#111827;text-decoration:none">预训练数据在错位中发挥着重要作用 - Anthropic Alignment Blog</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">预训练数据在错位中发挥着重要作用 Anthropic Alignment Blog</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Pretraining data can play a large role in misalignment - Anthropic Alignment Blog</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/" style="color:#111827;text-decoration:none">Gemini 决策 2：前沿决策模型</a></h4>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Gemini Decision 2: A frontier decision model</p>]]></description>
-<pubDate>Wed, 16 Dec 2026 10:17:05 GMT</pubDate>
 <dc:source>BBC News / VOA / NBC</dc:source>
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg" medium="image"/>

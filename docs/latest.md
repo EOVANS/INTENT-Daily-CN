@@ -1,123 +1,139 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-22（北京时间）｜**生成**：12:06｜每日 07:35 自动更新
+> **日期**：2026-12-23（北京时间）｜**生成**：11:34｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 欧洲调查人员帮助塞尔维亚确定致命爆炸原因
+### 1. 伊朗指责美国对伊拉克发动致命无人机袭击
 
-欧洲司法组织的一个团队将帮助当地检察官比较来自欧洲其他地方的涉嫌破坏和无人机袭击。
+美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg)
-
-- **来源**：BBC News
-- **原文标题**：European investigators to help Serbia establish cause of deadly explosion
-- **发布时间**：2026-12-21 21:08
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss>
-
-### 2. 以色列新总理将在重大抗议和伊朗战争中会见特朗普总统
-
-以色列新任总理加迪·艾森科特将于海湖庄园首次与特朗普总统会面，抗议活动席卷以色列街头。美国驻以色列大使迈克·哈卡比 (Mike Huckabee) 告诉 NBC 新闻的马特·布 (Matt Br)
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896519888_now_hallie_mbr_trump_eisenkot_261221_S3_1920x1080-mvt81q.jpg)
-
-- **来源**：NBC
-- **原文标题**：New Israeli prime minister to meet with President Trump amid major protests and Iran war
-- **发布时间**：2026-12-22 07:42
-- **原文链接**：<https://www.nbcnews.com/video/new-israeli-prime-minister-to-meet-with-president-trump-amid-major-protests-and-iran-war-275684933799>
-
-### 3. 艾森科特会见和平委员会后，卫生官员表示，以色列对加沙的袭击造成七人死亡
-
-以色列军方表示，此次空袭的目标是哈马斯武装分子，其中一名在封闭的联合国办公大楼内避难的儿童死亡。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace
-- **发布时间**：2026-12-22 06:44
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Iran blames US for deadly drone strike in Iraq
+- **发布时间**：2026-12-22 20:47
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss>
 
-### 4. 乌克兰称普京克里米亚大桥的袭击导致铁路交通中断
+### 2. 俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击
 
-由于官员检查桥梁结构是否受损，大桥上的服务已暂停。
+对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Ukraine says strikes on Putin's Crimean Bridge halted rail traffic
-- **发布时间**：2026-12-21 17:41
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss>
-
-### 5. “饱受折磨的城市”中的乌克兰人看到俄罗斯的袭击颠覆了他们的生活
-
-扎波罗热比乌克兰其他主要城市更靠近前线，最近致命袭击事件急剧增加。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Ukrainians in 'tormented city' see life upended by Russian strikes
-- **发布时间**：2026-12-22 02:35
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+- **发布时间**：2026-12-23 05:32
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss>
 
-### 6. 美国官员称，美国在伊拉克袭击车辆，造成多名伊朗人死亡
+### 3. 特朗普和艾森科特的战时伙伴关系将如何影响中东关系
 
-据一名美国官员称，美国周一对伊拉克南部的一辆汽车发动空袭，造成多名伊朗人死亡。
+特朗普总统在以色列总理加迪·艾森科特取代本杰明·内塔尼亚胡后首次会见了后者。 NBC 新闻的马特·布拉德利 (Matt Bradley) 和加勒特·哈克 (Garrett Haake) 讨论了领导人的新伙伴关系将如何影响
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Iraq-Protest-ew-512p-aeac4a.jpg)
-
-- **来源**：NBC
-- **原文标题**：U.S. strikes vehicle in Iraq, killing multiple Iranians, U.S. official says
-- **发布时间**：2026-12-22 08:23
-- **原文链接**：<https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886>
-
-### 7. 古巴政权对美国的新威胁
-
-古巴共产党政权的独裁领导人发誓，如果美国入侵该岛，他将释放“人间地狱”。 NBC 新闻的加勒特·哈克报道。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg)
 
 - **来源**：NBC
-- **原文标题**：Cuban regime’s new threats to U.S.
-- **发布时间**：2026-12-22 08:00
-- **原文链接**：<https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620>
+- **原文标题**：How Trump and Eisenkot's wartime partnership could affect relations in the Middle East
+- **发布时间**：2026-12-23 08:13
+- **原文链接**：<https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998>
 
-### 8. 卫生官员调查了 2015 年以来中国首例 MERS 病例，其中一人死亡
+### 4. 胡塞武装和也门政府在袭击造成17人死亡后相互指责
 
-中国西北地区新疆确诊三例中东呼吸综合征病例，这是自2015年以来该国首例病例，其中一名老年妇女死亡。 NBC 新闻的约翰托雷斯博士讨论了病毒在哪里
+胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797896112055_now_hallie_jto_mers_china_261221_S3_1920x1080-n9yczb.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Houthis and Yemen government trade blame after strike kills 17
+- **发布时间**：2026-12-23 01:11
+- **原文链接**：<https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss>
+
+### 5. 美国通过法案禁止预测市场对死亡和战争的押注
+
+在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg)
+
+- **来源**：BBC News
+- **原文标题**：US passes bill to ban prediction market bets on death and war
+- **发布时间**：2026-12-22 10:55
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss>
+
+### 6. 古巴人描述严重缺水时期的生活：“生存的压力持续存在”
+
+哈瓦那——六个月前，埃迪乌米斯·阿罗什公寓的管道干涸了。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg)
 
 - **来源**：NBC
-- **原文标题**：Health officials investigate first MERS cases in China since 2015, including one death
-- **发布时间**：2026-12-22 07:35
-- **原文链接**：<https://www.nbcnews.com/video/china-confirms-first-mers-cases-since-2015-with-one-death-275684933726>
+- **原文标题**：Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’
+- **发布时间**：2026-12-23 04:15
+- **原文链接**：<https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331>
+
+### 7. 在严重的洪水和风暴中，加沙的脑膜炎病例增加了四倍
+
+2026 年，加沙的脑膜炎病例比前一年增加了四倍。据世界卫生组织称，自 10 月中旬以来，已报告至少 570 例疑似脑膜炎病例。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Meningitis-Gaza-ew-238p-4a74ad.jpg)
+
+- **来源**：NBC
+- **原文标题**：Meningitis cases quadruple in Gaza amid intense flooding and storms
+- **发布时间**：2026-12-22 22:00
+- **原文链接**：<https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825>
+
+### 8. - ËdāỌ âm Ōᩩā
+
+ËdāỌ âm Ōᩩā
+
+- **来源**：VOA
+- **原文标题**：- صدای آمریکا
+- **发布时间**：2026-12-23 05:53
+- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRnZlZDdoQ3ZWQW1MV0tJNDhDWW1DaWdpVmU3OXRGMTFzTmRBUlhzemxvUFNMMG02bWtjbWZDMy1XYUVyNlg3RkRfZURabmZhZEE?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. 重要分支：用于高效代理搜索的自适应波束搜索
+### 1. Surge-RSI：作为培训后研究人员对前沿模型进行基准测试
 
-arXiv:2612.30423v1 公告类型：交叉 摘要：高效的代理搜索至关重要，因为网络答案工具和深度研究助手将推理与工具调用交织在一起解决复杂的搜索问题。测试时间缩放方法
-
-- **来源**：arXiv cs.AI
-- **原文标题**：Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search
-- **发布时间**：2026-12-21 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.30423>
-
-### 2. BAAI Cardiac Agent：一种智能多模态代理，用于通过心脏磁共振成像自动推理和诊断心血管疾病
-
-arXiv:2604.04078v3 公告类型：replace-cross 摘要：尽管心脏磁共振 (CMR) 解释具有诊断多功能性，但它仍然依赖于专业知识、劳动密集型且难以标准化，例如
+arXiv:2612.32598v1 公告类型：新 摘要：前沿实验室现在报告满足其人工智能自我改进和关键领域自动化研发阈值的模型，而模型的后训练就是其中之一
 
 - **来源**：arXiv cs.AI
-- **原文标题**：BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging
-- **发布时间**：2026-12-21 13:00
-- **原文链接**：<https://arxiv.org/abs/2604.04078>
+- **原文标题**：Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers
+- **发布时间**：2026-12-22 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.32598>
 
-### 3. Anthropic 的对齐训练干预措施 - Anthropic Alignment 博客
+### 2. IMP-act：用于扩展基础设施管理规划的 JAX 加速多代理强化学习基准
+
+arXiv:2612.32677v1 公告类型：交叉 摘要：由于系统级交互的复杂性，基础设施管理规划（IMP）对多智能体强化学习（MARL）提出了重大挑战
+
+- **来源**：arXiv cs.AI
+- **原文标题**：IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning
+- **发布时间**：2026-12-22 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.32677>
+
+### 3. 尝试解决内部安全或安全措施 - 人类联盟博客
+
+尝试解决内部安全或安全措施 人类联盟博客
+
+- **来源**：Anthropic
+- **原文标题**：Trying to work around internal security or safety measures - Anthropic Alignment Blog
+- **发布时间**：2026-12-23 01:24
+- **原文链接**：<https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5>
+
+### 4. OpenAI 安全案例方法的更新
+
+OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。
+
+- **来源**：OpenAI Research
+- **原文标题**：An update on OpenAI’s approach to safety cases
+- **发布时间**：2026-12-22 20:00
+- **原文链接**：<https://openai.com/index/openai-safety-cases-update>
+
+### 5. Anthropic 的对齐训练干预措施 - Anthropic Alignment 博客
 
 Anthropic 的对齐训练干预 Anthropic Alignment 博客
 
@@ -126,36 +142,18 @@ Anthropic 的对齐训练干预 Anthropic Alignment 博客
 - **发布时间**：2026-12-22 01:57
 - **原文链接**：<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5>
 
-### 4. 培训过程 - 人类联盟博客
-
-培训过程 人择联盟博客
-
-- **来源**：Anthropic
-- **原文标题**：Training process - Anthropic Alignment Blog
-- **发布时间**：2026-12-22 01:47
-- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTGZFbUlFYWFzOFZwLU5YUXJEZUZUVUxpTEZrQVNUb2JhSGNXSUJqLWVnT2k4TTVYYVM5Ty16ZTlmT2tUZ0pWbjdqcHpvTW9VWUxr?oc=5>
-
-### 5. 在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型
-
-了解 GPT-6.2 Cyber​​，这是 OpenAI 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 抢先体验。
-
-- **来源**：OpenAI Research
-- **原文标题**：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
-- **发布时间**：2026-12-21 08:00
-- **原文链接**：<https://openai.com/index/introducing-gpt-6-2-cyber>
-
 ---
 
 ### 抓取概况
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 28 |
+| BBC News | 20 |
 | VOA | 15 |
-| NBC | 4 |
-| OpenAI Research | 54 |
-| Google DeepMind | 12 |
-| Anthropic | 32 |
-| arXiv cs.AI | 399 |
+| NBC | 3 |
+| OpenAI Research | 52 |
+| Google DeepMind | 11 |
+| Anthropic | 29 |
+| arXiv cs.AI | 910 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
