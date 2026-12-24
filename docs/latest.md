@@ -1,119 +1,115 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-23（北京时间）｜**生成**：11:34｜每日 07:35 自动更新
+> **日期**：2026-12-24（北京时间）｜**生成**：11:38｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 伊朗指责美国对伊拉克发动致命无人机袭击
+### 1. 停火前对基辅的致命袭击破坏了房屋和学校
 
-美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。
+BBC 的保罗·亚当斯 (Paul Adams) 在基辅，一枚俄罗斯导弹摧毁了那里的居民楼和附近的一所幼儿园。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Iran blames US for deadly drone strike in Iraq
-- **发布时间**：2026-12-22 20:47
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss>
-
-### 2. 俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击
-
-对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
-- **发布时间**：2026-12-23 05:32
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Deadly strike on Kyiv damages homes and school ahead of ceasefire
+- **发布时间**：2026-12-23 22:08
+- **原文链接**：<https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss>
 
-### 3. 特朗普和艾森科特的战时伙伴关系将如何影响中东关系
+### 2. 圣诞节停火临近，俄罗斯空袭乌克兰至少14人死亡
 
-特朗普总统在以色列总理加迪·艾森科特取代本杰明·内塔尼亚胡后首次会见了后者。 NBC 新闻的马特·布拉德利 (Matt Bradley) 和加勒特·哈克 (Garrett Haake) 讨论了领导人的新伙伴关系将如何影响
+扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+- **发布时间**：2026-12-24 02:43
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss>
+
+### 3. 秘鲁一周内第二次致命泥石流造成数十人死亡
+
+泥石流发生在与今年有史以来最强烈的厄尔尼诺现象有关的降雨和洪水增加期间。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Dozens killed in second deadly mudslide in Peru in a week
+- **发布时间**：2026-12-23 18:18
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss>
+
+### 4. 联合国称巴基斯坦袭击阿富汗东部至少8名平民丧生 - 美国之音
+
+联合国称巴基斯坦对阿富汗东部的袭击造成至少 8 名平民死亡 美国之音 - 美国之音
+
+- **来源**：VOA
+- **原文标题**：UN says at least 8 civilians killed in Pakistani strike in eastern Afghanistan - VOA
+- **发布时间**：2026-12-24 00:57
+- **原文链接**：<https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTRxb0FMUTMxZ2FhMVhVa0w4RW04ZU5SZDNsR29fWExtRk01WEZQZjJJc0NxelVnTVFEZ2JKcDdVYU42RlM3YWN3MVY4WWI0MmlNeTlQVHJxaEdpd09JTVM5ZmRTSFFLZUxDRXh4QVNVWERtMmxySm5WRXpUazJlaTZzaEZxMHQxRTdEcThoWkVjOXlKdU83Z1BkY2FBODctM1loM3huRWNZNHU2TnNPX2czMGpWa0NY0gG7AUFVX3lxTE9Nb1RGZnIzZmV5R282Y3RMMkZVZ0tyNG5pSFlHRTBud1daQjVtU0VhTENhTGdBVF9LUTRUQVVlSHR1NGhHU0wwU2Nway1EQmdvWkpjTFMwaVpNNklfV0FaLXppc0tHQ0M0dENrT0VtYllLWHU4anpZYXlrU1hPODdOMU5XU3pmTjBOWnprRzlOQjRsMkxCOEpFeXVtajVnTHRyR1ZvaUdaV0FwUHRYRkVHd0M1Sm1OWUQ5dHc?oc=5>
+
+### 5. 自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元
+
+这一里程碑是在《沙丘：第三部分》和《复仇者联盟：世界末日》打破纪录的周末之后实现的。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg)
+
+- **来源**：BBC News
+- **原文标题**：'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
+- **发布时间**：2026-12-23 11:03
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss>
+
+### 6. 美国和中国意外宣布将贸易休战期延长六个月
+
+美国财政部长斯科特·贝森特周三表示，美国和中国同意将正在进行的贸易休战延长六个月。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg)
 
 - **来源**：NBC
-- **原文标题**：How Trump and Eisenkot's wartime partnership could affect relations in the Middle East
-- **发布时间**：2026-12-23 08:13
-- **原文链接**：<https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998>
+- **原文标题**：U.S. and China extend trade truce by 6 months in surprise announcement
+- **发布时间**：2026-12-24 05:03
+- **原文链接**：<https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200>
 
-### 4. 胡塞武装和也门政府在袭击造成17人死亡后相互指责
-
-胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Houthis and Yemen government trade blame after strike kills 17
-- **发布时间**：2026-12-23 01:11
-- **原文链接**：<https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss>
-
-### 5. 美国通过法案禁止预测市场对死亡和战争的押注
-
-在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg)
-
-- **来源**：BBC News
-- **原文标题**：US passes bill to ban prediction market bets on death and war
-- **发布时间**：2026-12-22 10:55
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss>
-
-### 6. 古巴人描述严重缺水时期的生活：“生存的压力持续存在”
-
-哈瓦那——六个月前，埃迪乌米斯·阿罗什公寓的管道干涸了。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg)
-
-- **来源**：NBC
-- **原文标题**：Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’
-- **发布时间**：2026-12-23 04:15
-- **原文链接**：<https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331>
-
-### 7. 在严重的洪水和风暴中，加沙的脑膜炎病例增加了四倍
-
-2026 年，加沙的脑膜炎病例比前一年增加了四倍。据世界卫生组织称，自 10 月中旬以来，已报告至少 570 例疑似脑膜炎病例。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Meningitis-Gaza-ew-238p-4a74ad.jpg)
-
-- **来源**：NBC
-- **原文标题**：Meningitis cases quadruple in Gaza amid intense flooding and storms
-- **发布时间**：2026-12-22 22:00
-- **原文链接**：<https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825>
-
-### 8. - ËdāỌ âm Ōᩩā
+### 7. - ËdāỌ âm Ōᩩā
 
 ËdāỌ âm Ōᩩā
 
 - **来源**：VOA
 - **原文标题**：- صدای آمریکا
-- **发布时间**：2026-12-23 05:53
-- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRnZlZDdoQ3ZWQW1MV0tJNDhDWW1DaWdpVmU3OXRGMTFzTmRBUlhzemxvUFNMMG02bWtjbWZDMy1XYUVyNlg3RkRfZURabmZhZEE?oc=5>
+- **发布时间**：2026-12-24 05:39
+- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTG91NW01T2g5ZE5LVTlIRjJueGZ2cWJFNUFKcFZMNmdOQi1pYmlORURzaHJDelR1SlhlblpobWVWSWRhcTNZSTJVLXhBZzBuVEE?oc=5>
+
+### 8. - 美国之音
+
+VOA - 美国之音英语新闻
+
+- **来源**：VOA
+- **原文标题**：- VOA
+- **发布时间**：2026-12-23 19:35
+- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yWWYyUHBxVXpBbkg5MzFnaGJ6VWh1SDNfaVM0LXVXeGZCUEtxWFhmZmJKakIySS1MNXpkUzdVSG1EME4zelZWeU11Tlcxc1BuM2Vz?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. Surge-RSI：作为培训后研究人员对前沿模型进行基准测试
+### 1. 作为培训后研究人员对前沿模型进行基准测试
 
-arXiv:2612.32598v1 公告类型：新 摘要：前沿实验室现在报告满足其人工智能自我改进和关键领域自动化研发阈值的模型，而模型的后训练就是其中之一
+arXiv:2612.32598v2 公告类型：替换 摘要：前沿实验室现在报告满足其人工智能自我改进或关键领域自动化研发阈值的模型。我们测试了这项工作的一个具体部分：post
 
 - **来源**：arXiv cs.AI
-- **原文标题**：Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers
-- **发布时间**：2026-12-22 13:00
+- **原文标题**：Benchmarking Frontier Models as Post-Training Researchers
+- **发布时间**：2026-12-23 13:00
 - **原文链接**：<https://arxiv.org/abs/2612.32598>
 
-### 2. IMP-act：用于扩展基础设施管理规划的 JAX 加速多代理强化学习基准
+### 2. 认知枢轴点和视觉锚定：揭示和纠正多模态推理模型中的幻觉
 
-arXiv:2612.32677v1 公告类型：交叉 摘要：由于系统级交互的复杂性，基础设施管理规划（IMP）对多智能体强化学习（MARL）提出了重大挑战
+arXiv：2604.10219v3 公告类型：替换摘要：多模态大型推理模型（MLRM）通过测试时间计算扩展在视觉推理方面取得了显着的进步，但长链推理仍然容易发生
 
 - **来源**：arXiv cs.AI
-- **原文标题**：IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning
-- **发布时间**：2026-12-22 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.32677>
+- **原文标题**：Cognitive Pivot Points and Visual Anchoring: Unveiling and Rectifying Hallucinations in Multimodal Reasoning Models
+- **发布时间**：2026-12-23 13:00
+- **原文链接**：<https://arxiv.org/abs/2604.10219>
 
 ### 3. 尝试解决内部安全或安全措施 - 人类联盟博客
 
@@ -149,11 +145,11 @@ Anthropic 的对齐训练干预 Anthropic Alignment 博客
 | 来源 | 窗口内条数 |
 | --- | --- |
 | BBC News | 20 |
-| VOA | 15 |
-| NBC | 3 |
-| OpenAI Research | 52 |
+| VOA | 12 |
+| NBC | 1 |
+| OpenAI Research | 51 |
 | Google DeepMind | 11 |
-| Anthropic | 29 |
-| arXiv cs.AI | 910 |
+| Anthropic | 26 |
+| arXiv cs.AI | 492 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。

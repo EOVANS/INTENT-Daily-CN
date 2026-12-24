@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T11:34:50.144243+08:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:38:50.862790+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "伊朗指责美国对伊拉克发动致命无人机袭击",
-          "title_en": "Iran blames US for deadly drone strike in Iraq",
-          "summary_zh": "美国尚未就周一在伊拉克南部袭击一辆汽车、造成三名伊朗人和一名伊拉克人死亡的指控发表评论。",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-          "published": "2026-12-22T12:47:13+00:00",
-          "score": 18.38
+          "title_zh": "停火前对基辅的致命袭击破坏了房屋和学校",
+          "title_en": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "summary_zh": "BBC 的保罗·亚当斯 (Paul Adams) 在基辅，一枚俄罗斯导弹摧毁了那里的居民楼和附近的一所幼儿园。",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
+          "published": "2026-12-23T14:08:12+00:00",
+          "score": 22.44
         },
         {
           "rank": 2,
           "source": "BBC News",
-          "title_zh": "俄罗斯和乌克兰在首次圣诞节停火前加强对桥梁的袭击",
-          "title_en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "summary_zh": "对桥梁的袭击发生之际，乌克兰表示已经成功发射了新型国产弹道导弹。",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-          "published": "2026-12-22T21:32:03+00:00",
-          "score": 15.25
+          "title_zh": "圣诞节停火临近，俄罗斯空袭乌克兰至少14人死亡",
+          "title_en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "summary_zh": "扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+          "published": "2026-12-23T18:43:15+00:00",
+          "score": 17.13
         },
         {
           "rank": 3,
-          "source": "NBC",
-          "title_zh": "特朗普和艾森科特的战时伙伴关系将如何影响中东关系",
-          "title_en": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
-          "summary_zh": "特朗普总统在以色列总理加迪·艾森科特取代本杰明·内塔尼亚胡后首次会见了后者。 NBC 新闻的马特·布拉德利 (Matt Bradley) 和加勒特·哈克 (Garrett Haake) 讨论了领导人的新伙伴关系将如何影响",
-          "url": "https://www.nbcnews.com/video/how-trump-and-eisenkot-s-wartime-partnership-could-affect-relations-in-the-middle-east-275754053998",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797984786945_now_hallie_mbr_gha_trump_eisenkot_wrap_261222_S3_1920x1080-bd6tiz.jpg",
-          "published": "2026-12-23T00:13:14+00:00",
-          "score": 14.82
+          "source": "BBC News",
+          "title_zh": "秘鲁一周内第二次致命泥石流造成数十人死亡",
+          "title_en": "Dozens killed in second deadly mudslide in Peru in a week",
+          "summary_zh": "泥石流发生在与今年有史以来最强烈的厄尔尼诺现象有关的降雨和洪水增加期间。",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+          "published": "2026-12-23T10:18:51+00:00",
+          "score": 14.28
         },
         {
           "rank": 4,
-          "source": "BBC News",
-          "title_zh": "胡塞武装和也门政府在袭击造成17人死亡后相互指责",
-          "title_en": "Houthis and Yemen government trade blame after strike kills 17",
-          "summary_zh": "胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。",
-          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-          "published": "2026-12-22T17:11:51+00:00",
-          "score": 12.57
+          "source": "VOA",
+          "title_zh": "联合国称巴基斯坦袭击阿富汗东部至少8名平民丧生 - 美国之音",
+          "title_en": "UN says at least 8 civilians killed in Pakistani strike in eastern Afghanistan - VOA",
+          "summary_zh": "联合国称巴基斯坦对阿富汗东部的袭击造成至少 8 名平民死亡 美国之音 - 美国之音",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTRxb0FMUTMxZ2FhMVhVa0w4RW04ZU5SZDNsR29fWExtRk01WEZQZjJJc0NxelVnTVFEZ2JKcDdVYU42RlM3YWN3MVY4WWI0MmlNeTlQVHJxaEdpd09JTVM5ZmRTSFFLZUxDRXh4QVNVWERtMmxySm5WRXpUazJlaTZzaEZxMHQxRTdEcThoWkVjOXlKdU83Z1BkY2FBODctM1loM3huRWNZNHU2TnNPX2czMGpWa0NY0gG7AUFVX3lxTE9Nb1RGZnIzZmV5R282Y3RMMkZVZ0tyNG5pSFlHRTBud1daQjVtU0VhTENhTGdBVF9LUTRUQVVlSHR1NGhHU0wwU2Nway1EQmdvWkpjTFMwaVpNNklfV0FaLXppc0tHQ0M0dENrT0VtYllLWHU4anpZYXlrU1hPODdOMU5XU3pmTjBOWnprRzlOQjRsMkxCOEpFeXVtajVnTHRyR1ZvaUdaV0FwUHRYRkVHd0M1Sm1OWUQ5dHc?oc=5",
+          "image": "",
+          "published": "2026-12-23T16:57:45+00:00",
+          "score": 12.2
         },
         {
           "rank": 5,
           "source": "BBC News",
-          "title_zh": "美国通过法案禁止预测市场对死亡和战争的押注",
-          "title_en": "US passes bill to ban prediction market bets on death and war",
-          "summary_zh": "在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。",
-          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-          "published": "2026-12-22T02:55:57+00:00",
-          "score": 10.97
+          "title_zh": "自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元",
+          "title_en": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "summary_zh": "这一里程碑是在《沙丘：第三部分》和《复仇者联盟：世界末日》打破纪录的周末之后实现的。",
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+          "published": "2026-12-23T03:03:02+00:00",
+          "score": 8.98
         },
         {
           "rank": 6,
           "source": "NBC",
-          "title_zh": "古巴人描述严重缺水时期的生活：“生存的压力持续存在”",
-          "title_en": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
-          "summary_zh": "哈瓦那——六个月前，埃迪乌米斯·阿罗什公寓的管道干涸了。",
-          "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251218-cuba-water-ch-0925-8dd9dd.jpg",
-          "published": "2026-12-22T20:15:00+00:00",
-          "score": 4.33
+          "title_zh": "美国和中国意外宣布将贸易休战期延长六个月",
+          "title_en": "U.S. and China extend trade truce by 6 months in surprise announcement",
+          "summary_zh": "美国财政部长斯科特·贝森特周三表示，美国和中国同意将正在进行的贸易休战延长六个月。",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg",
+          "published": "2026-12-23T21:03:54+00:00",
+          "score": 4.35
         },
         {
           "rank": 7,
-          "source": "NBC",
-          "title_zh": "在严重的洪水和风暴中，加沙的脑膜炎病例增加了四倍",
-          "title_en": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
-          "summary_zh": "2026 年，加沙的脑膜炎病例比前一年增加了四倍。据世界卫生组织称，自 10 月中旬以来，已报告至少 570 例疑似脑膜炎病例。",
-          "url": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261221-Meningitis-Gaza-ew-238p-4a74ad.jpg",
-          "published": "2026-12-22T14:00:41+00:00",
-          "score": 4.09
-        },
-        {
-          "rank": 8,
           "source": "VOA",
           "title_zh": "- ËdāỌ âm Ōᩩā",
           "title_en": "- صدای آمریکا",
           "summary_zh": "ËdāỌ âm Ōᩩā",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRnZlZDdoQ3ZWQW1MV0tJNDhDWW1DaWdpVmU3OXRGMTFzTmRBUlhzemxvUFNMMG02bWtjbWZDMy1XYUVyNlg3RkRfZURabmZhZEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTG91NW01T2g5ZE5LVTlIRjJueGZ2cWJFNUFKcFZMNmdOQi1pYmlORURzaHJDelR1SlhlblpobWVWSWRhcTNZSTJVLXhBZzBuVEE?oc=5",
           "image": "",
-          "published": "2026-12-22T21:53:38+00:00",
-          "score": 3.39
+          "published": "2026-12-23T21:39:10+00:00",
+          "score": 3.38
+        },
+        {
+          "rank": 8,
+          "source": "VOA",
+          "title_zh": "- 美国之音",
+          "title_en": "- VOA",
+          "summary_zh": "VOA - 美国之音英语新闻",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yWWYyUHBxVXpBbkg5MzFnaGJ6VWh1SDNfaVM0LXVXeGZCUEtxWFhmZmJKakIySS1MNXpkUzdVSG1EME4zelZWeU11Tlcxc1BuM2Vz?oc=5",
+          "image": "",
+          "published": "2026-12-23T11:35:21+00:00",
+          "score": 3.0
         }
       ]
     },
@@ -103,24 +103,24 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "Surge-RSI：作为培训后研究人员对前沿模型进行基准测试",
-          "title_en": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
-          "summary_zh": "arXiv:2612.32598v1 公告类型：新 摘要：前沿实验室现在报告满足其人工智能自我改进和关键领域自动化研发阈值的模型，而模型的后训练就是其中之一",
+          "title_zh": "作为培训后研究人员对前沿模型进行基准测试",
+          "title_en": "Benchmarking Frontier Models as Post-Training Researchers",
+          "summary_zh": "arXiv:2612.32598v2 公告类型：替换 摘要：前沿实验室现在报告满足其人工智能自我改进或关键领域自动化研发阈值的模型。我们测试了这项工作的一个具体部分：post",
           "url": "https://arxiv.org/abs/2612.32598",
           "image": "",
-          "published": "2026-12-22T00:00:00-05:00",
-          "score": 23.0
+          "published": "2026-12-23T00:00:00-05:00",
+          "score": 21.3
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "IMP-act：用于扩展基础设施管理规划的 JAX 加速多代理强化学习基准",
-          "title_en": "IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning",
-          "summary_zh": "arXiv:2612.32677v1 公告类型：交叉 摘要：由于系统级交互的复杂性，基础设施管理规划（IMP）对多智能体强化学习（MARL）提出了重大挑战",
-          "url": "https://arxiv.org/abs/2612.32677",
+          "title_zh": "认知枢轴点和视觉锚定：揭示和纠正多模态推理模型中的幻觉",
+          "title_en": "Cognitive Pivot Points and Visual Anchoring: Unveiling and Rectifying Hallucinations in Multimodal Reasoning Models",
+          "summary_zh": "arXiv：2604.10219v3 公告类型：替换摘要：多模态大型推理模型（MLRM）通过测试时间计算扩展在视觉推理方面取得了显着的进步，但长链推理仍然容易发生",
+          "url": "https://arxiv.org/abs/2604.10219",
           "image": "",
-          "published": "2026-12-22T00:00:00-05:00",
-          "score": 21.73
+          "published": "2026-12-23T00:00:00-05:00",
+          "score": 20.87
         },
         {
           "rank": 3,
@@ -131,7 +131,7 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
           "image": "",
           "published": "2026-12-22T17:24:09+00:00",
-          "score": 12.58
+          "score": 11.57
         },
         {
           "rank": 4,
@@ -142,7 +142,7 @@
           "url": "https://openai.com/index/openai-safety-cases-update",
           "image": "",
           "published": "2026-12-22T12:00:00+00:00",
-          "score": 11.85
+          "score": 10.85
         },
         {
           "rank": 5,
@@ -153,18 +153,18 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5",
           "image": "",
           "published": "2026-12-21T17:57:35+00:00",
-          "score": 11.6
+          "score": 10.6
         }
       ]
     }
   ],
   "source_counts": {
     "BBC News": 20,
-    "VOA": 15,
-    "NBC": 3,
-    "OpenAI Research": 52,
+    "VOA": 12,
+    "NBC": 1,
+    "OpenAI Research": 51,
     "Google DeepMind": 11,
-    "Anthropic": 29,
-    "arXiv cs.AI": 910
+    "Anthropic": 26,
+    "arXiv cs.AI": 492
   }
 }

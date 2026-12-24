@@ -1,10 +1,10 @@
 {
-  "started": "2026-12-23T03:34:50+0000",
+  "started": "2026-12-24T03:38:50+0000",
   "feeds": {
     "https://feeds.bbci.co.uk/news/world/rss.xml": {
       "ok": true,
-      "bytes": 23317,
-      "entries": 30
+      "bytes": 21942,
+      "entries": 28
     },
     "https://www.voanews.com/api/zrqoev-qqm": {
       "ok": true,
@@ -18,18 +18,18 @@
     },
     "https://news.google.com/rss/search?q=site:voanews.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 111836,
+      "bytes": 107891,
       "entries": 100
     },
     "https://feeds.nbcnews.com/nbcnews/public/world": {
       "ok": true,
-      "bytes": 72071,
+      "bytes": 70080,
       "entries": 25
     },
     "https://openai.com/news/rss.xml": {
       "ok": true,
-      "bytes": 917489,
-      "entries": 1490
+      "bytes": 918604,
+      "entries": 1492
     },
     "https://deepmind.google/blog/rss.xml": {
       "ok": true,
@@ -46,13 +46,18 @@
     },
     "https://news.google.com/rss/search?q=site:anthropic.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 30268,
-      "entries": 32
+      "bytes": 27480,
+      "entries": 29
     },
     "http://export.arxiv.org/rss/cs.AI": {
       "ok": true,
-      "bytes": 1997346,
-      "entries": 910
+      "bytes": 892,
+      "entries": 0
+    },
+    "https://rss.arxiv.org/rss/cs.AI": {
+      "ok": true,
+      "bytes": 1065695,
+      "entries": 492
     }
   },
   "translate": {
@@ -65,32 +70,32 @@
   "translate_provider": "google-clients5",
   "sources": {
     "BBC News": {
-      "raw": 29,
+      "raw": 28,
       "in_window": 20,
       "from_google": 0,
       "undated": 0,
       "used": 20
     },
     "VOA": {
-      "raw": 15,
-      "in_window": 15,
-      "from_google": 15,
+      "raw": 12,
+      "in_window": 12,
+      "from_google": 12,
       "undated": 0,
-      "used": 15
+      "used": 12
     },
     "NBC": {
       "raw": 25,
-      "in_window": 3,
+      "in_window": 1,
       "from_google": 0,
       "undated": 0,
-      "used": 3
+      "used": 1
     },
     "OpenAI Research": {
-      "raw": 1490,
-      "in_window": 52,
+      "raw": 1492,
+      "in_window": 51,
       "from_google": 0,
       "undated": 0,
-      "used": 52
+      "used": 51
     },
     "Google DeepMind": {
       "raw": 100,
@@ -100,20 +105,20 @@
       "used": 11
     },
     "Anthropic": {
-      "raw": 29,
-      "in_window": 29,
-      "from_google": 30,
+      "raw": 26,
+      "in_window": 26,
+      "from_google": 27,
       "undated": 0,
-      "used": 29
+      "used": 26
     },
     "arXiv cs.AI": {
-      "raw": 910,
-      "in_window": 910,
+      "raw": 492,
+      "in_window": 492,
       "from_google": 0,
       "undated": 0,
-      "used": 910
+      "used": 492
     }
   },
   "error": null,
-  "finished": "2026-12-23T03:35:12+0000"
+  "finished": "2026-12-24T03:39:07+0000"
 }
