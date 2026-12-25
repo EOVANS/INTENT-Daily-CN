@@ -1,115 +1,115 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-24（北京时间）｜**生成**：11:38｜每日 07:35 自动更新
+> **日期**：2026-12-25（北京时间）｜**生成**：11:19｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 停火前对基辅的致命袭击破坏了房屋和学校
+### 1. 巴基斯坦葬礼上发生自杀式爆炸事件 至少19人死亡
 
-BBC 的保罗·亚当斯 (Paul Adams) 在基辅，一枚俄罗斯导弹摧毁了那里的居民楼和附近的一所幼儿园。
+当地媒体报道称，开伯尔-普赫图赫瓦省爆炸造成的死亡人数可能会进一步上升。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Deadly strike on Kyiv damages homes and school ahead of ceasefire
-- **发布时间**：2026-12-23 22:08
-- **原文链接**：<https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss>
-
-### 2. 圣诞节停火临近，俄罗斯空袭乌克兰至少14人死亡
-
-扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
-- **发布时间**：2026-12-24 02:43
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：At least 19 people killed in suicide bombing at Pakistan funeral
+- **发布时间**：2026-12-24 23:31
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss>
 
-### 3. 秘鲁一周内第二次致命泥石流造成数十人死亡
+### 2. 津巴布韦著名反制裁活动人士在南非被枪杀
 
-泥石流发生在与今年有史以来最强烈的厄尔尼诺现象有关的降雨和洪水增加期间。
+这位 40 岁的人发起了反对制裁的活动，尽管他最近对津巴布韦总统的批评更为严厉。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg)
-
-- **来源**：BBC News
-- **原文标题**：Dozens killed in second deadly mudslide in Peru in a week
-- **发布时间**：2026-12-23 18:18
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss>
-
-### 4. 联合国称巴基斯坦袭击阿富汗东部至少8名平民丧生 - 美国之音
-
-联合国称巴基斯坦对阿富汗东部的袭击造成至少 8 名平民死亡 美国之音 - 美国之音
-
-- **来源**：VOA
-- **原文标题**：UN says at least 8 civilians killed in Pakistani strike in eastern Afghanistan - VOA
-- **发布时间**：2026-12-24 00:57
-- **原文链接**：<https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNTRxb0FMUTMxZ2FhMVhVa0w4RW04ZU5SZDNsR29fWExtRk01WEZQZjJJc0NxelVnTVFEZ2JKcDdVYU42RlM3YWN3MVY4WWI0MmlNeTlQVHJxaEdpd09JTVM5ZmRTSFFLZUxDRXh4QVNVWERtMmxySm5WRXpUazJlaTZzaEZxMHQxRTdEcThoWkVjOXlKdU83Z1BkY2FBODctM1loM3huRWNZNHU2TnNPX2czMGpWa0NY0gG7AUFVX3lxTE9Nb1RGZnIzZmV5R282Y3RMMkZVZ0tyNG5pSFlHRTBud1daQjVtU0VhTENhTGdBVF9LUTRUQVVlSHR1NGhHU0wwU2Nway1EQmdvWkpjTFMwaVpNNklfV0FaLXppc0tHQ0M0dENrT0VtYllLWHU4anpZYXlrU1hPODdOMU5XU3pmTjBOWnprRzlOQjRsMkxCOEpFeXVtajVnTHRyR1ZvaUdaV0FwUHRYRkVHd0M1Sm1OWUQ5dHc?oc=5>
-
-### 5. 自大流行以来，《黄昏》使好莱坞票房首次突破 100 亿美元
-
-这一里程碑是在《沙丘：第三部分》和《复仇者联盟：世界末日》打破纪录的周末之后实现的。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png)
 
 - **来源**：BBC News
-- **原文标题**：'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
-- **发布时间**：2026-12-23 11:03
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Prominent Zimbabwean anti-sanctions activist shot dead in South Africa
+- **发布时间**：2026-12-24 20:35
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss>
 
-### 6. 美国和中国意外宣布将贸易休战期延长六个月
+### 3. “沉默让我们害怕”：停火给乌克兰人带来不安的圣诞节平静
 
-美国财政部长斯科特·贝森特周三表示，美国和中国同意将正在进行的贸易休战延长六个月。
+一个家庭告诉 BBC 的保罗·亚当斯，圣诞休战并没有给饱受战争困扰的苏梅市带来多少喘息的机会。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-xi-trump-rs-3c090e.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg)
+
+- **来源**：BBC News
+- **原文标题**：'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians
+- **发布时间**：2026-12-25 03:53
+- **原文链接**：<https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss>
+
+### 4. 联合国警告冬季条件恶劣，以色列新政府领导下加沙死亡人数上升
+
+巴勒斯坦卫生部表示，自以色列新任总理加迪·艾森科特上台以来，截至周四，加沙的死亡人数增加了六人。
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg)
 
 - **来源**：NBC
-- **原文标题**：U.S. and China extend trade truce by 6 months in surprise announcement
-- **发布时间**：2026-12-24 05:03
-- **原文链接**：<https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200>
+- **原文标题**：Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions
+- **发布时间**：2026-12-24 22:40
+- **原文链接**：<https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267>
 
-### 7. - ËdāỌ âm Ōᩩā
+### 5. 平安夜风暴给美国带来航班混乱和洪水警告
+
+除了旅行中断外，美国和加拿大沿海地区（包括康涅狄格州部分地区）也发布了洪水警告。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Christmas Eve storm bring flight chaos and flood warnings to US
+- **发布时间**：2026-12-25 09:21
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss>
+
+### 6. - ËdāỌ âm Ōᩩā
 
 ËdāỌ âm Ōᩩā
 
 - **来源**：VOA
 - **原文标题**：- صدای آمریکا
-- **发布时间**：2026-12-24 05:39
-- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTG91NW01T2g5ZE5LVTlIRjJueGZ2cWJFNUFKcFZMNmdOQi1pYmlORURzaHJDelR1SlhlblpobWVWSWRhcTNZSTJVLXhBZzBuVEE?oc=5>
+- **发布时间**：2026-12-25 04:39
+- **原文链接**：<https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uVWVVdlJYMlR6enN0VGhuRUhYcThEWGhfMHBMdTBoYlkteWZhNUJDRUNrcnBUakc2RTd4OVM5ZWNteVVZQVUwd09lbUhJV0pMWGc?oc=5>
 
-### 8. - 美国之音
+### 7. 乌克兰语和意第绪语：美国三重奏用两种语言演唱 - 美国之音
 
-VOA - 美国之音英语新闻
+乌克兰语和意第绪语：美国三人组合用两种语言演唱 VOA - 美国之音
 
 - **来源**：VOA
-- **原文标题**：- VOA
-- **发布时间**：2026-12-23 19:35
-- **原文链接**：<https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yWWYyUHBxVXpBbkg5MzFnaGJ6VWh1SDNfaVM0LXVXeGZCUEtxWFhmZmJKakIySS1MNXpkUzdVSG1EME4zelZWeU11Tlcxc1BuM2Vz?oc=5>
+- **原文标题**：Ukrainian and Yiddish: American Trio Sings in Two Languages - VOA
+- **发布时间**：2026-12-25 02:06
+- **原文链接**：<https://news.google.com/rss/articles/CBMingFBVV95cUxPUDZOYVFSLXFJcjJxVmUzdEtWMW9UbDY0YjRBX2R3LXo3SW9JUUM4THlkQjd3SGZoTFdqVjM5NU1SU0tVb0oxeGVyY3RfejFGRnFLNnhieFhyMVc0MGxWSmlLWmtMX256eHJiT1M4RkxXMlJSdFhjLUYzRjZ6eGV0ZjA2QUxlOHMzbmE3cWJVbkxDcmNHQU9HajFDX1VzQdIBoAFBVV95cUxNZGd5Y2NlSlkxUmxucWlpQm9RVmNIZm5jbGR6ZFhOeURYZnFaLWFoVnJnM3psNktUSDFaU0VNdS04THg3eUlIUHd6T051dkRpT3djYlMwaUlmV2F4MTZCMTlhZ0xMTFo4NWZyNnc4bmlEaldkaWVpTkgyeHVDdEZkcEpMNlgzeV9feFhKbE52ZjhISVdmazVyU081RUhsVlpO?oc=5>
+
+### 8. 25个法律、人权组织要求立即无条件释放伊朗律师阿米尔萨拉尔·达沃迪 - 美国之音
+
+25 个合法人权组织要求立即无条件释放伊朗律师阿米尔萨拉尔·达沃迪（VOA） - 美国之音
+
+- **来源**：VOA
+- **原文标题**：25 legal, human rights groups demand immediate, unconditional release of Iranian lawyer Amirsalar Davoudi - VOA
+- **发布时间**：2026-12-24 22:30
+- **原文链接**：<https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qZ1F4WUNmdDVhNEd3a1ZlY1pFeTdRMHNaaEZVQ0dFMktNS29JTXBDMmo1QzdYR1k5YldFb1psT0ZNR3hkSW9oYWJsS2RGSTDSAVJBVV95cUxNeFpiSHhBb0tLTjFXZkRwMDlwRWVXbk9ScG1zMVBYeU9uaU5QRnVmcm9zaFdwQzdNNzBiM0hQdjhuT1htTm1BSVpueUs4eDZEMVRB?oc=5>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. 作为培训后研究人员对前沿模型进行基准测试
+### 1. Darwin-27B：用于科学推理和研究工作流程的特定领域后训练模型
 
-arXiv:2612.32598v2 公告类型：替换 摘要：前沿实验室现在报告满足其人工智能自我改进或关键领域自动化研发阈值的模型。我们测试了这项工作的一个具体部分：post
-
-- **来源**：arXiv cs.AI
-- **原文标题**：Benchmarking Frontier Models as Post-Training Researchers
-- **发布时间**：2026-12-23 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.32598>
-
-### 2. 认知枢轴点和视觉锚定：揭示和纠正多模态推理模型中的幻觉
-
-arXiv：2604.10219v3 公告类型：替换摘要：多模态大型推理模型（MLRM）通过测试时间计算扩展在视觉推理方面取得了显着的进步，但长链推理仍然容易发生
+arXiv:2612.38231v1 公告类型：新 摘要：Darwin-27B 是一个闭源的 27B 参数模型，通过持续预训练（CPT）和监督微调（SFT）改编自 Qwen3.8-27B。它的目标是科学知识
 
 - **来源**：arXiv cs.AI
-- **原文标题**：Cognitive Pivot Points and Visual Anchoring: Unveiling and Rectifying Hallucinations in Multimodal Reasoning Models
-- **发布时间**：2026-12-23 13:00
-- **原文链接**：<https://arxiv.org/abs/2604.10219>
+- **原文标题**：Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows
+- **发布时间**：2026-12-24 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.38231>
+
+### 2. 安全是辨别，而不是拒绝：教大型推理模型在行动之前进行判断
+
+arXiv:2612.38635v1 公告类型：cross 摘要：对齐的大型推理模型在有害基准上实现了高安全性，但严重过度拒绝敏感的良性请求。在评估的 DeepSeek-R1-Distill 检查点中
+
+- **来源**：arXiv cs.AI
+- **原文标题**：Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act
+- **发布时间**：2026-12-24 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.38635>
 
 ### 3. 尝试解决内部安全或安全措施 - 人类联盟博客
 
@@ -145,11 +145,11 @@ Anthropic 的对齐训练干预 Anthropic Alignment 博客
 | 来源 | 窗口内条数 |
 | --- | --- |
 | BBC News | 20 |
-| VOA | 12 |
+| VOA | 6 |
 | NBC | 1 |
-| OpenAI Research | 51 |
-| Google DeepMind | 11 |
-| Anthropic | 26 |
-| arXiv cs.AI | 492 |
+| OpenAI Research | 47 |
+| Google DeepMind | 3 |
+| Anthropic | 24 |
+| arXiv cs.AI | 453 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
