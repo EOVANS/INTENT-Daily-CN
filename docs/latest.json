@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:18:09.160114+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:47:01.093601+08:00",
   "rss": "https://eovans.github.io/INTENT-Daily-CN/feed.xml",
   "markdown": "https://eovans.github.io/INTENT-Daily-CN/latest.md",
   "blocks": [
@@ -10,90 +10,90 @@
         {
           "rank": 1,
           "source": "BBC News",
-          "title_zh": "圣诞节停火到期后俄罗斯对基辅发动导弹袭击",
-          "title_en": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-          "summary_zh": "基辅市长维塔利·克里琴科报告了该市发生爆炸事件，敦促居民避难。",
+          "title_zh": "泽连斯基警告俄罗斯在下次停火前可能发动“大规模”袭击",
+          "title_en": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "summary_zh": "他发出警告之前，基辅发生了一起袭击事件，造成 1 人死亡、13 人受伤，扎波罗热和敖德萨也有袭击报告。",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-          "published": "2026-12-26T02:03:46+00:00",
-          "score": 18.45
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+          "published": "2026-12-26T13:05:14+00:00",
+          "score": 23.93
         },
         {
           "rank": 2,
-          "source": "BBC News",
-          "title_zh": "中国警告美国芯片法可能导致全球经济混乱",
-          "title_en": "China warns of global economic chaos over US chip law",
-          "summary_zh": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-          "published": "2026-12-25T14:01:20+00:00",
-          "score": 12.95
+          "source": "NBC",
+          "title_zh": "圣诞停火到期后俄罗斯空袭乌克兰",
+          "title_en": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "summary_zh": "周五晚间 48 小时停火结束后，俄罗斯无人机和导弹袭击了乌克兰，引发全国各地发出紧急警告。",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261226-russian-strike-ch-0800-49b02a.jpg",
+          "published": "2026-12-26T11:17:02+00:00",
+          "score": 20.67
         },
         {
           "rank": 3,
-          "source": "NBC",
-          "title_zh": "“为什么会是俄罗斯？”：特朗普质疑塞尔维亚致命爆炸的原因",
-          "title_en": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-          "summary_zh": "在有报道称美国和盟国情报机构已发现证据后，唐纳德·特朗普总统对有关俄罗斯本月在塞尔维亚一家炸药厂发生大规模致命爆炸的说法提出质疑。",
-          "url": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261214-gif-serbia-mb-1601-fd92cc.gif",
-          "published": "2026-12-25T13:59:48+00:00",
-          "score": 11.3
+          "source": "BBC News",
+          "title_zh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空",
+          "title_en": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary_zh": "芬兰国防部长表示，该国严肃对待“涉嫌侵犯领土行为”，并已展开调查。",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+          "published": "2026-12-26T16:48:08+00:00",
+          "score": 14.58
         },
         {
           "rank": 4,
-          "source": "BBC News",
-          "title_zh": "南非影响者 Sbahle Mpisane，33 岁，被发现死于约翰内斯堡",
-          "title_en": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "summary_zh": "警方称，健身影响者兼真人秀明星姆皮萨内被刺伤。",
-          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-          "published": "2026-12-25T19:26:38+00:00",
-          "score": 9.67
+          "source": "NBC",
+          "title_zh": "特朗普考虑采取军事行动时，美国军舰在古巴附近被发现",
+          "title_en": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "summary_zh": "随着美国军方在该地区进行一系列海上和两栖演习，一段美国军舰在古巴海岸附近的视频出现。",
+          "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
+          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+          "published": "2026-12-26T16:37:42+00:00",
+          "score": 13.22
         },
         {
           "rank": 5,
-          "source": "NBC",
-          "title_zh": "市长称圣诞节停火结束后俄罗斯袭击乌克兰",
-          "title_en": "Russia attacks Ukraine after Christmas ceasefire ends, mayor says",
-          "summary_zh": "俄罗斯和乌克兰之间的圣诞节停火协议在周五晚上到期之前基本得以维持，尽管没有迹象表明会延长。",
-          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg",
-          "published": "2026-12-25T11:20:31+00:00",
-          "score": 8.5
+          "source": "BBC News",
+          "title_zh": "厄瓜多尔发生致命山体滑坡后，救援人员搜寻幸存者",
+          "title_en": "Rescuers search for survivors after deadly Ecuador landslides",
+          "summary_zh": "埃斯梅拉达斯省政府表示，暴雨引发的山体滑坡已造成至少 17 人死亡。",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+          "published": "2026-12-26T03:50:18+00:00",
+          "score": 11.54
         },
         {
           "rank": 6,
           "source": "BBC News",
-          "title_zh": "为什么美国和古巴之间现在关系紧张？",
-          "title_en": "Why are tensions high between the US and Cuba right now?",
-          "summary_zh": "一系列经济制裁和特朗普不断升级的军事行动威胁将与古巴的紧张关系推向新高度。",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-          "published": "2026-12-25T14:55:53+00:00",
-          "score": 7.98
+          "title_zh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
+          "title_en": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "summary_zh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+          "published": "2026-12-27T00:40:13+00:00",
+          "score": 10.91
         },
         {
           "rank": 7,
-          "source": "NBC",
-          "title_zh": "查尔斯国王在圣诞致辞中呼吁人工智能发展中的人性",
-          "title_en": "King Charles calls for humanity amid the growth of AI in Christmas message",
-          "summary_zh": "查理三世国王首次从私人官邸向英国和英联邦发表一年一度的圣诞致辞，呼吁面对快速的技术进步，展现“无私的人性”。",
-          "url": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/king-charles-wide-j3u2h1.jpg",
-          "published": "2026-12-25T20:06:18+00:00",
-          "score": 4.33
+          "source": "VOA",
+          "title_zh": "- ËdāỌ âm Ōᩩā",
+          "title_en": "- صدای آمریکا",
+          "summary_zh": "ËdāỌ âm Ōᩩā",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yejlYanQ3M1hIaGoxcWxjTHJ5Zk45cWhiSUVnZzFMUkJSSWVEX3ZQVnc0aklYRHRjYlRlLTdxb3lmTWRITXdfR2htbHl5VlhuTlE?oc=5",
+          "image": "",
+          "published": "2026-12-26T20:34:40+00:00",
+          "score": 3.37
         },
         {
           "rank": 8,
-          "source": "NBC",
-          "title_zh": "查尔斯国王首次在家中发表圣诞致辞",
-          "title_en": "King Charles delivers Christmas message from his home for the first time",
-          "summary_zh": "查理三世国王首次从私人官邸向英国和英联邦发表一年一度的圣诞致辞，呼吁面对快速的技术进步，展现“无私的人性”。",
-          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
-          "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg",
-          "published": "2026-12-25T15:01:40+00:00",
-          "score": 4.14
+          "source": "VOA",
+          "title_zh": "五角大楼官员对美国之音表示：古巴附近的军事行动是“例行公事” - 美国之音",
+          "title_en": "Pentagon official to VOA: Military movements near Cuba ‘routine’ - VOA",
+          "summary_zh": "五角大楼官员对美国之音表示：古巴附近的军事行动是“例行公事” 美国之音 - 美国之音",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9WcWR1blhxSllLYjJVTVY0UHVoSFhUaVQ3aDBiMXhxc1FaM3AwNm84V0VVLUhfVGdIa1htYW9QdzVBdkpJYXM0bWp6VEVnR3JwalFXYnBvUXZXblp0WUFTbUpjYUM4VDdqVEdKS09qYXJBNEZBSWJMRVJheWEwdDRLSGNUdFVXTnE2SmhjU3llVk5mTjE4T1dCYUJUMUFLV0HSAaQBQVVfeXFMTXB4VGtsRE55czI0MmRXZTNORFllcENfcmdfQTV3VWp3MmRSS0RZTVFpX0Rjb1BrcDNrSEc1R0hHeGNuUFBRQmRRYU5naHp6ZkNxX2lGQmdGMFAyWEpxV1lJM1RKRW5QakNDVFZQT1dvd2o0RnZJNXpBX2FqbGJsN2tJaDFFUU5VZ1AxeTBmOTNxUVBaaHgtNTJjdEM4TF96Y3Y1cE0?oc=5",
+          "image": "",
+          "published": "2026-12-26T18:21:29+00:00",
+          "score": 3.28
         }
       ]
     },
@@ -103,38 +103,27 @@
         {
           "rank": 1,
           "source": "arXiv cs.AI",
-          "title_zh": "Darwin-27B：用于科学推理和研究工作流程的特定领域后训练模型",
-          "title_en": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
-          "summary_zh": "arXiv:2612.38231v1 公告类型：新 摘要：Darwin-27B 是一个闭源的 27B 参数模型，通过持续预训练（CPT）和监督微调（SFT）改编自 Qwen3.8-27B。它的目标是科学知识",
-          "url": "https://arxiv.org/abs/2612.38231",
+          "title_zh": "Sci-MMR：多模式代理中多步骤循证科学推理的基准测试",
+          "title_en": "Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents",
+          "summary_zh": "arXiv:2609.11243v3 公告类型：替换 摘要：人们越来越期望自主研究机构能够搜索文献、分析实验证据并生成科学假设。这些能力需要",
+          "url": "https://arxiv.org/abs/2609.11243",
           "image": "",
-          "published": "2026-12-25T00:00:00-05:00",
-          "score": 23.44
+          "published": "2026-12-26T00:00:00-05:00",
+          "score": 20.48
         },
         {
           "rank": 2,
           "source": "arXiv cs.AI",
-          "title_zh": "安全是辨别，而不是拒绝：教大型推理模型在行动之前进行判断",
-          "title_en": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
-          "summary_zh": "arXiv:2612.38635v1 公告类型：cross 摘要：对齐的大型推理模型在有害基准上实现了高安全性，但严重过度拒绝敏感的良性请求。在评估的 DeepSeek-R1-Distill 检查点中",
-          "url": "https://arxiv.org/abs/2612.38635",
+          "title_zh": "CADFlow：通过专业 CAD 工作流程评估多模式代理的生产力任务",
+          "title_en": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+          "summary_zh": "arXiv:2612.41332v1 公告类型：交叉 摘要：多模态大型语言模型越来越多地部署为专业工作的代理，因此评估其能力的进步是否能够转化为至关重要",
+          "url": "https://arxiv.org/abs/2612.41332",
           "image": "",
-          "published": "2026-12-25T00:00:00-05:00",
-          "score": 20.04
+          "published": "2026-12-26T00:00:00-05:00",
+          "score": 19.2
         },
         {
           "rank": 3,
-          "source": "Anthropic",
-          "title_zh": "尝试解决内部安全或安全措施 - 人类联盟博客",
-          "title_en": "Trying to work around internal security or safety measures - Anthropic Alignment Blog",
-          "summary_zh": "尝试解决内部安全或安全措施 人类联盟博客",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
-          "image": "",
-          "published": "2026-12-22T17:24:09+00:00",
-          "score": 9.59
-        },
-        {
-          "rank": 4,
           "source": "OpenAI Research",
           "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
           "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -145,7 +134,7 @@
           "score": 9.0
         },
         {
-          "rank": 5,
+          "rank": 4,
           "source": "Anthropic",
           "title_zh": "Anthropic 的对齐训练干预措施 - Anthropic Alignment 博客",
           "title_en": "Anthropic’s alignment training interventions - Anthropic Alignment Blog",
@@ -154,17 +143,28 @@
           "image": "",
           "published": "2026-12-21T17:57:35+00:00",
           "score": 9.0
+        },
+        {
+          "rank": 5,
+          "source": "Anthropic",
+          "title_zh": "尝试解决内部安全或安全措施 - 人类联盟博客",
+          "title_en": "Trying to work around internal security or safety measures - Anthropic Alignment Blog",
+          "summary_zh": "尝试解决内部安全或安全措施 人类联盟博客",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+          "image": "",
+          "published": "2026-12-22T17:24:09+00:00",
+          "score": 9.0
         }
       ]
     }
   ],
   "source_counts": {
-    "BBC News": 7,
-    "VOA": 10,
-    "NBC": 4,
-    "OpenAI Research": 46,
+    "BBC News": 18,
+    "VOA": 8,
+    "NBC": 3,
+    "OpenAI Research": 45,
     "Google DeepMind": 11,
     "Anthropic": 22,
-    "arXiv cs.AI": 453
+    "arXiv cs.AI": 401
   }
 }

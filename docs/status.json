@@ -1,10 +1,10 @@
 {
-  "started": "2026-12-26T03:18:09+0000",
+  "started": "2026-12-27T02:47:01+0000",
   "feeds": {
     "https://feeds.bbci.co.uk/news/world/rss.xml": {
       "ok": true,
-      "bytes": 18040,
-      "entries": 23
+      "bytes": 23921,
+      "entries": 31
     },
     "https://www.voanews.com/api/zrqoev-qqm": {
       "ok": true,
@@ -18,12 +18,12 @@
     },
     "https://news.google.com/rss/search?q=site:voanews.com+when:7d&hl=en-US&gl=US&ceid=US:en": {
       "ok": true,
-      "bytes": 102884,
+      "bytes": 107080,
       "entries": 100
     },
     "https://feeds.nbcnews.com/nbcnews/public/world": {
       "ok": true,
-      "bytes": 67401,
+      "bytes": 64317,
       "entries": 25
     },
     "https://openai.com/news/rss.xml": {
@@ -32,6 +32,11 @@
       "entries": 1492
     },
     "https://deepmind.google/blog/rss.xml": {
+      "ok": true,
+      "bytes": 16422,
+      "xml_error": "not well-formed (invalid token): line 1, column 0"
+    },
+    "https://deepmind.com/blog/feed/basic": {
       "ok": true,
       "bytes": 62141,
       "entries": 100
@@ -51,13 +56,13 @@
     },
     "http://export.arxiv.org/rss/cs.AI": {
       "ok": true,
-      "bytes": 980964,
-      "entries": 453
+      "bytes": 870810,
+      "entries": 401
     }
   },
   "translate": {
     "google-clients5": {
-      "ok": 25,
+      "ok": 26,
       "fail": 0,
       "last_error": ""
     }
@@ -65,32 +70,32 @@
   "translate_provider": "google-clients5",
   "sources": {
     "BBC News": {
-      "raw": 23,
-      "in_window": 7,
+      "raw": 29,
+      "in_window": 18,
       "from_google": 0,
       "undated": 0,
-      "used": 7
+      "used": 18
     },
     "VOA": {
-      "raw": 10,
-      "in_window": 10,
-      "from_google": 10,
+      "raw": 8,
+      "in_window": 8,
+      "from_google": 8,
       "undated": 0,
-      "used": 10
+      "used": 8
     },
     "NBC": {
       "raw": 25,
-      "in_window": 4,
+      "in_window": 3,
       "from_google": 0,
       "undated": 0,
-      "used": 4
+      "used": 3
     },
     "OpenAI Research": {
       "raw": 1492,
-      "in_window": 46,
+      "in_window": 45,
       "from_google": 0,
       "undated": 0,
-      "used": 46
+      "used": 45
     },
     "Google DeepMind": {
       "raw": 100,
@@ -107,13 +112,13 @@
       "used": 22
     },
     "arXiv cs.AI": {
-      "raw": 453,
-      "in_window": 453,
+      "raw": 401,
+      "in_window": 401,
       "from_google": 0,
       "undated": 0,
-      "used": 453
+      "used": 401
     }
   },
   "error": null,
-  "finished": "2026-12-26T03:18:23+0000"
+  "finished": "2026-12-27T02:47:17+0000"
 }
