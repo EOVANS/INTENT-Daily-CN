@@ -1,119 +1,121 @@
 # INTENT Daily CN · 每日新闻
 
-> **日期**：2026-12-30（北京时间）｜**生成**：11:41｜每日 07:35 自动更新
+> **日期**：2026-12-31（北京时间）｜**生成**：11:50｜每日 07:35 自动更新
 > **RSS 订阅**：<https://eovans.github.io/INTENT-Daily-CN/feed.xml>
 
 ## 一、国际要闻（BBC / VOA / NBC）
 
 *过去 24 小时全球 Breaking News，按重要性降序。*
 
-### 1. 芬兰总统告诉BBC普京如何为击落俄罗斯导弹道歉
+### 1. 被困古巴的美国夫妇表示古巴人希望有“更美好的明天”
 
-亚历山大·斯塔布表示，弗拉基米尔·普京发表这样的道歉“相当罕见”。
+伊丽莎白·蒂内贝克尔 (Elisabe Tjnebeker) 和特雷·奥尼尔 (Trey O'Neal) 正在古巴度假，美国对古巴发动罢工，导致他们回国的航班延误。 NBC 新闻的加迪·施瓦茨 (Gadi Schwartz) 向这对夫妇讲述了他们的经历
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg)
 
-- **来源**：BBC News
-- **原文标题**：Finland's president tells BBC how Putin apologised for downed Russian missile
-- **发布时间**：2026-12-30 00:44
-- **原文链接**：<https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss>
+- **来源**：NBC
+- **原文标题**：American couple stuck in Cuba says Cubans have hope for 'better tomorrow'
+- **发布时间**：2026-12-31 10:45
+- **原文链接**：<https://www.nbcnews.com/video/american-couple-stuck-in-cuba-after-u-s-strikes-276125765721>
 
-### 2. 加州锡克教寺庙发生枪击事件，造成一死五伤
+### 2. 乌克兰与俄罗斯第二次48小时停火生效
 
-警方表示，周日的事件似乎是孤立的，目前没有任何迹象表明锡克教社区是故意针对的。
+双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。
 
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg)
-
-- **来源**：BBC News
-- **原文标题**：One dead and five injured after California Sikh temple shooting
-- **发布时间**：2026-12-29 22:27
-- **原文链接**：<https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss>
-
-### 3. 尼日利亚机场附近坠机事故 乌克兰飞行员四人丧生
-
-当局称，周一飞机坠毁后，一名幸存者被救出。
-
-![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg)
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg)
 
 - **来源**：BBC News
-- **原文标题**：Ukrainian pilot among four killed in plane crash near Nigerian airport
-- **发布时间**：2026-12-29 21:52
-- **原文链接**：<https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss>
+- **原文标题**：Second 48-hour ceasefire between Ukraine and Russia takes effect
+- **发布时间**：2026-12-31 05:03
+- **原文链接**：<https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss>
 
-### 4. “Rig and die”：尼日利亚备受争议的打击选民欺诈运动
+### 3. 德国建筑倒塌造成八人死亡 居民接受调查
+
+遇难者中有一名七岁女孩。警方表示，他们正在调查事件发生前大楼内似乎有发光的录像。
+
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg)
+
+- **来源**：BBC News
+- **原文标题**：Resident investigated after eight killed in German building collapse
+- **发布时间**：2026-12-30 19:30
+- **原文链接**：<https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss>
+
+### 4. “Rig and die”：尼日利亚颇具争议的反对选民欺诈的社交媒体口号
 
 旨在警告可能存在的舞弊行为的口号可能会被解读为威胁。
 
 ![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6da3/live/c9bdccd0-03c0-11f2-b462-6bbda1ac84cb.png)
 
 - **来源**：BBC News
-- **原文标题**：'Rig and die': Nigeria's controversial campaign against voter fraud
+- **原文标题**：'Rig and die': Nigeria's controversial social media slogan against voter fraud
 - **发布时间**：2026-12-30 11:31
 - **原文链接**：<https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss>
 
-### 5. 菲德尔·卡斯特罗流亡女儿敦促古巴政权接受失败并在美国袭击后进行谈判 - 美国之音
+### 5. 分析：古巴袭击后万斯和卢比奥在 2028 年选举中走钢丝
 
-菲德尔·卡斯特罗流亡女儿敦促古巴政权接受失败并在美国袭击后进行谈判 美国之音 - 美国之音
+两位潜在的总统候选人必须在特朗普的遗产定义野心与沮丧的共和党基础之间取得平衡。
 
-- **来源**：VOA
-- **原文标题**：Fidel Castro's exiled daughter urges Cuban regime to accept defeat, negotiate after US strike - VOA
-- **发布时间**：2026-12-30 04:28
-- **原文链接**：<https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUs0UmVWU25jb0hMZGttR3dKZi1uRU1OTEY5em9STWQ5NzhPTUNSYk9aX3V1RGc5VUhTTkFvVElfLVRIUDdFNzcybHRiOFl2NFJmVGFuLVRtUEtPT2VQV3FTQ2ZPUzJ1dThmUnNzTlFyeEZFV0VYN3pZeDZMVld2dzN1R1hibEs0YVlGLUE4YlZzVHJJNF8tRFliVXdSb1hUZTk4cDczRElqMkZXeTRSZnlQTjZocy1ObktZUjl2RzFjai1nSnU1Ykxn0gHMAUFVX3lxTE1IQ3ZZSTNDeTdhNlRLeFl0WHhxWmZKN3Qya1JmanBjSUZPUmFtYzFfdU9CVEFiYTg1aW1PQmFZY21XNzFjSDFBN3lndE5WWWJqYl9wRHBsTFNpZmJXd1c5b2w3QUR3SWYtdDlRNXRlZjhDQTRLWVBjZXhfNE12SjNqRDdwWkdzWkJmZzB4aTNCTkpGX2NrSGY3cnE3dDN0enpENlhHd05FWnlJVzJNbGJBbmFVelNnVTZRSklNdFowZ3p0bXh2ZDc4azdPeA?oc=5>
+![BBC News](https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg)
 
-### 6. 特朗普表示政府希望有一个“自由的古巴”
+- **来源**：BBC News
+- **原文标题**：Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+- **发布时间**：2026-12-31 02:49
+- **原文链接**：<https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss>
+
+### 6. 古巴局势高度紧张，一些美国人不确定何时回家
+
+一些在古巴的美国人仍然不确定他们何时能够回家，美国国务院官员表示，往返该国的一些商业航班已经恢复。今晚我们将更多地了解为什么 Pre
+
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798675051490_nn_mal_cuba_americans_20261230_S3_1920x1080-c29pol.jpg)
+
+- **来源**：NBC
+- **原文标题**：Tensions high in Cuba with some Americans unsure when they’ll get home
+- **发布时间**：2026-12-31 07:57
+- **原文链接**：<https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559>
+
+### 7. 特朗普表示政府希望有一个“自由的古巴”
 
 NBC 新闻的莫妮卡·阿尔芭报道了唐纳德·特朗普总统在与美洲之盾领导人会面时对媒体提问的回应，包括总统对古巴的评论以及对古巴问题的回应。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798597751837_now_brk_mal_trump_shield_comments_261229_S3_1920x1080-bun2yd.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Trump-26364062565780-AP-e3b8na.jpg)
 
 - **来源**：NBC
 - **原文标题**：Trump says administration wants a ‘free Cuba’
 - **发布时间**：2026-12-30 10:29
 - **原文链接**：<https://www.nbcnews.com/now/video/trump-says-administration-wants-a-free-cuba-276067397524>
 
-### 7. 特朗普称古巴的武器可能来自伊朗
+### 8. 俄罗斯在假期休战前打击乌克兰，大规模囚犯交换开始
 
-特朗普总统在美洲之盾领导人会议上发表讲话时表示，古巴本可以从伊朗获得“非常强大”的武器。此前，昨天有迹象表明古巴正在由其他国家武装起来。
+在美国斡旋的停火和大规模囚犯交换开始之前，俄罗斯在乌克兰各地发动了一波又一波的袭击，数十名矿工被困地下。
 
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798596699752_f_mo_la_trump_cuba_weapons_iran_261229_S3_1920x1080-183ggc.jpg)
-
-- **来源**：NBC
-- **原文标题**：Trump says weapons in Cuba could have come from Iran
-- **发布时间**：2026-12-30 10:11
-- **原文链接**：<https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671>
-
-### 8. 特别报道：特朗普称古巴可能从伊朗获得武器
-
-特朗普总统在与美洲之盾领导人举行会议时接受了记者提问。他说古巴可能从伊朗获得了武器，政府希望有一个“自由的古巴”。
-
-![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798596604614_nbc_spec_full_trump_qa_cuba_261229_S3_1920x1080-xtb19s.jpg)
+![NBC](https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-ukr-1-rs-0468c3.jpg)
 
 - **来源**：NBC
-- **原文标题**：Special Report: Trump says Cuba could have gotten weapons from Iran
-- **发布时间**：2026-12-30 10:10
-- **原文链接**：<https://www.nbcnews.com/video/special-report-trump-says-cuba-could-have-gotten-weapons-from-iran-276067909652>
+- **原文标题**：Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce
+- **发布时间**：2026-12-30 18:19
+- **原文链接**：<https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019>
 
 ## 二、AI 研究动态（OpenAI Research 等）
 
 *OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。*
 
-### 1. AraGuard：具有文化意识的阿拉伯语安全联盟数据集和 Guard 模型
+### 1. 大型语言模型中的令牌有效推理：理解、方法和评估
 
-arXiv:2612.43401v1 公告类型：交叉 摘要：基于 LLM 的 Guard 模型正日益成为内容审核和文本安全分类的标准组件。随着法学硕士的采用和部署不断
-
-- **来源**：arXiv cs.AI
-- **原文标题**：AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model
-- **发布时间**：2026-12-29 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.43401>
-
-### 2. PEN-EVAL：多模式代理的笔轨迹推理基准
-
-arXiv:2612.44715v1 公告类型：新 摘要：当笔尖和字迹都不可见时，多模式代理能否读取手写单词？为了回答这个问题，我们引入了 PEN-EVAL，这是一个衡量年龄的基准
+arXiv:2612.46268v1 公告类型：新摘要：经过强化学习和长思想链监督训练的大型推理模型在数学、形式逻辑、编程和科学任务上表现良好
 
 - **来源**：arXiv cs.AI
-- **原文标题**：PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents
-- **发布时间**：2026-12-29 13:00
-- **原文链接**：<https://arxiv.org/abs/2612.44715>
+- **原文标题**：Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation
+- **发布时间**：2026-12-30 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.46268>
+
+### 2. VISPO：用于可靠多模态推理的验证状态感知策略优化
+
+arXiv:2612.46157v1 公告类型：新 摘要：具有可验证奖励的强化学习对于增强多模态语言模型的复杂推理能力至关重要。然而，现有的范式主要
+
+- **来源**：arXiv cs.AI
+- **原文标题**：VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning
+- **发布时间**：2026-12-30 13:00
+- **原文链接**：<https://arxiv.org/abs/2612.46157>
 
 ### 3. 保持在循环中：衡量人类对代理介导的人工智能研究的监督
 
@@ -150,12 +152,12 @@ OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解�
 
 | 来源 | 窗口内条数 |
 | --- | --- |
-| BBC News | 19 |
-| VOA | 15 |
-| NBC | 7 |
-| OpenAI Research | 42 |
+| BBC News | 24 |
+| VOA | 12 |
+| NBC | 6 |
+| OpenAI Research | 38 |
 | Google DeepMind | 10 |
-| Anthropic | 7 |
-| arXiv cs.AI | 904 |
+| Anthropic | 6 |
+| arXiv cs.AI | 358 |
 
 > 由 GitHub Actions 自动生成，请勿手工编辑。
