@@ -6,14 +6,76 @@
 <atom:link href="https://eovans.github.io/INTENT-Daily-CN/feed.xml" rel="self" type="application/rss+xml"/>
 <description><![CDATA[每日北京时间 07:35 自动更新，每期一条，内含当天国际要闻（BBC News / VOA / NBC）与 AI 研究动态（OpenAI Research / Google DeepMind / Anthropic / arXiv）的中文摘要。]]></description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 31 Dec 2026 03:50:03 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 03:57:49 GMT</lastBuildDate>
 <generator>INTENT Daily CN</generator>
 <ttl>60</ttl>
 <image>
-<url>https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798685146550_now_topstory_americans_in_cuba_261230_S3_1920x1080-wbt1vt.jpg</url>
+<url>https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg</url>
 <title>每日新闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN</link>
 </image>
+<item>
+<title>每日新闻 · 2027-01-01｜13 条要闻</title>
+<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2027-01-01.md</link>
+<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2027-01-01</guid>
+<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">据报道，美国总统在周三的一次会议上讨论恢复重大作战行动，油价上涨逾 6%。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">半岛电视台摄影师在无人机袭击苏丹酒店时丧生</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">半岛电视台称，塔耶布·哈桑在一家酒店的袭击中死亡，有报道称盖达里夫市发生多起爆炸。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Al Jazeera cameraman killed in drone strike on hotel in Sudan</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">贸易战升级，特朗普提高美国对加拿大汽车关税</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">专家表示，这些征税可能会扰乱北美汽车行业——该行业是仅次于中国的全球第二大汽车行业。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Trump raises US auto tariffs on Canada in trade war escalation</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/video/trump-says-he-was-briefed-on-threat-of-cuban-drones-potentially-targeting-mar-a-lago-276156997724" style="color:#111827;text-decoration:none">特朗普表示，他已获悉古巴无人机可能瞄准海湖庄园的威胁</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798761229860_now_hallie_trump_cuba_drones_261231_S3_1920x1080-39yhck.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">特朗普总统告诉 NBC 新闻，他获悉以色列情报称古巴无人机可能会瞄准他位于佛罗里达州的海湖庄园。特朗普发表此番言论的几天前，他发起了“精确打击”</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135" style="color:#111827;text-decoration:none">迫在眉睫的极右浪潮如何威胁欧洲战后秩序</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-europe-elections-2027-lr-d3f6c3.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">欧洲正面临迫在眉睫的极右浪潮，因为选举可能会废除气候政策、收紧边界并破坏欧盟针对俄罗斯的统一战线。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · How a looming hard-right wave could threaten Europe’s postwar order</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">尽管声称存在违规行为，但新年停火仍得以维持，俄罗斯和乌克兰交换了更多囚犯</a></h4>
+<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">尽管双方都声称违反协议，但 48 小时的休战似乎基本上得以维持，乌克兰称第一天就有 3 人死亡。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://www.nbcnews.com/nightly-news/video/trump-tells-nbc-news-he-was-briefed-that-cuban-drones-could-target-mar-a-lago-276157509920" style="color:#111827;text-decoration:none">特朗普告诉美国全国广播公司新闻，他获悉古巴无人机可能瞄准海湖庄园</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798762300907_nn_ggu_trump_tells_nbc_news_he_was_briefed_cuban_drones_could_target_mar_a_lago_261231_S3_1920x1080-78028a.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">唐纳德·特朗普总统周四告诉 NBC 新闻，他已获悉以色列情报，古巴无人机可能会瞄准他的海湖庄园，并表示为什么他仍然放心地在这里举办 G20 峰会。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768" style="color:#111827;text-decoration:none">特朗普宣布对加拿大汽车和汽车零部件征收35%关税</a></h4>
+<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798755691990_now_hallie_canada_tariffs_261231_S3_1920x1080-n0w5vi.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">特朗普总统宣布将对加拿大汽车和汽车零部件征收35%的关税。该关税低于他最初威胁的 50% 关税，而且似乎并不立即包括大型卡车，而他曾</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Trump announces 35% tariff on Canadian cars and auto parts</p>
+<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
+<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2602.02276" style="color:#111827;text-decoration:none">Kimi K2.5：视觉代理智能</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2602.02276v3 公告类型：replace-cross 摘要：我们介绍 Kimi K2.5，一个开源多模式代理模型，旨在推进通用代理智能。 K2.5强调文本a的联合优化</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Kimi K2.5: Visual Agentic Intelligence</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.48363" style="color:#111827;text-decoration:none">MICAR-bench：多场景智能座舱代理推理基准</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.48363v1 公告类型：新 摘要：车载代理使用大语言模型 (LLM) 来解释用户请求并调用车辆控制和导航等服务。他们必须在具有相似性的工具中进行选择</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://openai.com/index/human-oversight-of-ai-research" style="color:#111827;text-decoration:none">保持在循环中：衡量人类对代理介导的人工智能研究的监督</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · Staying in the loop: Measuring human oversight of agent-mediated AI research</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/openai-safety-cases-update" style="color:#111827;text-decoration:none">OpenAI 安全案例方法的更新</a></h4>
+<p style="line-height:1.75;margin:0 0 6px">OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · An update on OpenAI’s approach to safety cases</p>
+<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" style="color:#111827;text-decoration:none">为人工智能代理带来实时安全监督</a></h4>
+<p style="margin:0 0 8px"><img src="https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo" alt="" style="max-width:100%;border-radius:6px"/></p>
+<p style="line-height:1.75;margin:0 0 6px">对 Google DeepMind 内置安全监督代理的早期评估。</p>
+<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Google DeepMind · Bringing real-time security oversight to AI agents</p>]]></description>
+<pubDate>Fri, 01 Jan 2027 03:57:49 GMT</pubDate>
+<dc:source>BBC News / VOA / NBC</dc:source>
+<category>每日新闻</category>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg" medium="image"/>
+<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"/>
+</item>
 <item>
 <title>每日新闻 · 2026-12-31｜13 条要闻</title>
 <link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-31.md</link>
@@ -376,64 +438,6 @@
 <category>每日新闻</category>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg" medium="image"/>
 <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"/>
-</item>
-<item>
-<title>每日新闻 · 2026-12-25｜13 条要闻</title>
-<link>https://github.com/EOVANS/INTENT-Daily-CN/blob/main/docs/daily/2026-12-25.md</link>
-<guid isPermaLink="false">https://eovans.github.io/INTENT-Daily-CN/feed.xml#2026-12-25</guid>
-<description><![CDATA[<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">一、国际要闻（BBC / VOA / NBC）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">过去 24 小时全球 Breaking News，按重要性降序。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">巴基斯坦葬礼上发生自杀式爆炸事件 至少19人死亡</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">当地媒体报道称，开伯尔-普赫图赫瓦省爆炸造成的死亡人数可能会进一步上升。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · At least 19 people killed in suicide bombing at Pakistan funeral</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">津巴布韦著名反制裁活动人士在南非被枪杀</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">这位 40 岁的人发起了反对制裁的活动，尽管他最近对津巴布韦总统的批评更为严厉。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Prominent Zimbabwean anti-sanctions activist shot dead in South Africa</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">“沉默让我们害怕”：停火给乌克兰人带来不安的圣诞节平静</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">一个家庭告诉 BBC 的保罗·亚当斯，圣诞休战并没有给饱受战争困扰的苏梅市带来多少喘息的机会。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · &#x27;The silence frightens us&#x27;: Ceasefire brings uneasy Christmas calm for Ukrainians</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267" style="color:#111827;text-decoration:none">联合国警告冬季条件恶劣，以色列新政府领导下加沙死亡人数上升</a></h4>
-<p style="margin:0 0 8px"><img src="https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-gaza-baby-mb-0857-6d7234.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">巴勒斯坦卫生部表示，自以色列新任总理加迪·艾森科特上台以来，截至周四，加沙的死亡人数增加了六人。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：NBC · Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss" style="color:#111827;text-decoration:none">平安夜风暴给美国带来航班混乱和洪水警告</a></h4>
-<p style="margin:0 0 8px"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg" alt="" style="max-width:100%;border-radius:6px"/></p>
-<p style="line-height:1.75;margin:0 0 6px">除了旅行中断外，美国和加拿大沿海地区（包括康涅狄格州部分地区）也发布了洪水警告。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：BBC News · Christmas Eve storm bring flight chaos and flood warnings to US</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">6. <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uVWVVdlJYMlR6enN0VGhuRUhYcThEWGhfMHBMdTBoYlkteWZhNUJDRUNrcnBUakc2RTd4OVM5ZWNteVVZQVUwd09lbUhJV0pMWGc?oc=5" style="color:#111827;text-decoration:none">- ËdāỌ âm Ōᩩā</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">ËdāỌ âm Ōᩩā</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · - صدای آمریکا</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">7. <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPUDZOYVFSLXFJcjJxVmUzdEtWMW9UbDY0YjRBX2R3LXo3SW9JUUM4THlkQjd3SGZoTFdqVjM5NU1SU0tVb0oxeGVyY3RfejFGRnFLNnhieFhyMVc0MGxWSmlLWmtMX256eHJiT1M4RkxXMlJSdFhjLUYzRjZ6eGV0ZjA2QUxlOHMzbmE3cWJVbkxDcmNHQU9HajFDX1VzQdIBoAFBVV95cUxNZGd5Y2NlSlkxUmxucWlpQm9RVmNIZm5jbGR6ZFhOeURYZnFaLWFoVnJnM3psNktUSDFaU0VNdS04THg3eUlIUHd6T051dkRpT3djYlMwaUlmV2F4MTZCMTlhZ0xMTFo4NWZyNnc4bmlEaldkaWVpTkgyeHVDdEZkcEpMNlgzeV9feFhKbE52ZjhISVdmazVyU081RUhsVlpO?oc=5" style="color:#111827;text-decoration:none">乌克兰语和意第绪语：美国三重奏用两种语言演唱 - 美国之音</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">乌克兰语和意第绪语：美国三人组合用两种语言演唱 VOA - 美国之音</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · Ukrainian and Yiddish: American Trio Sings in Two Languages - VOA</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">8. <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qZ1F4WUNmdDVhNEd3a1ZlY1pFeTdRMHNaaEZVQ0dFMktNS29JTXBDMmo1QzdYR1k5YldFb1psT0ZNR3hkSW9oYWJsS2RGSTDSAVJBVV95cUxNeFpiSHhBb0tLTjFXZkRwMDlwRWVXbk9ScG1zMVBYeU9uaU5QRnVmcm9zaFdwQzdNNzBiM0hQdjhuT1htTm1BSVpueUs4eDZEMVRB?oc=5" style="color:#111827;text-decoration:none">25个法律、人权组织要求立即无条件释放伊朗律师阿米尔萨拉尔·达沃迪 - 美国之音</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">25 个合法人权组织要求立即无条件释放伊朗律师阿米尔萨拉尔·达沃迪（VOA） - 美国之音</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：VOA · 25 legal, human rights groups demand immediate, unconditional release of Iranian lawyer Amirsalar Davoudi - VOA</p>
-<h3 style="margin:22px 0 6px;font-size:15px;color:#1d4ed8">二、AI 研究动态（OpenAI Research 等）</h3>
-<p style="color:#6b7280;font-size:12px;margin:0 0 10px">OpenAI Research、Google DeepMind、Anthropic、arXiv cs.AI 的最新研究与发布。</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">1. <a href="https://arxiv.org/abs/2612.38231" style="color:#111827;text-decoration:none">Darwin-27B：用于科学推理和研究工作流程的特定领域后训练模型</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.38231v1 公告类型：新 摘要：Darwin-27B 是一个闭源的 27B 参数模型，通过持续预训练（CPT）和监督微调（SFT）改编自 Qwen3.8-27B。它的目标是科学知识</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">2. <a href="https://arxiv.org/abs/2612.38635" style="color:#111827;text-decoration:none">安全是辨别，而不是拒绝：教大型推理模型在行动之前进行判断</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">arXiv:2612.38635v1 公告类型：cross 摘要：对齐的大型推理模型在有害基准上实现了高安全性，但严重过度拒绝敏感的良性请求。在评估的 DeepSeek-R1-Distill 检查点中</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：arXiv cs.AI · Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">3. <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5" style="color:#111827;text-decoration:none">尝试解决内部安全或安全措施 - 人类联盟博客</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">尝试解决内部安全或安全措施 人类联盟博客</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Trying to work around internal security or safety measures - Anthropic Alignment Blog</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">4. <a href="https://openai.com/index/openai-safety-cases-update" style="color:#111827;text-decoration:none">OpenAI 安全案例方法的更新</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：OpenAI Research · An update on OpenAI’s approach to safety cases</p>
-<h4 style="margin:16px 0 6px;font-size:16px;line-height:1.5">5. <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5" style="color:#111827;text-decoration:none">Anthropic 的对齐训练干预措施 - Anthropic Alignment 博客</a></h4>
-<p style="line-height:1.75;margin:0 0 6px">Anthropic 的对齐训练干预 Anthropic Alignment 博客</p>
-<p style="color:#9ca3af;font-size:12px;margin:0 0 4px">来源：Anthropic · Anthropic’s alignment training interventions - Anthropic Alignment Blog</p>]]></description>
-<pubDate>Fri, 25 Dec 2026 03:19:51 GMT</pubDate>
-<dc:source>BBC News / VOA / NBC</dc:source>
-<category>每日新闻</category>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg" medium="image"/>
-<media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"/>
 </item>
 </channel>
 </rss>
